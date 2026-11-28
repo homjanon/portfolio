@@ -1,217 +1,85 @@
-# 2026年11月28日 星期六 全球金融资讯日报
+# 2026年11月29日 星期日 全球金融资讯日报
 
-查询时间（北京时间）：2026年11月28日 06:31
+查询时间（北京时间）：2026年11月29日 06:31
 
-**今日定性导语**：全球主要股指普遍走高，其中上证指数收报**3606.49**点（↑**3.73%**）、科创50收报**1346.25**点（↑**15.07%**）、纳斯达克综合指数收报**24129.50**点（↑**2.31%**）、恒生科技指数收报**3637.88**点（↑**6.45%**）。市场风险偏好显著回升，资金从避险资产转向权益市场并带动科技成长板块集体爆发；AI交易加速反弹推动美股走强，标普500创下2025年4月以来最大单周涨幅；贵金属表现抢眼，COMEX白银大涨**8.70%**至**44.06**、黄金突破**3680**美元；场内QDII整体维持高溢价，多只纳指系ETF溢价超**20%**且场外申购额度持续收紧。
-
----
-
-## 一、市场全景
-
-### A股收盘（11月27日）
-
-| 指数 | 最新价 | 涨跌幅 |
-|------|--------|--------|
-| 上证指数 | 3606.49 | ↑3.73% |
-| 深证成指 | 10814.02 | ↑7.24% |
-| 沪深300 | 4063.06 | ↑4.17% |
-| 科创50 | 1346.25 | ↑15.07% |
-| 创业板指 | 2443.96 | ↑11.61% |
-
-富时A50期指连续夜盘微跌0.09%报13051点。A股前一日大幅拉升，科创50与创业板指涨幅居前，市场风险偏好显著回升，资金从避险资产转向权益市场，带动科技成长板块集体爆发。
-
-### 美股收盘（11月28日凌晨）
-
-| 指数 | 最新价 | 涨跌幅 |
-|------|--------|--------|
-| 道琼斯工业 | 50774.94 | ↑1.18% |
-| 标普500 | 7297.49 | ↑1.60% |
-| 纳斯达克综合 | 24129.50 | ↑2.31% |
-
-AI交易反弹加速，标普500创下2025年4月以来最大单周涨幅。纳斯达克100周涨2.6%，Anthropic股价重回IPO发行价上方，AI数据中心建设概念带动相关股票集体修复，市场避险情绪有所缓解。
-
-### 港台市场（11月27日）
-
-| 指数 | 最新价 | 涨跌幅 |
-|------|--------|--------|
-| 恒生指数 | 22694.77 | ↑2.11% |
-| 恒生中国企业指数 | 7644.18 | ↑2.01% |
-| 恒生科技指数 | 3637.88 | ↑6.45% |
-| 台湾加权指数 | 39308.08 | ↑0.40% |
-
-恒生科技指数前一日大涨6.45%，显著跑赢恒指。恒生指数主连夜盘续涨0.47%报22802点，恒生科技主连夜盘涨0.71%，中概股情绪回暖带动港股科技板块延续强势，台湾加权指数小幅走高。
-
-### 全球其他市场（11月27日）
-
-| 指数 | 代码 | 最新价 | 涨跌幅 |
-|------|------|--------|--------|
-| 日经225 | N225 | 58710.89 | ↑2.11% |
-| 韩国KOSPI | KOSPI | 4915.68 | ↑4.34% |
-| 新加坡STI | STI | 4995.23 | ↑0.66% |
-| 欧洲STOXX 50 | SX5E | 6085.92 | ↑1.18% |
-| 德国DAX | GDAXI | 25432.61 | ↑0.86% |
-| 英国富时100 | FTSE | 10698.81 | ↑0.84% |
-| 法国CAC40 | FCHI | 8163.33 | ↑0.67% |
-
-全球主要股指普涨，韩国KOSPI领涨。欧洲股市受主权评级调整影响，法国与南非评级展望变化引发关注，但整体市场仍受AI交易回暖支撑，避险需求下降推动风险资产反弹。
-
-### 大宗商品与汇率
-
-| 品种 | 最新价/值 | 涨跌幅 |
-|------|-----------|--------|
-| WTI原油 | 83.25 | ↓0.52% |
-| COMEX黄金 | 3684.27 | ↑3.36% |
-| 布伦特原油 | 90.70 | ↓1.06% |
-| COMEX白银 | 44.06 | ↑8.70% |
-| 美元/离岸人民币 | 6.6551 | — |
-| 中国10Y国债收益率 | 1.5972% | — |
-| 美国10Y国债收益率 | 4.85% | — |
-
-白银价格大涨8.70%，黄金突破3680美元。油价小幅回落，在岸人民币兑美元收报6.6541元，较前日上涨68点。美债收益率上行6-8基点，10年期报4.93%，股市上涨削弱避险需求。
+**今日定性导语**：今日全球金融与政经资讯要点涵盖：中国互联网格局迎来新变革，字节跳动已拿下逾12亿用户并取代百度跻身全新“BAT”三巨头行列；台湾地区“九合一”地方选举结果揭晓，蓝绿六都各赢三都，国民党虽守住台北、新北等11县市但失守台中及多个执政县市，民进党执政版图扩大至10县市；法国经济陷入技术性轻微衰退且第三季度国内生产总值再度下降，全年经济增长预测面临挑战；同时，美国洛杉矶地区发生5级地震，且美国空军“Cloud One”云系统遭遇黑客入侵，暴露出军事基础设施的安全漏洞。
 
 ---
 
-## 二、行业洞察
-
-### 全球 Top20
+## 一、全球 Top20
 
 **📌 谷歌精选**
 
-1. **黑客入侵美国空军旗舰云平台**：路透社独家报道，黑客成功入侵美国空军旗舰Cloud One计算平台，引发网络安全关注。犹他州技术专家对此次空军网络入侵事件进行了讨论分析。（[Reuters](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQnhWb2oyc2Qta3k0bUhwbGZTcWZMREZ0VU41eVNZWDJZTDlBcmMxZzFrLXlmVGJpUHBRbVdBRlNoQU9lWUlIcVpMcXQwWWpyYVJ2eDJQa1ZvNFU5MUFHLWdpQW1BVloyUW5lTUlVSlFpLXJwVHNLMl9fQnBFTTNnemY4Q0JiUkN3SXFndG1pX1l1TmdySFJDOHJlWC1fMnE3cjlaVFB5M1hWbU0?oc=5)）
+1. **洛杉矶地区发生5级地震**：美国南部加利福尼亚州洛杉矶地区遭遇5.0级地震，曼哈顿海滩及周边区域遭受强烈余震，震动感明显。（[The Guardian](https://news.google.com/rss/articles/CBMiekFVX3lxTE5EV0JXYWlvTFRyT05wbV9pYWVjZzI5Q0s5VzNVdGo0bEdQbzV0cDFiZFhhU0tOTklMRUhVVWZZWmNPaVFpSjlQdjkyaFMwRFY2VEpqbXJuNmlQbVAtQ1ZVWkl2UkJ2Z0hLNF82aHVZdTRwWXJGdGdYT09n?oc=5)）
 
-2. **泽连斯基批评美国过度聚焦中东**：BBC报道，泽连斯基称美国在中东问题上投入过多关注，对俄罗斯施压不够。特朗普为与普京的"友谊"辩护，泽连斯基称此行为"奇怪"，美乌关系出现微妙变化。（[BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yT0hCRWtIQ0V5LUJBTTNOSV8zZUY5X3FrRDFKWWRmYTJPVVdGOUZGV0xLREZDamtPWURqSndUVmVqY1NJUG4tNDBKeTdkbW9wdTBJVV9uLS16OUk?oc=5)）
+2. ** Macy's感恩节大游行回归 百年庆典**：美国标志性活动 Macy's感恩节大游行在经历史无前例的推迟后，于第100周年之际回归，吸引了数百万观众观看。（[BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4cHhTUkNYU2tfSmM1LXplQUNKbk5aRE92UnJRUHpVNjNJN21JaWxLbGlEOTNtZXZvNmtjSXI0T3lMYjhkR0tWTm9QSDUwOFFINXZuUzhBYVpJdHM?oc=5)）
 
-3. **西班牙极右翼领袖接近执政地位**：路透社报道，西班牙极右翼Vox党领袖Abascal作为选举关键人物接近执政地位。首相桑切斯曾坚定反对特朗普，但其自身选民可能即将让他下台，西班牙政局面临变数。（[Reuters](https://news.google.com/rss/articles/CBMipwFBVV95cUxPX1AxaFV1YTZ1VFB6MmVETG5iUmpxLWNEbjVDejhPZjJIVml6ZExzVGdxdGlmQUtfbkJ6ZUVWMzd6TDVVb1BsT1UtVXdXa3llbjFKbkFyQUJRdjJiUFdhVmxKdXpIemxhcDlLN1JpTDdHX3dhUzBQUmZRMGR6ZzZEOXNwWUFmVjU2ckRNcUI4TVVxT2ZHQWQ0RFdyZDBxajRrM3N2N0RhYw?oc=5)）
+3. **以色列联合政府谈判陷入僵局**：以色列总理内塔尼亚胡与反对派领导人艾森科特就组建联合政府的谈判陷入僵局，双方未能就关键职位分配达成最终共识，政治不确定性加剧。（[Al Jazeera](https://news.google.com/rss/articles/CBMimgFBVV95cUxOdURFSUdxMzhfd3lZa2JrenF3Rmx5X2xfZlRadFh1aTBDVHNVakJXY0N1eDRsc3Z0ZlA2ejRFakdhLUlkc1ZES2RHZ1pQcVp5YWtnbVZfdG1FVS1pOXNQc1ZmaVgtVVgwYUpub1lsQ3Y2VHl1VWcwY0xFcXcyNnd0Ym5nLVhZZkU4TnA1dXhrRUU4R2ViRU91SXdR0gGfAUFVX3lxTE56ZFhKRzUtZ2l6ZzhsZVVWdHQtUkFXR3RBZWdsWm1ENmNlVUp4QmQ1MG4ydUhrcUZIcks5Rkh2RXdPaGxlRFh5YVRMdlh4OVJtdVZKSzJDcktibnplZTZjZnZhcUhfUEVtMjh4S09hcUt5YzFOR3FqMkNJUWNTYXBPcmY2V2xVUy1pd2Zkb3pub3BCTi1yRURndm5EOUJSVQ?oc=5)）
 
-4. **特朗普关税策略引发市场关注**：半岛电视台分析特朗普拥抱习后又对中国加征新关税的深层考量。新提出的关税增加了美联储维持利率不变的可能性，贸易压力持续影响全球市场。（[Al Jazeera](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMXRrMjFFcHlmR0hqa0dhQ3UzLTlXZi1BdEphd1VMYVQ2Um1rMlp1bzVtNmFGcWNqdEZlZ3o0bTRLMEJoa3E5MTZRRkdITmhxQlpOM19QbnNhZ2RUZ1F1ZGdNSWdBVDk3SDRJQTc0ZHV4Z2ljU1ZRTUFUdm4zRmZiYmZoamtuYWt0cFRCWElNLVY2T2V1clVlVWdMLXltWThmZGtQZWJ2OElxd3BvTS1sSzl2Xy1ma2Zm0gG-AUFVX3lxTE05bWo1cEplMVQtNjlEaERCcXJpRU1YN3NocHEzWF9nVXUyMG1CNXhZbVR6Y215N1BQaXZ1dzZVWkRsc0lEV3p3ajZTUVRCVDdtNGR0TFVlU3NCOGFQdmhrX1FwOFdNY3RHaHAtb3hoTlcyLUt1eHRyenNZcVJDY053MDV1REFOZ1k5dDM3X0FtNWpkZ0daR2Q3QWZ2V054b2xQVnBfYVFNSDJ5ZUlHREdMLXZsazBTZXJCZ0FNV2c?oc=5)）
+4. **美国空军云系统遭黑客入侵**：黑客成功入侵美国空军旗舰云计算平台“Cloud One”，虽然关键部分未受严重影响，但此次网络攻击暴露了美国军事基础设施的安全漏洞。（[AP News](https://news.google.com/rss/articles/CBMinAFBVV95cUxPOXFOcWQyc1dkZHZHeDd3WHh3TlFkRlc4RjFCdnhfUU8xM2FGR21wcGcwbTRza0F4ZF9PVHhsc3hFa0lMc3FoWlIzY0EzcHlacUEtWVFHcGFnUUJNOFMxb0xSV09ZSnJIdFdYMEdLN2ZQT1lMNXV2d2M0X1VfanFGNF8tSnJtVmRqOFdxUVhBNVg3MFFndlVmWkhmZkM?oc=5)）
 
-5. **加拿大最高法院裁定魁北克世俗法**：美联社报道，加拿大最高法院大部分维持魁北克对公务员禁止佩戴宗教符号的规定。加拿大总理卡尼表示尊重法院裁决，此举在世俗主义与宗教自由之间引发新一轮争论。（[AP News](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOE9BOWJaNlNZVUhPNE90VDU0SDNmbUxQNjZITWlkbEowX3E3d3RaRW1SVXVnbFlhVUh4RmNiUGJmckltOFpvb25PQkV6R05IVnRLNFpCbE1DYTRVenM4Z2I1eWdOeVVJcEdsMlJMYWlIYk4zeFJxYmZYWEI4RTUxNDk5YWxzQVZkdWExcFFkR0xpcUV1b0lMV08tNFlnWG1MZXV1RTZnWGg?oc=5)）
+5. **数千人因恶劣天气断电**：感恩节期间，数千人因恶劣天气导致的电力中断而处于无电状态，风暴对美国多个地区造成严重影响。（[NBC News](https://news.google.com/rss/articles/CBMinAFBVV95cUxPbHZDcGNBblpnR2Zwdy1RRWhBTmhpOTAwRWhNdDJHS1BXNDBsSFVHQml1eHU5NEVrUUM4bVpJN2xBMFdUTXp0VFYtcU1PYTVHS0lBb2ZuOWw3OGZRaEdDSlN3d1o2bU56Q2NBaXlVSTFWaS13bnp4NnhFQ3hhNW4zVlBvRHNUc2VEX2haa1hnQl9xdm5aX1J4RDVhQUk?oc=5)）
 
-6. **纽约参议院多数领袖去世**：Politico报道，纽约州参议院多数领袖Andrea Stewart-Cousins去世，享年76岁。作为纽约州首位女性参议院多数领袖，她开创了政治历史先河。（[Politico](https://news.google.com/rss/articles/CBMioAFBVV95cUxQSjhHYklZVWVNUUFSWTlGVEhDN0wwMjlqcXVDX1pGLWdkcVdndnR1d2ZlVk1nNUUySHE3UlZ5c016X3Y3d0JqU1diYVkxTGtkWUhEX2xKLXVqN1RybTlLQm11NWJ1LVNfOEFkVjcwbjc4aTdzZXktN3A0SVJIbUJ2aW9TcDBqQWp6ZXpWQTdodVd2ckVzSmZBTzBVTDkwVG5r?oc=5)）
+6. **特朗普称高尔夫球场遭“天灾”破坏**：特朗普称，一场洪水（“上帝的行为”）破坏了一个高尔夫球场，并以此为由为其翻修工程辩护，引发法律争议。（[Newsweek](https://news.google.com/rss/articles/CBMie0FVX3lxTE56ZV95UlBUcFhqSFJ0Y2oxckhycEZXZnhndnhpV0RhTTBYVWJsV0laTUZpNkZCNjF2SDJBb2s5QU5HZDZZd083bmx1TDR1elpTSmlxSEhjQ2xZZ01QbWdocDdRMlpaeEh4NXRvNVN6MDlBc3lhbEdiSzNacw?oc=5)）
 
-7. **感恩节风暴席卷美国东北部**：CBS新闻报道，强感恩节风暴给东北部和中西部带来洪水和停电。数百万人在感恩节风暴后清理残局，交通受阻，条件在风暴后逐步改善。（[CBS News](https://news.google.com/rss/articles/CBMimAFBVV95cUxNWXhYaUN4QWFnVk1TWERzVlJGenZmeHRLNElybDFJNk9qY3kxdHZYZWYxWmF2eTdCdUo4emlHWVdpRUhQbGlFM3BrNzl2dGxvRW1jd2syUTlJYUhYaXl1bGE1Z2tvWml4R3Z5Z0JtWFZVZnhQcVZvZEx2c09Oeld4UG95aWJIcjlGUnVEOWthZ3duanJtWmF6Ng?oc=5)）
+7. **纽约州参议院多数领袖去世**：纽约州参议院多数领袖Andrea Stewart-Cousins去世，享年76岁，民主党内部正忙于应对这一突发变故。（[Gothamist](https://news.google.com/rss/articles/CBMivAFBVV95cUxPVThxYmxtR1paX0xHdjNiZzF4dlpKbmZ3N1VFUHdIU3BrcVAzQm43OG9GQ1lBS1pNc2NSQmd0SnpXZkdhY1NkdDdtVURVQXFUM0xRR0lJaTV2V3FKVldGd1l3MXBEMjZ1VVBYTmVmZWVuRG5WWEdCQlhMQXdBTEgyMVNLdERUVzRyWXBONlI5WmVRME1oUXlmcVg1WElzQVQxNFh0NFk0UV9vaERlSlhMWE9pcVFKLXVzT05GMA?oc=5)）
 
-8. **内布拉斯加州参议员丈夫自杀**：The Hill报道，内布拉斯加州参议员Deb Fischer的办公室表示其丈夫死于自杀。这一事件引发对政治人物心理健康的更多关注。（[The Hill](https://news.google.com/rss/articles/CBMic0FVX3lxTE9QTW5vMUxRSEtSZWlacng4b3JBeW5pZHc3Z0tFZndYU2I5SzNPaVFSdUtMdFJBR3Y4Q3B4Uk5aWlFXVE5YQ1BmeHltcUpqVFBTRmNCeDNTOEJkQmRCWlBDR3g3TUpJTXJzdFc5bHg1VnpXVnPSAXhBVV95cUxObkhmUWtzVjZsbnk4LUE3b29Pc0VnUHZiSkJjdkRJT243TjNHS0l4UkRERlctVWRpWnRFdlh2MXNYdFhfUzhGRlQxZjdxZ3JvcmlQZHdSRzZOR29BalV3MXVlWnZQbFpneGp0eWx4U0xYNjhnTnlyY3c?oc=5)）
+8. **最高法院将裁定突击武器禁令是否违宪**：美国最高法院即将就突击武器禁令是否违反第二修正案作出裁决，此举可能改变美国枪支管制的法律格局。（[AP News](https://news.google.com/rss/articles/CBMiswFBVV95cUxONWhjVDZrbGFvRWZpTml2UmFFcDBlUV9zcTRjS09JdW5RVF9OUkpkdl9JeDNmMHZ1SWVVZ2dxX2pDbW14N2RCTHFlR1czM2t5ejZqQnFZWnBBQ0ZIeGNST0x3dkNPdEVJMlIyaEtfbElraTRNdmNtQllXVUpfU1NGMmRxSVdPQ0FhVjI0Tk4xRFhTanhYMEthN3NJZVh4dFpfdjloS3NtTlc0dnUxSG1ONHdzUQ?oc=5)）
 
-9. **1月6日遗产将伴随特朗普至任期结束**：Politico分析，民主党人计划利用新的国会多数重新审查1月6日事件，尽管公民投票选择了降低成本。1月6日事件的遗产将在特朗普任期结束时持续产生影响。（[Politico](https://news.google.com/rss/articles/CBMihwFBVV95cUxOYXdnS2JhcW9vMnN1NWRNTFotdmRFNjBzak1Udllsd0Q1Sk9KQld4Rzk5aTJqVzM5V1NFTS1SRWxwdjkyRVJmTWxreTlqNEhCdE9oaTh5SENRLVVwXzA4YWw5UXVlS2k3elRpMGJLSk5aZ1JXZWhmeVBaTG9lR1c2NEFSMkVUUk0?oc=5)）
+9. **阿富汗学校爆炸致多人伤亡**：阿富汗东部一所学校发生爆炸，造成至少7人死亡，多达99人受伤，事件引发国际社会对该国安全局势的担忧。（[Reuters](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcVRKa09nUTkyZHR6Tnp6aTFwNzFYOHd0WGRtWjFEU2Z4RmFvRzVETWJwbEF4WHROdnpCVU9NMVBYYUJtbVU5NzVqNEVkaEVhNUtmMHFrbFE0cW5OQmdXYkpiV0JvbGoteXRYamR6Mjl0clR1cmp2elB5LU9IOUFjZzcwSXFjTXVxcy1XbmJHdGQwbjZMREhfNzRwS29Jck8zbURsQkdoTXMtZw?oc=5)）
 
-10. **加州海岸遭王潮侵袭**：ABC News报道，王潮持续拍打加州海岸，领导层担忧下一步会发生什么。一座城市的一座码头部分坍塌坠入海中，旧金山湾区和中央海岸的海岸线面临严重侵蚀风险。（[ABC News](https://news.google.com/rss/articles/CBMikwFBVV95cUxPa0tvdkFjSTNBU3NDMkdMaDI2eWVjczZEc0UzWDRYX2ZMS0d0ZGhLUXBGbzdIMVJnd2k5QWJHTnliR2NNY0xpS0l4bFdCTHJCU2owcDhpUU1kUlpLT3lEMXhGbElmOXJ4d183dnpEV1IwRWdJQi1qd2FpYWJnelQ2M2dpYTVkS2tIOUlRNFJubXAxZ1HSAZgBQVVfeXFMTlVvcUJGN2JGMWFFSi1TTURGcU16ZEdJZWowaDFyWmdEalJkSjdlWkpfM0dzRWtidWZGdVlEb2puUmYxLTZPeVd6SC1WZFVXV3l2WnBoQ2wwcnRwMTJsdHFKVWpZMW9EV1ZQb1ZtVWk0U3VxTUVxUDJBNHozbEc4WVZ4V0FSeEpocnk4bGtmTHBBMHRaYkVvbmY?oc=5)）
+10. **阿根廷阻止福克兰群岛石油钻探的尝试被拒**：阿根廷试图阻止英国控制的福克兰群岛进行石油钻探的法律诉讼被驳回，这一结果加剧了该地区的地缘政治紧张局势。（[BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pbDVaMF8tMXpUaVJOTjZqLXFxbmkzNnVsM19uc1ZyTFRrdTdXMTIwVXUzRVp3Mlpod3V2NDhtbHlpTm5vTXhGcDBWemFpeTNValVKaXV1Q0FoeVU?oc=5)）
 
 **📌 联合早报**
 
-11. **黎家盈太空归途为香港撒下科学种子**：中国神舟二十四号载人飞船成功发射，巴基斯坦航天员阿里成为首名进入中国"天宫"空间站的外籍航天员。首名港产航天员黎家盈即将结束长达半年的太空生活，乘坐神舟二十三号飞船返回地球。（[联合早报](https://www.zaobao.com.sg/news/china/story20261128-10069787)）
+11. **字节跳动“抖音帝国”成新王**：字节跳动已在中国拿下逾12亿用户，取代百度成为与腾讯、阿里巴巴并驾齐驱的新“BAT”三巨头，短视频平台深刻改变了中国互联网格局。（[联合早报](https://www.zaobao.com/news/china/story20261129-10058740)）
 
-12. **陈婧：在评论区读懂中国经济温差**：关于中国经济温度差的讨论从年初延续到年底。多家中国官媒本周接连发文剖析宏观经济数据与微观个体感受间的差异，"浙江宣传"公众号连发四篇长文驳斥唱衰中国经济的论调。（[联合早报](https://www.zaobao.com.sg/news/china/story20261128-10069706)）
+12. **国民党守住双北却失台中 蓝绿六都各赢三都**：台湾“九合一”地方选举结果揭晓，国民党在台北市与新北市守住执政权，但失去台中市，民进党在中部多地实现“蓝转绿”，选举结果被视为2028年总统大选的前哨战。（[联合早报](https://www.zaobao.com/news/china/story20261129-10073785)）
 
-13. **沈伯洋取消选前之夜引发资助争议**：民进党台北市长候选人沈伯洋的选前之夜因交通阻塞引发民怨而改线上举办，在野党质疑他事前考虑不周，舆论质疑他借此转移外界对他获取索罗斯金援的质疑。（[联合早报](https://www.zaobao.com.sg/news/china/story20261128-10069124)）
+13. **台湾九合一选举：国民党守住三都失台中 民进党“小胜”**：国民党在六个直辖市中守住台北、新北和桃园市，却意外丢掉台中市，民进党“小胜为胜”，国民党则凸显青黄不接的隐忧，党主席郑丽文表示将“彻底检讨”。（[联合早报](https://www.zaobao.com/news/china/story20261129-10073796)）
 
-14. **台北选前之夜蒋万安凯道造势**：台湾九合一选举投票前夕，国民党候选人蒋万安在凯道举行造势大会，民进党候选人沈伯洋以线上直播作最后冲刺。主办方宣布现场有15万人，卢秀燕、侯友宜和韩国瑜先后登台催票。（[联合早报](https://www.zaobao.com.sg/news/china/story20261127-10070421)）
+14. **绿营刘建国173票险胜翻转云林 蓝营张嘉郡拟申请验票**：台湾云林县长选举，民进党候选人刘建国以173票险胜国民党候选人张嘉郡，实现“蓝转绿”，张嘉郡因票数接近将依法申请验票。（[联合早报](https://www.zaobao.com/news/china/story20261129-10073846)）
 
-15. **央行：中国发展环境不确定性增多**：中国人民银行指出，中国面临的发展环境更加复杂，不确定、难预料因素增多，承诺保持流动性充裕，实施更加积极的财政政策和适度宽松的货币政策。（[联合早报](https://www.zaobao.com.sg/news/china/story20261127-10070183)）
+15. **《联合报》短评：国民党面临的绝非单纯地方执政版图消长**：台湾《联合报》分析称，国民党虽守住台北、新北，但失守台中及多个原有执政县市，这是政治认同与党内领导结构的全面警报，甚至直接冲击2028年总统大选布局。（[联合早报](https://www.zaobao.com/news/china/story20261129-10073828)）
 
-16. **沈伯洋线上造势吁市民改变台北命运**：沈伯洋星期五晚举行线上"市民之夜"，YouTube直播观看人数突破50万。他称台北已停滞很长一段时间，呼吁市民用手中的选票改变台北的命运。（[联合早报](https://www.zaobao.com.sg/news/china/story20261127-10070352)）
+16. **“洋流”外溢改写战局 台中失守牵动卢秀燕2028布局**：民进党籍台中市长候选人何欣纯攻下国民党执政八年的台中市，国民党政治明星卢秀燕的“本命区”被攻破，为其下一步进军2028年总统大选的可能性增添变数。（[联合早报](https://www.zaobao.com/news/china/story20261129-10073637)）
 
-17. **蒋万安：台北站在十字路口寸土不让**：国民党籍台北市长蒋万安星期五晚在凯道举行选前之夜造势晚会，现场人数突破15万。他指台北正站在关键十字路口，会"寸土不让，坚持到底"。（[联合早报](https://www.zaobao.com.sg/news/china/story20261127-10070334)）
+17. **“澳门老人去珠海养老每月补5000元”登大陆热搜**：澳门政府推出跨境养老服务计划，符合条件的长者到珠海养老每人每月可获5000元人民币补助，该消息登上中国大陆网络热搜，珠澳两地养老合作成新趋势。（[联合早报](https://www.zaobao.com/news/china/story20261129-10073817)）
 
-18. **中国央行下调大额存单认购门槛**：中国央行将大额存单认购门槛减半，个人起存金额从20万元降至10万元，机构投资者从1000万元降至500万元，进一步完善转让机制，提高普惠性和流动性。（[联合早报](https://www.zaobao.com.sg/news/china/story20261127-10070009)）
+18. **台湾九合一选举国民党拿下11县市 民进党增至10县市**：台湾九合一地方选举结果出炉，国民党虽保住三都执政权，但失守六个县市，最终拿下11个县市；民进党将执政版图扩大至10个县市，并扩大在中部的势力范围。（[联合早报](https://www.zaobao.com/news/china/story20261128-10073808)）
 
-19. **中国高尔夫球场为何又现关闭潮**：法新社记者在北京东枫国际体育园高尔夫练习场看到，园方根据相关部门要求已停止运营。员工称不缺少愿意花数千元购买会籍的会员，但对突然停业所知有限。（[联合早报](https://www.zaobao.com.sg/news/china/story20261127-10067770)）
+19. **中国知名论文“中县干部”多人落马 老县长遇事不决找“神婆”**：《南方周末》报道，中国知名博士论文《中县干部》中的“中县”河南省新野县，多位时任县委常委落马，当地官场流传老县长遇事不决请“神婆”指点的逸事。（[联合早报](https://www.zaobao.com/news/china/story20261128-10073782)）
 
-20. **北京全域禁存无人机外籍旅客被罚**：北京实施无人机"全域禁存"新规近两周，当地警方查获多起违规案件。一名外籍旅客携带四架无人机经北京转机出境，被没收无人机及罚款。（[联合早报](https://www.zaobao.com.sg/news/china/story20261127-10069589)）
-
----
-
-### 持仓动态与聚焦
-
-#### 个人持仓行情快照
-
-| 标的 | 代码 | 市场 | 最新价 | 涨跌幅 |
-|------|------|------|--------|--------|
-| 招商银行A | 600036 | A股 | 42.58 元 | **↓1.84%** |
-| 招商银行H | 03968 | 港股 | 52.05 港元 | **↓2.44%** |
-| 长江电力 | 600900 | A股 | 31.22 元 | **↓1.82%** |
-| 红利低波ETF易方达 | 563020 | A股 | 1.224 元 | **↓0.89%** |
-| QQQM | QQQM | 美股 | 268.05 美元 | **↑2.68%** |
-| SPY | SPY | 美股 | 728.32 美元 | **↑1.62%** |
-
-#### 持仓聚焦（未来催化）
-
-**银行｜汇丰称外汇市场走势难以解读，美元避险属性与美股联动交织（格隆汇）**
-
-**AI算力/光模块｜Anthropic股价重回IPO发行价上方，AI股反弹提振市场（格隆汇）**
-
-**券商/金融｜交易员缩减对美联储加息押注，预计明年晚些转向宽松（财联社）**
+20. **虽败选沈伯洋仍列绿营接班世代 下一步考验政治历练**：台北市长选举中，民进党候选人沈伯洋败给国民党籍现任市长蒋万安，但已被视为民进党新世代接班人选，如何延续声量、补足行政历练是下一步考验。（[联合早报](https://www.zaobao.com/news/china/story20261128-10073542)）
 
 ---
 
-### 估值水位与情绪
+## 二、深度观察专栏
 
-| 指数 | PE(TTM) | PE分位 | PB | PB分位 | 股息率 | 估值结论 |
-|------|---------|--------|-----|--------|--------|---------|
-| 红利低波 | 9.35 | 80.0% | 0.94 | 69.4% | 4.44% | 股息稳健 |
-| 中证红利 | 9.32 | 88.84% | 0.91 | 62.16% | 4.40% | 股息稳健 |
-| 中证白酒 | 22.82 | 27.0% | 4.28 | 5.2% | 4.14% | 深度低估 |
-| 沪深300 | 13.64 | 70.12% | 1.36 | 25.52% | 2.96% | 极贵 |
-| 中证500 | 26.96 | 56.88% | 1.97 | 53.64% | 1.71% | 偏贵 |
-| 创业板指 | 27.45 | 6.24% | 3.86 | 17.16% | 1.28% | 中性偏贵 |
-| 科创50 | 99.81 | 76.6% | 6.72 | 74.81% | 0.28% | 极贵 |
-| 恒生科技 | 16.82 | 2.01% | 1.85 | 0.91% | 1.27% | 偏低 |
-| 中概互联50 | 12.91 | 0.2% | 1.65 | 0.2% | 1.30% | 深度低估 |
-| 纳斯达克100 | 24.61 | 10.0% | 7.63 | 50.44% | 0.54% | 偏高 |
-| 标普500 | 22.10 | 20.72% | 5.00 | 81.4% | 1.12% | PB极贵 |
+### 法国陷入经济衰退
 
----
+法国总统大选一天天逼近，坏消息接踵而至：根据法国国家统计与经济研究所周五公布的数据，法国自第二季度起已陷入衰退。
 
-### QDII 溢价与申购额度监测
+不光如此，法国第三季度经济表现也低于预期，政府之前对全年经济增长的预测正面临挑战。
 
-**场内ETF溢价率**
+法国国家统计与经济研究所在详细报告中宣布，作为衡量经济活动及创造财富指标的国内生产总值（GDP），在第二季度持平、第一季度下降0.2%之后，第三季度又下降了0.2%。
 
-| ETF | 代码 | 溢价率 | 对比昨日溢价 | 评估 |
-|-----|------|-------|------------|------|
-| 纳指ETF国泰 | 513100 | 21.10% | ↑1.99% | ⚠️高溢价 |
-| 纳指ETF广发 | 159941 | 20.78% | ↑3.83% | ⚠️高溢价 |
-| 纳斯达克100ETF招商 | 159659 | 21.28% | ↑3.75% | ⚠️高溢价 |
-| 纳指科技ETF景顺 | 159509 | 45.34% | ↑5.63% | ⚠️高溢价 |
-| 标普500ETF博时 | 513500 | 11.59% | ↑2.37% | △溢价 |
-| 标普500ETF国泰 | 159612 | 11.10% | ↑2.36% | △溢价 |
-| 标普500ETF南方 | 513650 | 10.16% | ↑2.81% | △溢价 |
-| 标普生物科技ETF嘉实 | 159502 | 2.97% | ↑2.38% | — |
-| 标普信息科技LOF | 161128 | 16.11% | ↑4.03% | △溢价 |
-| 道琼斯ETF鹏华 | 513400 | 2.55% | ↑1.69% | — |
+因此，该机构下调了其对第三季度的初步预估，此前该预估显示经济下滑0.1%。
 
-QDII溢价整体偏高，最高溢价约45.34%（纳指科技ETF景顺），多只纳指系ETF溢价超20%，需警惕回落风险。
+法国国家统计机构提供的最新详细数据显示，法国自第二季度起已陷入所谓的“技术性”轻微衰退，其特征是国内生产总值连续两个季度下滑。
 
-**场外QDII申购额度（纳指100系+标普500系，各取5只）**
+事实上，国内生产总值在第一季度出现下滑，第二季度则小幅下降，分别降至6644亿欧元和6642亿欧元，而2025年第四季度为6657亿欧元。第三季度，该数值再次下降至6626亿欧元。
 
-| 简称 | 代码 | 最新净值 | 申购状态 | 日累计限额 | 对比昨日限额 |
-|------|------|---------|---------|-----------|------------|
-| 大成等权标普500c | 008401 | 2.7713 | 限大额 | 50元 | — |
-| 大成等权标普500a | 096001 | 2.7892 | 限大额 | 50元 | — |
-| 建信纳指100c | 012752 | 2.948 | 限大额 | 10元 | — |
-| 南方纳指100a | 016452 | 2.013 | 限大额 | 10元 | — |
-| 南方纳指100c | 016453 | 2.0036 | 限大额 | 10元 | — |
-| 摩根纳指100a | 019172 | 1.5463 | 限大额 | 10元 | — |
-| 摩根纳指100c | 019173 | 1.531 | 限大额 | 10元 | — |
-| 摩根标普500a | 017641 | 1.5898 | 限大额 | 10元 | — |
-| 摩根标普500c | 019305 | 1.5736 | 限大额 | 10元 | — |
-| 摩根美钞标普500 | 017642 | 0.2369 | 限大额 | 0元 | — |
+专家指出，这样一来，法国政府一直预测的今年0.5%的增长率难以实现，甚至连法国国家统计局预期的0.4%也难以达到，而法国央行目前预计的增长率将“在0.3%左右”。
 
-场外QDII额度整体收紧：10只均限大额，最高50元（大成等权标普500），申购偏紧。
+专家认为：“若要实现全年0.5%的增长，第四季度必须达到1.4%的增长率”。
 
-**热门全球QDII关注**
+法国经济部长罗兰·莱斯库尔对此表示：“这些数据印证了当前法国正处于一段艰难时期”，他列举了“能源冲击、热浪与干旱以及选举周期”等因素。
 
-| 简称 | 代码 | 最新净值 | 申购状态 | 日累计限额 | 对比昨日限额 |
-|------|------|---------|---------|-----------|------------|
-| 国富全球科技互联 | 021842 | 5.2548 | 限大额 | 200000元 | — |
-| 华安法国CAC40 | 021540 | 0.9834 | 限大额 | 100000元 | — |
-| 华宝致远 | 008254 | 1.3264 | 限大额 | 2000元 | — |
-| 广发全球精选 | 021277 | 4.7964 | 限大额 | 2000元 | — |
-| 浦银安盛全球 | 014002 | 2.7522 | 暂停申购 | 1000元 | — |
-| 华安德国DAX | 015016 | 1.8327 | 限大额 | 1000元 | — |
-| 建信新兴市场 | 018147 | 1.524 | 限大额 | 1000元 | — |
-| 汇添富全球移动互联 | 015202 | 4.1808 | 限大额 | 500元 | — |
-| 银华海外数字经济 | 016702 | 1.7011 | 限大额 | 500元 | — |
-| 华夏移动互联 | 002891 | 1.815 | 限大额 | 100元 | — |
-| 建信富时100 | 008706 | 1.418 | 限大额 | 100元 | — |
+但他同时强调：“能源生产的恢复正常、航空业的补涨，以及2027年农业的反弹，使我们有理由预期未来几个季度经济将出现复苏。”
 
-热门QDII申购偏紧：1只暂停申购（浦银安盛全球）、10只限大额，额度最高20万元（国富全球科技互联）。
+法国经济学家西尔万·贝尔辛格指出，在这般低迷的经济氛围中仍有一处“积极迹象”：受石油产品价格暂缓上涨的影响，法国11月通胀率同比降至2.9%，而10月为3.4%。
+
+他预计：“鉴于通胀预期并未显著上升，如果油价继续呈下降趋势，可以期待通胀率将迅速进一步回落。”
+
+（[法广中文](https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261127-%E6%B3%95%E5%9B%BD%E9%99%B7%E5%85%A5%E7%BB%8F%E6%B5%8E%E8%A1%B0%E9%80%80)）
