@@ -1,89 +1,219 @@
-# 2026年11月30日 星期一 全球金融资讯日报
+# 2026年12月1日 星期二 全球金融资讯日报
 
-查询时间（北京时间）：2026年11月30日 06:31
+查询时间（北京时间）：2026年12月1日 06:31
 
-**今日定性导语**：西班牙提前大选右翼阵营有望过半且投票率创逾40年新高，美南加州遭遇5.0级地震并引发多次余震，同时OPEC+2027年关键决议无进展与尼日尔宣布制裁中石油令双方石油合作争端升级。
+**今日定性导语**：全球主要权益市场多数上涨，其中韩国KOSPI指数大涨 **↑6.21%**，台湾加权指数上涨 **↑4.61%**，科创板指攀升 **↑5.63%**，而新兴市场股票指数连续第三个月下跌；国产算力与AI产业链加速迭代并带动订单增长，外资机构普遍看好中国股市盈利驱动的结构性机会；美股三大指数集体收涨且纳指领涨，存储芯片股表现强劲；港股外资连续7周净流入，估值利空获充分反映；大宗商品方面黄金白银及原油价格普遍回调，COMEX黄金11月累跌 **5.96%**。
 
 ---
 
-## 一、全球 Top20
+## 一、市场全景
+
+### A股收盘（11月30日）
+
+| 指数 | 最新价 | 涨跌幅 |
+|------|--------|--------|
+| 上证指数 | 3674.49 | ↑1.89% |
+| 深证成指 | 11153.74 | ↑3.14% |
+| 沪深300 | 4114.32 | ↑1.26% |
+| 科创50 | 1422.0 | ↑5.63% |
+| 创业板指 | 2542.18 | ↑4.02% |
+
+国产算力平台加快迭代，华为昇腾互联规模扩大、阿里发布新一代训推一体芯片，带动PCB等产业链订单增长；外资机构发布2027年中国股市策略，普遍看好盈利驱动结构性机会，AI科技板块被认为具备较高安全边际。
+
+### 美股收盘（12月1日凌晨）
+
+| 指数 | 最新价 | 涨跌幅 |
+|------|--------|--------|
+| 道琼斯工业 | 50823.73 | ↑0.10% |
+| 标普500 | 7344.73 | ↑0.65% |
+| 纳斯达克综合 | 24479.21 | ↑1.45% |
+
+三大指数集体收涨，纳指领涨。存储芯片股大涨，西部数据、希捷科技涨超10%；英伟达11月累跌超25%创2022年4月以来最大单月跌幅，苹果月线五连涨。Anthropic股价尾盘涨幅扩大至17%，创IPO以来最高收盘。
+
+### 港台市场（11月30日）
+
+| 指数 | 最新价 | 涨跌幅 |
+|------|--------|--------|
+| 恒生指数 | 22902.43 | ↑0.92% |
+| 恒生中国企业指数 | 7708.72 | ↑0.84% |
+| 恒生科技指数 | 3671.79 | ↑0.93% |
+| 台湾加权指数 | 41119.55 | ↑4.61% |
+
+海外资金持续进场，港股外资连续7周净流入，华尔街知名基金经理加仓腾讯、京东和比亚迪，摩根大通、高盛积极唱多。多家公募机构研判港股估值已充分反映流动性利空，后续盈利改善或成行情核心驱动力。
+
+### 全球其他市场（11月30日）
+
+| 指数 | 代码 | 最新价 | 涨跌幅 |
+|------|------|--------|--------|
+| 日经225 | N225 | 60070.53 | ↑2.32% |
+| 韩国KOSPI | KOSPI | 5221.17 | ↑6.21% |
+| 新加坡STI | STI | 4988.56 | ↓0.13% |
+| 欧洲STOXX 50 | SX5E | 6092.38 | ↑0.05% |
+| 德国DAX | GDAXI | 25364.88 | ↓0.30% |
+| 英国富时100 | FTSE | 10695.16 | ↓0.03% |
+| 法国CAC40 | FCHI | 8169.86 | ↑0.17% |
+
+新兴市场股票指数连续第三个月下跌，创2024年以来最长月连跌记录。欧洲央行行长拉加德表示通胀风险上行、经济增长风险下行，采取审慎政策方针仍然恰当。
+
+### 大宗商品与汇率
+
+| 品种 | 最新价/值 | 涨跌幅 |
+|------|-----------|--------|
+| WTI原油 | 82.485 | ↓0.72% |
+| COMEX黄金 | 3651.712 | ↓0.46% |
+| 布伦特原油 | 90.578 | ↓0.29% |
+| COMEX白银 | 43.162 | ↓1.24% |
+| 美元/离岸人民币 | 6.6517 | — |
+| 中国10Y国债收益率 | 1.584% | — |
+| 美国10Y国债收益率 | 4.94% | — |
+
+COMEX黄金11月累跌5.96%，白银11月累跌12.12%。美银预计2027年油价将出现10至20美元溢价，各国将向储备中每日注入约100万桶原油以补充因美伊冲突消耗的库存。美元指数30日上涨0.34%，收于104.389。
+
+---
+
+## 二、行业洞察
+
+### 全球 Top20
 
 **📌 谷歌精选**
 
-1. **西班牙提前大选右翼阵营有望过半，极右翼首次入局**：在已清点超过46%选票后的统计，中右翼人民党预计获得133席，极右翼呼声党预计获得50席，两党合计183席，超过176席的绝对多数门槛。如果右翼联盟顺利组阁，呼声党将成为独裁者佛朗哥1975年去世以来首个进入西班牙中央政府的极右翼政党，本次选举投票率超过78%，创40多年来新高。（[The New York Times](https://news.google.com/rss/articles/CBMid0FVX3lxTE1obm5idE84MnZhcEo2ZjhPWkZLMDNWSDMtSVRQVmZwQ2lFbTRueTZCT3VQdm9EaExaaXNKTDV1WWJuLTcwWFJaQWJXZHExT0JHX2JrN1Ryem42bG5ZcmhZMWppVDVQbjIteXRRVlVJS3BaZ1c0NWtF?oc=5)）
+1. **伊朗威胁若美国重启战争将引发"本世纪最大经济危机"**：伊朗最高安全官员誓言若美国重启冲突将制造"经济危机"，多家外媒实时追踪中东局势最新进展。（[CBS News](https://news.google.com/rss/articles/CBMie0FVX3lxTE1fc205UlFWb0JsQ3RoWFlzQ1RnZGNLMnVnWU8wbms2S2tUVmg3QnhLYlNqcThGLTM3Vm5CTkN0bzVQR21ac1RfZkE5cGRlcHlnRkxEc3lkeDA5M3RHc2gwTDZSeEZRYjdyZHVRU1c4VndTdTBlY2lzeDNiQQ?oc=5)）
 
-2. **美南加州遭遇5.0级地震，余震超90次**：一场5.0级地震于当地时间周日袭击洛杉矶曼哈顿海滩地区，目前地震局记录余震已超过90次，预计还将继续发生。强震导致当地道路与交通一度中断，多个社区建筑受损。（[ABC7 Los Angeles](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUGhnekk1eUxwbk0tVG9uU1ZHZ1RSNzZMQXdud29aMmN3ZTBSanNfUHpKYUdsVHE4ZTJlUU1UaFNGeTdfOHRQaERWdzFYSzU1cXpvWlp6bHlMNHJvdnhocERqV3dVTk9YYlR5ckJEdkhuVVZ0M0o3enRlTUlDUW1JMUxqSkNNZmJEazdwd1lqOFhRbVdKMTVNQVkydkgtY1Nuc1VxWnhObG9TSHRaN3VVU3lWR2tqWE9Zd1VmOTE5SnhEdE5NMW5XTjRsb3lfSDJwaXMwME04c2dZZEF5VlE?oc=5)）
+2. **西班牙大选败选后，总理辞去社会党领袖职务**：西班牙提前大选右翼获胜，现任总理辞去社会党领导人职务，右翼胜利引发欧洲政坛震动，与特朗普政府关系成为焦点。（[AP News](https://news.google.com/rss/articles/CBMiogFBVV95cUxQSFRSempXeV9KVENsMDl0NUR0WkxYVktXbjVOaWk1RGthWVhrM0RHT0lrM2RNdWgtcFpUR29FZ0R3ZnNZUHRwMWs3SnBOYV9lNGJVQTVJa0dtay1NQ2VSOXN4UjFmWTBTd3pLRjBtandoX0FaUVFxYzR5YlN2bnphcF9uWXBWZWF2d3JnVGRjd1o1ODVuWUFrcFQzenlfem5DQ2c?oc=5)）
 
-3. **以色列组阁谈判破裂，艾森科特退出与内塔尼亚胡的合作**：以色列前国防部长埃胡德·巴拉克阵营的联合政府谈判方艾森科特在与内塔尼亚胡会面后，宣布暂停联合组建政府的对话，令此前预期的团结政府计划告吹，以色列政局再度陷入僵局。（[The Washington Post](https://news.google.com/rss/articles/CBMitAFBVV95cUxNZjBHUnhRZzNHSU5IMmcxMWpmMktGU3lhSXVpLVhNRDdYc21mS2VlUjdRU1JhTmdMYk1EMEZqNTBZV2ExOVJqYXM1YzdPWTBkLUk1LTBvVFRUMTRsT0gyRzltNmFOcFJCR2MyYkVyQzNYeHBOeDZEZ0haenNnWnBoSDJLaFljZkZ1OGo1cTZzYVVuWmxXX3RfRmhIb2I1VEFfQndOZW12RzhTUjlldHNDS080Wlo?oc=5)）
+3. **Anthropic CEO延迟模型训练，呼吁AI安全护栏**：Anthropic暂停发布高级AI模型以改进安全性，CEO Amodei呼吁加强AI护栏，股价首次突破100美元。（[Axios](https://news.google.com/rss/articles/CBMiakFVX3lxTFBoNlJPWkRRTGI4RHEwZ2VNNEtnNjQ3TzlaTU5LODUzVC04NzJhbVR1RXJRQ0otaHRuUWNZc2NsbTkydzgzNExWRjI2YXp3aUtMcmFVLTJOT1BrUkt1Mmt0MWVaX2ZVSHp4NVE?oc=5)）
 
-4. **感恩节返乡高峰遭遇恶劣天气，预计大面积延误**：数百万美国人于感恩节期间出行，气象部门预计新一股风暴将影响东部多州，造成道路与航空大面积延误，交通安全部门已发出出行警告。（[NPR](https://news.google.com/rss/articles/CBMilwFBVV95cUxPSG9ZSEwtQWZwZnNOSnpRZ1JyWmUzVkJoYmVMV3kxS0J6XzRRdGxfWVo1N05NQlhPc21OWnFRZjU0LWpRbzk4aVdsNk5GdjQ4YlZzWURHRF9OVTlBUDRBNzBzaWpjUnBJazJ3U19VeEg4RFZWR09zNFlmMHQzMHh5RU9mTXJmQ2czejNoWm5rYkY2V1dWUDNZ?oc=5)）
+4. **英伟达被施压在国会听证前公布特朗普通话记录**：美国众议院情报委员会就黄仁勋听证会施压英伟达公布与特朗普的通话记录，黄仁勋出席听证会前政治压力增大。（[Ars Technica](https://news.google.com/rss/articles/CBMivgFBVV95cUxPUE1zTHU1VHowQnZ4bWg4YU1qeEVzUnFoNEVPRE5GZnVvQ182bXJGVzFKeDFpQ0F2U3VtWjlYYnZjc2JFTzRGRHBlNG9mMTdIc1FZZmsyRkg5M01QYmNoTGx1aER1YUVQTmVSRzR1U1RLTW9rMVZZcmw1cHY2Sk1ucUxVSHRtOXlzcjlBTUpMLTZkWVhfLW03NWFXVVFXLWVwM2NISFpRdFV4bVM0dzJOSEZ1d25seWxLRnVsUUZn?oc=5)）
 
-5. **伊朗空军基地袭击计划受挫，暴露其针对美军目标的局限**：《华盛顿邮报》分析指出，伊朗近期一次针对美军空军基地的袭击计划因情报和技术限制未能成功，反映出伊朗在打击美军目标上的既有雄心与现实短板。（[The Washington Post](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUnJjZ2xsb0FmZGx2U1lCaUVBR012alJSdlJjVVdyaF8zbm9TRHh2TkdXSl9KTWNFa21LZy03TTFrdlRVbExYUHF4TUdDcGRMRTBMdVl1RGdzdFJoVG9BRGZFNVUwVHIzRjZ3a0VSQ3l1NkFnMzR5d3NGbnRwUk02ZkxacWZJTVZScnZQa3JiMnFDUWtSUGJ5SnJxWVRaanNBMFUxSFNTVFJhaFE3WHlnTXAxM3hIZXZm?oc=5)）
+5. **美最高法院将裁定AR-15枪支是否受宪法保护**：最高法院将审理AR-15步枪是否属于宪法保护枪支范围，或决定其是否属于"不寻常危险"类别，结果可能改变美国枪支法律。（[NBC News](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSWNpUEVPeFJZY0pyOFpWVThRd2pDbFBZdll2UHduTWhpOGdHb0tES3RORXhNaC1nWlJLeDRWeHhRSERibkJweGJNd252Z3MtcnJ3R0NETVFYcG5mTVZ1Y2NYbi1DX3VzSVRpb25wV2FJaTVfREZVRW43OXRqUmM2Q091MldBWm9TamZxWmVkWnZYRi1ZMjVFWGYyRU5WSFBJOE5wUFg5Z3FmZVViREJCNFVlMHJXZkpGb0d1QTE1aHA?oc=5)）
 
-6. **民主党图谋在参议院实现“Blutah”反转，争夺关键席位**：多家媒体指出，民主党正策划在多个摇摆州的关键众参议员竞选中集中资源，试图实现一次“Blutah”级别的反转，以期改变参议院控制权，为后续立法铺路。（[Politico](https://news.google.com/rss/articles/CBMiowFBVV95cUxNT2J2VFRjSDVfSnphaUYtcklYdnd5a3F4M2VpOTVzSmYwc1Z4c2k2WUx1Tl9ma3Y1QlowOUxOX2FmbHNjSjdwQl9VSUVva1hvQmp6bkh5RGdkYUpRRTJlVWNTV3g0d2lvM0xRRl8zTVg4ZTJ1S0dtaW1CeGk4d2RCS1gyV29odGNfbXFwdDBNYW1wZ0RrZ1lRYlREVXF0RUVJRkNB?oc=5)）
+6. **联合国安理会就下任秘书长遴选举行第十轮投票，追平历史纪录**：安理会11月30日举行第十轮意向性投票，追平史上最多次数；阿联酋候选人努赛贝将常任理事国反对票从三票缩减至一票，哥斯达黎加候选人格林斯潘再遭两票反对。（[财联社](https://www.cls.cn/detail/2548868)）
 
-7. **美议员警告缺乏国际AI护栏将“非常危险”**：共和党众议员菲茨帕特里克警告，若国会不建立国际AI护栏体系，美国将进入“极其危险的境地”；与此同时，两党对AI监管的诉求面临参议院立法障碍，民主派呼吁在AI监管议题上达成一致。（[CBS News](https://news.google.com/rss/articles/CBMikAFBVV95cUxNaWUtS1N5TzhUclJEOHo1STVYRjUybXFUVk14NHB2M0lPOUMwNEgxQnR0VXVObUpMTkVWZ3ZicXBoNmZVLTBsSzhpaWZ4Q3I0aU9NYjFQYXVaLVlFcEZxakw2Q2lkb05EanJkQnRJdXBSQTJrUUlZREZNRW1ZamFsZTdWR1poT2ZjNm9OSVJoSng?oc=5)）
+7. **SpaceX计划采用Bloom能源系统为得州数据中心供电**：SpaceX提交申请，计划部署约4.3吉瓦Bloom燃料电池为星际基地超级计算设施供电，该设施将用于训练服务"星际思维"轨道数据中心卫星网络的AI模型。（[格隆汇](https://www.gelonghui.com/live/2786799)）
 
-8. **联合国国际刑事法院杜特尔特审判将开庭，菲律宾家庭寻求正义**：菲律宾前总统杜特尔特在联合国国际刑事法院的贩毒战争相关审判即将开庭，多个受害家庭呼吁法院作出公正裁决。BBC报道称，该审判将重新揭开其任内大规模执法争议的社会记忆。（[Al Jazeera](https://news.google.com/rss/articles/CBMirAFBVV95cUxOcW9vZUJIdFp1aVNPc3FudEZ2N2VpQkxyeUpBSDhtN1pZNUIwZl82UHFUVHl3NUM1NU5Ic2hBQ3EyRFhwSDRxWklxSEVFQnhJNzJZeXA0dGJfOGRobEtjYkV1TEVXN3RlVlNneU5rcE5UTjhzYktVTFNtcGhsOVlBNFRGR3BfMVhnaWVKTXVxN1hfazFIY2JkZEtUVG40UzI0aWpDZ09xRTllRndn0gGyAUFVX3lxTE9OUjg0Wlp3NGJ4eThGYU1GYkVzZjdjQktIWl9ESFNoMzFSenlLQXBtZ09VcHdLZ191RllVWWFNYUp0a0lxWHBWc19nbTBaSm8xOFQyODM0WG95V05fWFRka1VGdzNtQlJEVkpyT3pVNEhpT0JDbEg0VmNzeDY4WEJnVHpkZlNLbUsxT1Zib1pidWR1Ykk2ZnRvZldZeXdNaGdud19mZ3VPa3RyVzVkOWtJNVE?oc=5)）
+8. **美国监管机构查封United Fidelity Bank，First Citizens接盘资产**：联邦监管机构查封United Fidelity Bank，为2024年以来美国最大银行倒闭案，First Citizens Bank接手其资产，股价应声大涨。（[Yahoo Finance](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTl93Mzhkb1VPcWE3NXhKU0RBcUVVNjZaY0RQNDhFdVc0a19pWUtrR1RkdjNSTGNWX2M2RVRaU0s5djhndXc0eUt4TU8xMGpOMGt2X1MwU3ZOR0FGM0s3eDNCREdTclAxRjF1S3hXTEdBbmNCZGw2ODNpZG02aDdKZzVSdE1wa3RaMmVEU01nalJhVFpDQU5RVWJxN1FwcDlPSk0wWTBaV0R0ZjdyRjNEWDVOZnhBeFpXeEN3cTZNMEJqdlNmYzdlTF9wMmwxRjVHeFk3aU5CdldWeEJnQVE?oc=5)）
 
-9. **中国神舟二十三号搭载巴基斯坦航天员返航，巴基斯坦航天史开新章**：路透社报道，神舟二十三号于北京时间11月29日与中国空间站分离，巴基斯坦航天员齐尚·阿里成为首位进入地球轨道的巴基斯坦人，此次任务也是中巴航天合作的重要里程碑。（[Reuters](https://news.google.com/rss/articles/CBMivwFBVV95cUxQazdOTy1xdWJWZ0hZVkUtc21uZG1YOFhQMVVNZ3c1VVgyRDJrWXNEWXR3R3gzYS1fOGk1RDNfeDZoMng5ODNuWG9fM1FPLUZuYmV4TVdlNkhpci16R2JwREdEMmhDcy1ZSWk5aEpkWGZYWVNMaTUxMmVza0JTU01ZN3JQT0RxTXotZVlSZmNKbUYwMzgybVJYQjI1V0U3YWd1eGdTQnFxOTh3YnlzbWlzZE5oZUFGQ3hNNzhGYjRTYw?oc=5)）
+9. **也门胡塞武装宣称袭击沙特天然气站**：胡塞武装11月30日晚声明对沙特海米斯穆谢特天然气站实施精确打击，引发大规模火灾，称此举回应沙特此前对也门天然气及民用设施的持续袭击。（[财联社](https://www.cls.cn/detail/2548866)）
 
-10. **OPEC+ 2027年关键决议无进展，内部分歧显现**：路透社报道，OPEC+会议未能就2027年产量目标等关键决议达成进展，内部因增产节奏与油价分歧加剧，市场不确定性上升，多家分析机构警告油价或维持宽幅震荡。（[Reuters](https://news.google.com/rss/articles/CBMiugFBVV95cUxNLVd0djVRVUhUenVMUUhzbUtiV1JDbEozenJyMTNwUHRuMFdQdi16bGVrT0Y4SFN2UmFIcG1YSC0tYWRTVWdKLThRUUY3dGFHano0XzlLeUNmelIxS0pGR0xHdVpKVXIwTVNPdTByQ3M5MjFGMDV2VngySXJzM3ZoTG1tOWFaeDdyRTJJcUtHMUxHNFNvcVhqa2hxZHZtaUNsZWRRcFRlbTlMVVgtUEQ5Sm9xRHpCYl92Ync?oc=5)）
+10. **GTA 6将采用"横向"扩展模式而非仅在线版本**：Rockstar Games透露GTA 6内容扩展将采用"横向"模式，未来可能通过独立DLC形式扩展剧情和玩法，而非仅通过GTA Online。（[Forbes](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPekFyRXQ3NXVyMW84TEs0Q2F2UDdVSms5VTNVNS1lS0UxODktTGFRSGcwUWdBOFcwRFBZb3RPN2pIeFBjaTAtbGVnak9tNFVOdDcwVjNMRkdpMlI3SWVEVjZhZmN5YXY4VHpkX1d0LU4yYlVZd241OG9qTXA4anFEU2ZNdG9zRWc4VTBTMnNlNHMzQkJuM19RTXYxWGdZRmJ4Y3lhbVBIbkZNaHM?oc=5)）
 
 **📌 联合早报**
 
-11. **戴庆成：从大湾区走向大海岸？**：亚太经合组织（APEC）深圳峰会虽已落幕，但中国国家主席习近平在峰会宣布支持成立世界湾区经济合作联盟，持续引起广泛讨论。戴庆成撰文指出，有学者提出在粤港澳大湾区基础上，进一步联动福建、广西和海南，打造一条具有国际竞争力的华南沿海经济走廊，相关构想在香港社会获得一定认同。（[联合早报](https://www.zaobao.com.sg/news/china/story20261130-10076387)）
+11. **内蒙古党代会提出政治生态"海晏河清"愿景**：内蒙古党委书记王伟中在党代会报告中点名前党政一把手孙绍骋和王莉霞，强调深刻汲取违纪案件教训，持续推动政治生态全面重塑。（[联合早报](https://www.zaobao.com.sg/news/china/story20261201-10083483)）
 
-12. **国民党选举失利掀检讨声浪 民众党议员翻倍蓝白合成焦点**：台湾在野的中国国民党在“九合一”地方选举中失利，党内涌现检讨声浪。国民党秘书长李乾龙、副秘书长兼组织发展委员会主委李哲华请辞，但党主席郑丽文以后续立委补选及议长选举在即为由未准辞。国民党文化传播委员会主委陈以信星期天（11月29日）说，郑丽文现阶段将以选后各项工作为重，与党务团队共同为下一阶段的挑战做好准备。（[联合早报](https://www.zaobao.com.sg/news/china/story20261129-10077223)）
+12. **学者指国民党若回避两岸议题恐失2028大选战略先机**：国民党主席郑丽文因地方选举失败面临逼宫，学者指出国民党最擅长两岸和平议题但地方诸侯刻意回避，若继续自我设限将丧失2028年话语权。（[联合早报](https://www.zaobao.com.sg/news/china/story20261201-10083406)）
 
-13. **APEC后中日学界上海举行“战略对话” 分析：减少误判但非双边关系回暖**：日本民间非营利组织“言论NPO”在中国上海与中国学术界人士举行“日中战略对话”，这是日本NPO“东京—北京论坛”去年首次被延期后，为恢复双方对话可能性而启动的又一民间交流机制。有分析认为，在官方渠道关闭的情况下，上述民间学术交流能起到风险预警、减少误判的作用，但不代表两国关系有所突破。（[联合早报](https://www.zaobao.com.sg/news/china/story20261129-10076967)）
+13. **郑丽文指示选后检讨结束再调整党务人事**：国民党主席郑丽文决定让中央及地方党务主管暂时留任，待全面选后检讨结束后统筹调整人事，将从12月1日起走访各地与地方人士交换意见。（[联合早报](https://www.zaobao.com.sg/news/china/story20261130-10082561)）
 
-14. **“纸质短剧”走进中国校园 成人题材引家长担忧**：中国短剧热潮以纸质形式刮入校园，有商家将短剧截图配上台词，印制成“纸质短剧”册子，吸引手机被限用的中小学生购买。部分短剧涉成人题材，引发家长担忧。这些册子在学校附近的小卖部和文具店或电商平台出售，单本售价一至两元人民币（0.19至0.39新元）。（[联合早报](https://www.zaobao.com.sg/news/china/story20261129-10077181)）
+14. **港府推18项措施应对大规模网络攻击**：香港近期发生多起影响逾百万市民的个人资料网络攻击，港府公布18项强化措施，包括12月起为政府部门系统实施AI保安扫描，并为中小企业提供高风险系统免费扫描。（[联合早报](https://www.zaobao.com.sg/news/china/story20261130-10082817)）
 
-15. **国台办称九合一选举难挡统一大势 陆委会吁北京尊重台湾人民选择**：台湾九合一选举落幕，蓝绿阵营各有得失。中国大陆国台办就选举结果，称无论台湾政治格局如何变化，都阻挡不了统一的历史大势。台湾陆委会则呼吁北京尊重台湾人民的选择。国台办发言人张晗星期天（29日）就选举结果答记者问时说，北京将继续坚持一个中国原则和“九二共识”，深化两岸交流合作，反对台独分裂和外部势力干涉。（[联合早报](https://www.zaobao.com.sg/news/china/story20261129-10076858)）
+15. **中国对部分腿式机器人及相关软件技术实施出口管制**：中国商务部宣布对采用一条或多条腿移动机器人及相关软件系统实施出口管制，12月29日起生效，管制对象包括特定技术条件的足式机器人和轮足机器人。（[联合早报](https://www.zaobao.com.sg/news/china/story20261130-10082792)）
 
-16. **尼日尔宣布制裁中石油 双方石油合作争端升级**：西非国家尼日尔军政府宣布对中国石油天然气集团（中石油）及其子公司实施制裁，包括收回尚未开发油田的开发权，以及停止承担原油出口管道的维护和融资成本。尼日尔政府指中石油未能履行石油合作协议，也未将逾50亿美元（约64.5亿新元）的石油出口收入汇回尼日尔，双方持续两年的石油合作争端进一步升级。（[联合早报](https://www.zaobao.com.sg/news/china/story20261129-10076958)）
+16. **联合国教科文组织非遗大会首次在华厦门开幕**：第21届非遗大会11月30日在厦门开幕，130多个国家2000余位代表参会，习近平致贺信强调保护传承利用非物质文化遗产。（[联合早报](https://www.zaobao.com.sg/news/china/story20261130-10082766)）
 
-17. **河北省委换届 “75后”沧州市委书记刘靖跻身副省级**：中共河北省委完成换届，四名官员新晋省委常委，其中现年50岁的沧州市委书记刘靖，主政沧州仅半年便跻身副省级干部行列。据《河北日报》报道，罗文当选省委书记，赵辰昕和常斌当选省委副书记。刘靖出生于1975年12月，长期在河北任职，2021年获中共中央组织部授予“全国优秀县委书记”称号。（[联合早报](https://www.zaobao.com.sg/news/china/story20261129-10076884)）
+17. **深圳文化雄心：从经济特区到艺术之城**：深圳近年密集建设国际美术馆、自然博物馆、太子湾美术馆等，京东美术馆和融美术馆预计明年开放，从"建工厂盖高楼"转向"建博物馆美术馆"。（[联合早报](https://www.zaobao.com.sg/news/china/story20261130-10081626)）
 
-18. **本田在华销量连续下滑 拟未来两年在中国推出11款新车**：日本汽车制造商本田在中国市场持续面临销售困境，公司宣布将在2027年至2028年间向中国市场投放11款新车，并进一步引入中国科技企业的智能驾驶技术，力图扭转销量持续下滑的颓势。截至今年10月，本田在华新车销量已连续33个月同比下滑。（[联合早报](https://www.zaobao.com.sg/news/china/story20261129-10075567)）
+18. **DeepSeek扩大AI代理团队招聘，加速布局自动化办公**：DeepSeek在杭州和北京招聘"办公代理"和"电脑操作代理"团队开发人员，旨在打造能起草文档、制作幻灯片的AI代理，与Anthropic和OpenAI展开更直接竞争。（[联合早报](https://www.zaobao.com.sg/news/china/story20261130-10082693)）
 
-19. **国民党地方选举失利 郑丽文取消访英行程**：台湾国民党在九合一地方选举中表现不如预期，党主席郑丽文决定取消原定星期三（12月2日）启程赴英国访问的行程，优先处理选后党务工作。综合《联合报》《自由时报》报道，国民党文化传播委员会主委陈以信星期天（11月29日）说，郑丽文半年前接获母校剑桥大学辩论社（Cambridge Union）的演讲邀请，原定访英期间拜会英国政府、与国会议员交流。（[联合早报](https://www.zaobao.com.sg/news/china/story20261129-10076413)）
+19. **台湾指小红书未改善防诈措施，无限期维持封锁**：台内政部声明小红书未改善用户防诈骗措施，原定12月3日到期的封锁措施无限期延长，封锁实施前后诈骗通报数据对比显示措施有效。（[联合早报](https://www.zaobao.com.sg/news/china/story20261130-10082517)）
 
-20. **国民党台中市长交棒失利 蓝委称不影响党内组“反郑联盟”**：台湾九合一地方选举落幕，国民党失守台中市等六个原先执政的县市，党内要求主席郑丽文为败选负责的声浪随之浮现。尽管台中市长卢秀燕交棒失利，被认为削弱了她挑战郑丽文的政治筹码，但有国民党立委透露，这并不影响党内集结地方首长、筹组“反郑联盟”的方向。（[联合早报](https://www.zaobao.com.sg/news/china/story20261129-10075468)）
+20. **中国制造业PMI连续第二个月陷萎缩**：11月制造业PMI由上月49.3小幅升至49.4但仍处收缩区间，高技术制造业PMI录得50.9，消费品和高耗能行业分化，"产强需弱"格局未改。（[联合早报](https://www.zaobao.com.sg/news/china/story20261130-10081186)）
 
 ---
 
-## 二、深度观察专栏
+### 持仓动态与聚焦
 
-### 西班牙议会选举初步计票显示：人民党与极右翼呼声党合计有望过半 投票率创逾40年新高
+#### 个人持仓行情快照
 
-西班牙周日（11月29日）举行提前议会选举。部分计票结果显示，中右翼人民党有望赢得最多议席。如果与极右翼呼声党联合组阁，两党有望掌握议会多数，呼声党也将成为佛朗哥时代结束以来首个进入西班牙中央政府的极右翼政党。西班牙内政部宣布，本次选举投票率超过78%，为40多年来最高。
+| 标的 | 代码 | 市场 | 最新价 | 涨跌幅 |
+|------|------|------|--------|--------|
+| 招商银行A | 600036 | A股 | 41.99 元 | ↓1.39% |
+| 招商银行H | 03968 | 港股 | 51.95 港元 | ↓0.19% |
+| 长江电力 | 600900 | A股 | 31.03 元 | ↓0.61% |
+| 红利低波ETF易方达 | 563020 | A股 | 1.218 元 | ↓0.49% |
+| QQQM | QQQM | 美股 | 270.85 美元 | ↑1.04% |
+| SPY | SPY | 美股 | 732.92 美元 | ↑0.63% |
 
-法新社报道，在已清点超过46%选票后的统计，人民党预计获得133席，呼声党预计获得50席，两党合计183席，超过取得绝对多数所需的176席。社会党预计获得118席。路透社援引西班牙内政部公布的数据，在已统计26.3%选票的情况下，预计人民党将获133席，呼声党将获48席，两党合计181席。执政的社会党预计获114席。西班牙议会共有350席，单一政党或政党联盟至少需要176席才能取得绝对多数。
+#### 持仓聚焦（未来催化）
 
-这场选举是未来一年欧洲多场可能让极右翼政党进一步扩大势力的选举中的第一场。法国将于明年4月举行选举。
+**AI算力/光模块｜国产算力平台迭代，华为昇腾互联规模扩大、阿里发布真武V900芯片，PCB订单需求持续增长（财联社）**
 
-西班牙内政部宣布，本次选举投票率超过78%，为40多年来最高。
+**半导体/AI芯片｜存储芯片股集体大涨，西部数据、希捷科技单日涨超10%，11月仍累跌但短期反弹强劲（财联社）**
 
-法新社记者看到，多处投票站全天排起长队。截至下午6时，投票率已达68.15%，比2023年上届选举同期高出15个百分点，创1986年开始公布分时段投票率以来的同期新高。西班牙议会选举投票率的最高纪录仍是1982年，当年投票率接近80%，社会党人冈萨雷斯首次赢得大选。
+**美股宽基｜对冲基金一个月来首次净买入美股，摩根士丹利称调整或已结束，重新看好半导体及周期股（财联社）**
 
-路透社援引西班牙公共电视台委托，于11月13日至28日对1.95万人展开调查预计，人民党将获131至136席，呼声党将获44至48席，两党合计将获175至184席。取得议会绝对多数需要176席。即将卸任的西班牙首相桑切斯领导的社会党预计将获119至124席。
+**银行｜美国监管机构查封United Fidelity Bank，2024年以来最大银行倒闭案，First Citizens接盘资产股价大涨（Yahoo Finance）**
 
-人民党组阁或需极右翼支持
+---
 
-这场选举在西班牙政坛高度两极分化之际举行。选前数月，多数民调预计，费霍领导的人民党将赢得最多席位，但难以取得绝对多数。如果这一预测成真，费霍可能寻求与阿瓦斯卡尔领导的极右翼政党“呼声党”联手组阁。
+### 估值水位与情绪
 
-人民党曾在2023年选举中位居第一，但未能争取到组阁所需的议会支持。此次呼声党有望扩大议席。该党利用民众对社会现状的不满以及日益强烈的反移民情绪争取支持。如果呼声党进入政府，这将是独裁者佛朗哥1975年去世以来西班牙政坛的一次重大转折。
+| 指数 | PE(TTM) | PE分位 | PB | PB分位 | 股息率 | 估值结论 |
+|------|---------|--------|-----|--------|--------|---------|
+| 红利低波 | 9.26 | 79.76% | 0.93 | 68.68% | 4.51% | 股息稳健 |
+| 中证红利 | 9.23 | 87.80% | 0.90 | 60.36% | 4.44% | 股息稳健 |
+| 中证白酒 | 22.76 | 26.68% | 4.27 | 4.96% | 4.15% | 深度低估 |
+| 沪深300 | 13.71 | 70.76% | 1.36 | 27.72% | 2.94% | 极贵 |
+| 中证500 | 27.97 | 61.08% | 2.05 | 60.32% | 1.65% | 偏贵 |
+| 创业板指 | 28.54 | 10.00% | 4.02 | 20.44% | 1.23% | 中性偏贵 |
+| 科创50 | 105.14 | 77.57% | 7.08 | 80.91% | 0.26% | 极贵 |
+| 恒生科技 | 17.01 | 2.14% | 1.87 | 1.04% | 1.25% | 偏低 |
+| 中概互联50 | 13.04 | 28.00% | 1.66 | 28.00% | 1.29% | 深度低估 |
+| 纳斯达克100 | 25.14 | 12.88% | 7.79 | 52.64% | 0.52% | 偏高 |
+| 标普500 | 22.45 | 22.32% | 5.08 | 83.04% | 1.10% | PB极贵 |
 
-现任首相、社会党人桑切斯当天在马德里投票后表示，这场选举“对西班牙和欧洲都十分重要”，他呼吁选民向有望上台的右翼和极右翼“发出明确信号”。费霍则呼吁选民投票时“不要忘记过去”，暗指桑切斯上一任期内接连出现的司法丑闻。阿瓦斯卡尔也呼吁选民踊跃投票，“免得明天后悔”。
+---
 
-住房、生活成本和移民成选战焦点
+### QDII 溢价与申购额度监测
 
-执政八年的桑切斯受到身边人士卷入腐败案件、住房危机和生活成本压力的冲击。不到一年内发生的两起严重铁路事故也震动全国。竞选期间，桑切斯着重强调经济增长和政府在社会政策上的成果，警告右翼上台可能带来“倒退”。
+**场内ETF溢价率**
 
-今年夏天休达发生的移民危机，以及近期经海路抵达加那利群岛的移民人数大幅回升，也使移民问题成为选战焦点。
+| ETF | 代码 | 溢价率 | 对比昨日溢价 | 评估 |
+|-----|------|-------|------------|------|
+| 纳指ETF国泰 | 513100 | 21.05% | ↓0.05% | ⚠️高溢价 |
+| 纳指ETF广发 | 159941 | 19.94% | ↓0.84% | △溢价 |
+| 纳斯达克100ETF招商 | 159659 | 19.74% | ↓1.54% | △溢价 |
+| 纳指科技ETF景顺 | 159509 | 43.27% | ↓2.07% | ⚠️高溢价 |
+| 标普500ETF博时 | 513500 | 10.55% | ↓1.04% | △溢价 |
+| 标普500ETF国泰 | 159612 | 9.87% | ↓1.23% | △溢价 |
+| 标普500ETF南方 | 513650 | 8.86% | ↓1.30% | △溢价 |
+| 标普生物科技ETF嘉实 | 159502 | 1.26% | ↓1.71% | — |
+| 标普信息科技LOF | 161128 | 14.41% | ↓1.70% | △溢价 |
+| 道琼斯ETF鹏华 | 513400 | 2.20% | ↓0.35% | — |
 
-西班牙是欧洲少数由左翼执政的主要经济体之一。如果西班牙政权易手，欧洲保守派和极右翼势力的上升势头将进一步增强。未来数月，欧洲还将迎来法国总统选举以及波兰和意大利的议会选举。
+QDII溢价整体偏高，最高溢价43.27%（纳指科技ETF景顺），2只>20%高溢价需警惕回落风险，10只全部较昨日回落。
 
-（[法广中文](https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261129-%E8%A5%BF%E7%8F%AD%E7%89%99%E8%AE%AE%E4%BC%9A%E9%80%89%E4%B8%BE%E5%88%9D%E6%AD%A5%E8%AE%A1%E7%A5%A8%E6%98%BE%E7%A4%BA%20%E4%BA%BA%E6%B0%91%E5%85%9A%E4%B8%8E%E6%9E%81%E5%8F%B3%E7%BF%BC%E5%91%BC%E5%A3%B0%E5%85%9A%E5%90%88%E8%AE%A1%E6%9C%89%E6%9C%9B%E8%BF%87%E5%8D%8A%20%E6%8A%95%E7%A5%A8%E7%8E%87%E5%88%9B%E9%80%BE40%E5%B9%B4%E6%96%B0%E9%AB%98)）
+**场外QDII申购额度（纳指100系+标普500系，各取5只）**
+
+| 简称 | 代码 | 最新净值 | 申购状态 | 日累计限额 | 对比昨日限额 |
+|------|------|---------|---------|-----------|------------|
+| 大成等权标普500c | 008401 | 2.8001 | 限大额 | 50元 | — |
+| 大成等权标普500a | 096001 | 2.8181 | 限大额 | 50元 | — |
+| 建信纳指100c | 012752 | 3.0185 | 限大额 | 10元 | — |
+| 南方纳指100a | 016452 | 2.0624 | 限大额 | 10元 | — |
+| 南方纳指100c | 016453 | 2.0527 | 限大额 | 10元 | — |
+| 摩根纳指100a | 019172 | 1.5826 | 限大额 | 10元 | — |
+| 摩根纳指100c | 019173 | 1.5669 | 限大额 | 10元 | — |
+| 摩根标普500a | 017641 | 1.6123 | 限大额 | 10元 | — |
+| 摩根标普500c | 019305 | 1.5959 | 限大额 | 10元 | — |
+| 摩根美钞标普500 | 017642 | 0.2404 | 限大额 | 0元 | — |
+
+场外QDII额度整体偏紧：10只均限大额，最高50元（大成等权标普500），无不限购，限额较昨日持平。
+
+**热门全球QDII关注**
+
+| 简称 | 代码 | 最新净值 | 申购状态 | 日累计限额 | 对比昨日限额 |
+|------|------|---------|---------|-----------|------------|
+| 华安法国CAC40 | 021540 | 0.9881 | 限大额 | 100000元 | — |
+| 国富全球科技互联 | 021842 | 5.3937 | 限大额 | 10000元 | — |
+| 华宝致远 | 008254 | 1.3541 | 限大额 | 2000元 | — |
+| 广发全球精选 | 021277 | 4.9303 | 限大额 | 2000元 | — |
+| 浦银安盛全球 | 014002 | 2.8059 | 暂停申购 | 1000元 | — |
+| 华安德国DAX | 015016 | 1.8463 | 限大额 | 1000元 | — |
+| 建信新兴市场 | 018147 | 1.627 | 限大额 | 1000元 | — |
+| 汇添富全球移动互联 | 015202 | 4.2964 | 限大额 | 500元 | — |
+| 银华海外数字经济 | 016702 | 1.7437 | 限大额 | 500元 | — |
+| 华夏移动互联 | 002891 | 1.891 | 限大额 | 100元 | — |
+| 建信富时100 | 008706 | 1.4282 | 限大额 | 100元 | — |
+
+热门QDII申购偏紧：1只暂停申购（浦银安盛全球）、10只限大额，额度最高10万元（华安法国CAC40）。
