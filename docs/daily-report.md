@@ -1,217 +1,77 @@
-# 2026年12月5日 星期六 全球金融资讯日报
+# 2026年12月6日 星期日 全球金融资讯日报
 
-查询时间（北京时间）：2026年12月5日 06:32
+查询时间（北京时间）：2026-12-06 06:31
 
-**今日定性导语**：全球主要金融市场集体回调，其中A股三大指数集体收跌且创业板指**↓4.48%**，美股三大指数因科技股领跌走低，纳斯达克综合指数下挫**↓2.37%**，亚太及港台主要股指同步震荡走弱；英伟达因财务内控缺陷推迟提交10-Q文件并重挫近8%，拖累全球半导体产业链与科技风格显著承压；美国11月非农就业人数减少6000人且失业率超预期，就业市场意外转弱引发市场对美联储降息路径的重新评估；国际贵金属期货普遍逆势收涨，COMEX黄金主力合约录得**↑1.31%**的涨幅。
-
----
-
-## 一、市场全景
-
-### A股收盘（12月4日）
-
-| 指数 | 最新价 | 涨跌幅 |
-|------|--------|--------|
-| 上证指数 | 3618.69 | **↓1.24%** |
-| 深证成指 | 10701.06 | **↓3.03%** |
-| 沪深300 | 4005.79 | **↓1.33%** |
-| 科创50 | 1361.08 | **↓1.60%** |
-| 创业板指 | 2354.09 | **↓4.48%** |
-
-A股三大指数集体收跌，创业板指领跌超4%。市场避险情绪升温，叠加美股半导体板块剧烈波动，拖累A股科技成长风格显著承压。富时A50期指夜盘微涨0.32%，显示投资者对A股次日开盘持谨慎观望态度。
-
-### 美股收盘（12月5日凌晨）
-
-| 指数 | 最新价 | 涨跌幅 |
-|------|--------|--------|
-| 道琼斯工业 | 50760.79 | **↓0.77%** |
-| 标普500 | 7297.07 | **↓1.47%** |
-| 纳斯达克综合 | 24186.78 | **↓2.37%** |
-
-美股三大指数集体收跌，科技股领跌。费城半导体指数大跌6.4%，英伟达因内控缺陷推迟提交10-Q文件，股价重挫近8%。Cheniere Energy和Roivant Sciences料将纳入标普500指数。
-
-### 港台市场（12月4日）
-
-| 指数 | 最新价 | 涨跌幅 |
-|------|--------|--------|
-| 恒生指数 | 22272.52 | **↓1.17%** |
-| 恒生国企指数 | 7459.12 | **↓0.97%** |
-| 恒生科技指数 | 3469.14 | **↓1.38%** |
-| 台湾加权指数 | 40963.46 | **↓2.57%** |
-
-港股与台股同步回调，恒指失守22300点，恒生科技指数跌幅超1%。台股跌幅较大，受全球半导体产业链动荡影响。中概股方面，利弗莫尔中概股龙头指数收跌2.08%，万国数据跌超6%。
-
-### 全球其他市场（12月4日）
-
-| 指数 | 代码 | 最新价 | 涨跌幅 |
-|------|------|--------|--------|
-| 日经225 | N225 | 59944.51 | **↓2.70%** |
-| 韩国KOSPI | KOSPI | 5241.55 | **↓5.01%** |
-| 新加坡STI | STI | 5008.42 | **↓0.13%** |
-| 欧洲STOXX 50 | SX5E | 6201.04 | **↓0.32%** |
-| 德国DAX | GDAXI | 25941.37 | **↑0.50%** |
-| 英国富时100 | FTSE | 10976.26 | **↑0.46%** |
-| 法国CAC40 | FCHI | 8359.14 | **↓0.08%** |
-
-全球市场分化，亚太主要股指因半导体抛售大跌，韩国KOSPI跌幅超5%创近期纪录。欧洲市场相对抗跌，德国DAX小幅收涨，英国富时100亦微升。
-
-### 大宗商品与汇率
-
-| 品种 | 最新价/值 | 涨跌幅 |
-|------|-----------|--------|
-| WTI原油 | 82.96 美元/桶 | **↓1.66%** |
-| COMEX黄金 | 3820.24 美元/盎司 | **↑1.31%** |
-| 布伦特原油 | 91.06 美元/桶 | **↓2.02%** |
-| COMEX白银 | 46.51 美元/盎司 | **↑0.27%** |
-| 美元/离岸人民币 | 6.6660 | — |
-| 中国10Y国债收益率 | 1.558% | — |
-| 美国10Y国债收益率 | 5.08% | — |
-
-国际贵金属期货普遍收涨，COMEX黄金涨2.16%，本周累涨约4%。国际原油期货结算价收跌，WTI跌1.43%。CFTC数据显示投机者对原油净多头头寸略有增加。
+**今日定性导语**：今日主线显示美国国内安全与政治人事议题交织：胡德堡枪击案罪犯哈桑被执行死刑（美军**65年**来首次、枪决方式），F-16在霍尔木兹海峡附近坠毁且飞行员获救，特朗普在里根图书馆辩护外交政策并调整白宫新闻秘书等人事；美国社会安全事件仍密集，联合健康保险公司枪手曼吉奥内认罪后请求不超过**25年**监禁，ICE在圣安东尼奥开枪致一男子危重，纽约地铁袭击案受害者去世。中国方面，福建沈海高速隧道火灾致**26人**遇难、河南封丘医院代孕案涉案人员被采取刑事强制措施，同时CR450动车组完成设计定型、055型驱逐舰首次向公众开放。涉外与区域层面，中国指菲海警干扰“探索二号”科考船并采取喊话、水炮等措施，中国驻法使馆驳斥法媒间谍指控并提出严正交涉，赖清德称面对外在威胁台湾不能退缩。
 
 ---
 
-## 二、行业洞察
-
-### 全球 Top20
+## 一、全球 Top20
 
 **📌 谷歌精选**
 
-1. **美国11月就业数据疲软，就业市场意外转弱**：美国11月非农就业人数减少6000人，此前月份数据也被下修，显示就业市场明显降温。此数据对美联储利率路径产生重大影响，市场需重新评估降息节奏。（[Yahoo Finance](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaVI5ZTM5Tk1DTHUteU5rS016eEFfQkRBSzlCRlZTSnZoZzhMNjRiS3FZTTZsejRDakpMLUd0MENZdVdHQjl4cWhKazhaSWZhNDRnUGNRTDlRcjUwdTR3WDFENEZ1QzdCSjFXbEo4cExNX3ZwZlBZZm9Fb0ZXMWhtZTJuNkh0bjVlX0RmS0FwX3hWOHEzRzRoZnpsUk51bmJhbWdPSkdzMzE5Z0tPVUtMeU5mS0hjaDBDdEdJZEt1akk?oc=5)）
+1. **胡德堡基地枪击案罪犯哈桑被执行死刑**：2009年在德克萨斯州胡德堡枪杀13人的尼达尔·哈桑被执行死刑，这是美军65年来首次执行死刑，也是二战以来首次采用枪决方式。（[CBS News](https://news.google.com/rss/articles/CBMigAFBVV95cUxPVW03MnBYenRicHBPdVRrTFVCOEY1WDdDYV9nVTJjekdGTEVFdkhpYVZmSlVDV3FuRldVclpBSTRlUHllQ3FRcUVfdENHTDFhSW1IcUZMWXNDNU5meWp3UEdieVlReUZhM0xOaFNqeTZxTlJoRk9WbU5La2ZLSHAxRw?oc=5)）
 
-2. **英伟达因内控缺陷推迟提交季度10-Q文件**：英伟达确认推迟提交季度10-Q文件，发现财务报告内部控制存在重大缺陷，高级管理层未能确立适当的高层管理基调。公司正在重新评估信息披露内容，计划在延期提交期限内完成。（[Semafor](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZTlsQktkYzVHSUZfV0huNE8zWFZNMFZJRTN3OEVNNjN5QjBiczhqMkFBQTBldk5XdTJnYVVxVk5nS0ZaM3JlNjQ0TmMzRXQ0VG1OaTczSW9NRF90QXlZU1FmWE9Gdk1weGkxWlRVOE1za3NGaGZRRUNzeElRemhHOFU5NzhQS1pXOUlwVnpmV214dTJ2MGZSWnk3ZDNzY0RHVjdFLUk3NlpRNm1pOXVOd19nb0VpNnhvbHZodFJNNkI3Skk?oc=5)）
+2. **美军F-16战机在伊朗附近坠毁**：美军一架F-16战机在靠近伊朗的霍尔木兹海峡附近坠毁，飞行员已成功获救，美军正在对事件展开调查。（[Reuters](https://news.google.com/rss/articles/CBMiugFBVV95cUxPaEpFRVBXWlZuTWFoTjF0NDVJamMxcmR5NUZIMENuelJaMU83dURHQjlkbGdZbUxpRFVtVnpKZzdTU2FLLUdJWE1rTjdneEprWXpLdzVNa0cwN1dXS0RuZFFUUjQzNGw5VHN2alJhclZjRmo1VWU3N3VUQXNJamJqemlFUS16LVd1cnY3M3VjSkVQSDYzYWp2S0VoclVVcnRZSXpTNU9LYUZKR0ZvZE15NGYzUzVFQ3BFd0E?oc=5)）
 
-3. **道指跌近400点，纳指因英伟达领跌科技股下跌2%**：美股三大指数集体收跌，费城半导体指数大跌6.4%，英伟达重挫近8%创11月20日以来最大跌幅。ARM跌超10%，AMD跌超8%，英特尔跌超7%，光通信、存储、半导体板块全面下挫。（[CNBC](https://news.google.com/rss/articles/CBMid0FVX3lxTFBFbDlLX1dkMmdLMVhtUkpPNHlRQUdhNi1COF9CZU1EMXo5X2RJQ2Y2Z0Vtbm1GM0FBNFo2VmtGcm1lSXFvT3ZLT1V3TjVvdmtidUdoREktMWhRUnBqNVN0NVJFQUljUmZiNGdrUC1jWVN2bkpQcWY00gF8QVVfeXFMT3RMbzFIMEJJUFR1eko2eDNIeGpXanpsSTNHbll1YVBGUnpMTkU5aUxkY1pBdV9GY2xDclVPTUwzaXJWZlFzRXUzR3RWQzdTTXJEWS1JdEhaX29iSFhmelhla2Q1alotcDlBYldROGlqWGdrdXFvaTJ0RU1TQw?oc=5)）
+3. **美医保巨头枪手曼吉奥内请求从轻判决**：枪杀联合健康保险公司总裁汤普森的28岁嫌疑人曼吉奥内认罪后请求法官判处不超过25年监禁，并在信件中向死者家属道歉，同时表示自己不是英雄。（[NPR](https://news.google.com/rss/articles/CBMif0FVX3lxTE83WFdRZ2N6bTBHc0ZZRXBtcDI2NF82MFFaMnBNYnFRcDVWUmpCMEJGN0VNMHBUR052NklMbEgxUzlyYnh5QmJBa2RQQ3dYN1FoUW9sMnV4dmlzVU4yWWR3QWl6NEtBdU9oRW1WOGVSVk9mYlB1YXpKU3VrTnhEZVU?oc=5)）
 
-4. **俄罗斯威胁英法将对其采取“报复性行动”**：俄罗斯就一段据称是英国首相伯纳姆与法国总统马克龙通话的假录音威胁英美法采取报复行动。莫斯科指责西方歪曲事实，但英国和法国均否认该通话发生过。（[The Guardian](https://news.google.com/rss/articles/CBMipgJBVV95cUxQcmNYSjZSTUs5VjBIRUV2eE9CN2lKdWFPTmNmUlVGTllEZjVKc0tPemlZZUF1UERxa1BuS3lGd29Kd3NMUVVsUG5MQlA4cmFfY3FyTk9PSG1Ed2JHUzhySjFual9WUUpVbUFUTkhoS0lzVk1GaTVWbkJHblNfa0pjRUItNGRFX3BLTEp2QXpIQTlJZWg5WWhKdFJ2YVJaZ3dLb0poNFRzYTB1RHVfTFVtV21LbjV3OUpnbjY3X0t1dEZzaUNsQks0S284Wi13UUFhR1VETEhENVUxbnM1WHllNmhmbWQ0bVJvMmN0eFdOc2FQTFM4U0IzeUp6WFRnV0tfNW50Ni1zYVBLcWdQZlhyd2dyd0tqLUVoeXhmVmE5NC15TU9aYUE?oc=5)）
+4. **特朗普发布多项行政命令调整地名**：在约翰·韦恩的名字从机场移除数天后，特朗普采取行政行动，将加利福尼亚州的一处国家森林重新命名以纪念约翰·韦恩。（[NBC News](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVlRGT3BmRGpZaGFaalJJRmhROFpzbWd4aWhfMXM2X1lyNjhZR0pMamR0bjdMWXlTV1gyTE16VFZNaXQzZHJQNHh4RkxpdldxZDJ4cUxodnF4ZlQ2WldUdUF6NFh1TVgzQTRZME1vYWp0cUZlLWNQV2FqOGR5LWduQ1p6dEtjMW5DczV4ZVFXZ25YSjBZalRJQl9SanN6UjJHLUs3MjBfOEtRdUVWSVJOUzQzTXpaOTk4WkRHTkliN0FyZzBUUmZDcVN4SUhFOXJZ?oc=5)）
 
-5. **俄罗斯主要核武器研究中心发生爆炸，致5人死亡**：俄罗斯主要核武器研究中心发生爆炸，造成5人死亡，但官方表示没有辐射泄漏。事件引发对核设施安全的担忧。（[AP News](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQnl5LXlEZGI0bERSN3owTUJEeHpidk95UzNhYzlSaFE0XzZ4VnNXekY4NURUYmNEMjZPZ3BnVkdfYjZpcHFPUUpJT3BodnRwdzFYdmlodG1LVXR0SUY5SVZPb2sxanZIU3VWZVFEd0JqbHlFRWxrWFJodE1UU2xMYy0yU2VJcDJ3?oc=5)）
+5. **纽约地铁袭击案受害者去世**：一名中国移民厨师在纽约地铁袭击事件中身亡，案件涉及多名嫌疑人，其中包括一名12岁儿童，引发当地大规模集会悼念。（[PBS](https://news.google.com/rss/articles/CBMiswFBVV95cUxNOHhtR1lfVW1QS1pieGR3cTZ3bFNGdmk2OURKN3ZYYklXZGxkbFFmcmN5eF9Pd0I3aWh2anhhZlRSbFNzT3ktWC0zbFN6LUkyVFRLN1F2SFVibUN1cGpEaEtlM1YxNnJIOE1YeVVtdHJkLS10M01iNVBXdHF6TG5RVm1haG4yRG11X3JQZXJ6c0d4a3Z0UDN2NGNGbTdFb2g5aHZXeExWTzIwX0tOMUxsQjZhdw?oc=5)）
 
-6. **以军高官承诺下周组建新政府，拒绝内塔尼亚胡**：以色列政治人物Eisenkot承诺下周组建新政府，明确拒绝让内塔尼亚胡继续执政，试图通过政治手段将其罢免。以色列政治陷入僵局，前景不明。（[France 24](https://news.google.com/rss/articles/CBMitwFBVV95cUxPUTVPZUIxbk5tX1pBcGZDei1mOHVzeEc4MmxnOHgyNEhVcUtnQUJFb1h0dFBMMUNURFpQb2l3NmVfRndwcGVkSHBWSC04b1I5Njg0OWg5bUpzeTNSUmtLNlAtNnZveFE5SXFNMnJpMnJUVHZZTjJNcVMyUlZpWmtJdEdVdkdneTVEalo2TjhvSC1xQ1lwYkNTdS1TWDAzYXJKLUc3UFduRUpVWkx1NkJTekxfXzBfY3M?oc=5)）
+6. **特朗普在里根图书馆演讲辩护外交政策**：尽管中期选举遭遇挫折，特朗普在里根图书馆发表演讲，强烈为包含对伊政策在内的外交政策进行辩护。（[AP News](https://news.google.com/rss/articles/CBMimgFBVV95cUxPWUR6bFl1NmNZNFU2bVh2enQ0ZVFFYnh6SnluOTZ6enVDM3ZTNUtvZEJHQmt5akpVXzJwQktCanhJTldST1NGNmxGRU5QNUFJRlFYRU5leFRLeDI5VU5wODB3cFcwZzFuWWc3cVZjZlNyQ2habUVKSEJjbG9BLWlmeVNWM2xXX0c3TVVsYkhKQ1RkQzZFQ1pHZ0FB?oc=5)）
 
-7. **小型飞机在哈瓦那上空投掷呼吁推翻古巴政府的传单**：一架小型飞机在古巴哈瓦那上空投掷呼吁推翻古巴政府的传单，加剧了紧张局势。古巴迅速出动战斗机应对，并谴责这一“敌对行为”。（[The New York Times](https://news.google.com/rss/articles/CBMinAFBVV95cUxOTEZrMEMzQ080RFdJMzFydEVLcDRDOGFweEdNOWgwUlNRTHA4OXBoYXNKSmdrUUE0Vkk1NXZNUFdsWnFSSjdUOGxKQ0hZbGJ0V2d5c1V1aTlhRENrNkVQMnBFTl9KejJVa2F6OEZsZjBuckZIRXZyNng0MW5yLWJFaW5nVklFazhuamdLQ2hiU2M1YzJzS2g5RzA2SjI?oc=5)）
+7. **圣安东尼奥发生移民执法枪击事件**：美国移民及海关执法局（ICE）官员在圣安东尼奥购物中心开枪击中一名男子，该男子目前伤情危急但情况稳定。（[AP News](https://news.google.com/rss/articles/CBMijAFBVV95cUxPeUx0ZUtMZnQ1Q1ZlZkE1ZGZnckJwSXVaMUtra3Voclc3RUs0d0xtbTI5S2J6RkdKWHJDMVpDdDBWUVhvMjFSZjRjUUdJbmMyLXFubTVUdW0xbEZzaUJVdE5jLU5hdy01Y0QwVUk2SVQ2enZFODJCQ2tiakNFci1MUE00Z2dlTDJrdmpvOQ?oc=5)）
 
-8. **民主党赢得260个众议院席位，创1990年以来纪录**：随着明尼苏达重新计票结果出炉，民主党在众议院赢得260个席位，创1990年以来最高纪录。这标志着美国国会政治格局的重大变化。（[The Washington Post](https://news.google.com/rss/articles/CBMipwFBVV95cUxNWFNqaEs1ZWtxbkVHa1RmSjFyLWc0QjZMMkZiRXBzQkVUR2llc0hWUFlYSTBtVHdabnNwQzhZeHJuSENUanV2T1UzQTB3TVJWMWpFaGlqc2xWbjJTUXY4M0NlMmR2Y0VlbERkTVFYWXlGM3ZXd2tRZ19oaW84cTdXdm16UW5qWUozOUJCbFh1TjlqcW4yekxTWXN3TGR4bElRRVdFN3Zzdw?oc=5)）
+8. **特朗普任命联合国大使沃尔茨为白宫新闻秘书**：特朗普宣布将现任美国驻联合国大使迈克·沃尔茨调任为新一任白宫新闻秘书。（[NBC News](https://news.google.com/rss/articles/CBMiowFBVV95cUxPMVJTZVpBWC1WZzZJMmdFTjVKY0VIeGdyR18zT2JoLWJHdFhjdlQ4a1JWbF9VODU2bkM4ZTBZeV90dF9JbVA5MS1iR3FOSlRrUm9LZmdoclFTYjR0VnVWNjJsNmhZSGtLQ3djTDIwUTNrRVV2X3VmdlVxZFFpQkNIbjZnSkZHZHp1QzlPRjFGY25oMFd1T2tzVU83b1BCanVLRURF?oc=5)）
 
-9. **SpaceX与Apollo关联方签署513亿美元设备采购协议**：SpaceX于12月1日与Apollo旗下关联公司签署主设备租赁协议，Apollo关联公司将购买价值最高达513亿美元的设备。若所有设备完成购买，SpaceX初始租金付款总额将达77亿美元。（[财联社](https://www.cls.cn/detail/2553710)）
+9. **美国民众转向地方层面寻求政治解决方案**：面对高度极化的国家政治环境，越来越多的美国人开始抛弃党派纷争，转而通过本地合作和社区行动来解决实际问题。（[The New York Times](https://news.google.com/rss/articles/CBMifEFVX3lxTFA5Z183dG1rUG9QV29qbWgxTEJkeHM0VktBLUNDcnExYmxySk92OWVMdG9JOXVmeEd5RWdRd3lob3NGMFJtR0RSSk1uelFtSUxoOWM2WmppNEZWZGhzZ2RwcXZyX01Sb0tEejZOWEVaaHVtWG45SktMQURkNVE?oc=5)）
 
-10. **三星拟150亿美元收购Modexus，拓展数据中心冷却业务**：三星电子正洽谈以约150亿美元收购美国数据中心冷却系统制造商Modexus Solutions。若交易达成，将成为韩国企业规模最大的海外收购案，助力三星在AI数据中心基础设施领域竞争。（[财联社](https://www.cls.cn/detail/2553706)）
+10. **得克萨斯州民主党人因重罪定罪丧失参选资格**：得克萨斯州一名新当选的州众议院民主党人因早前的金融重罪定罪，被正式宣布不具备担任议员的资格。（[The Guardian](https://news.google.com/rss/articles/CBMimgFBVV95cUxPZzZCODVFTVlmMWs1dWt3VHducXFGMFM5aFNwdmUzbW9sa0ZOMS1KT2p6OGJYVkFvZmpZeFFEeTcweC1STHdYdHVaUXNGMUk5aUJJSV83emZjbzF5alZjVGRSTnAtWEF6UzZQZWxFcnhnTkVMUE9kbzVQRUJLUlc1Mlo5dERpNGV2S1BCWVNaUjRlYXlXcGdVLS13?oc=5)）
 
 **📌 联合早报**
 
-11. **刘柳：谁需要在短剧中“重生”？**：中国互联网热传图表显示，“重生”是红果短剧中出现频率最高的关键词。《重生之千金的复仇》《重生后我不再原谅》等剧名折射出观众对人生“重启”的强烈渴望，在复仇、逆袭与命运翻转中体验现实无法满足的补偿心理。（[联合早报](https://www.zaobao.com/news/china/story20261205-10105131)）
+11. **中国特稿：基层社会治理的中国式调解：凡事“有得谈”**：广州旧城区基层调解员通过细致的民间调解工作，处理大量邻里、劳资及合同等细碎民生矛盾，探索中国式基层治理经验。（[联合早报](https://www.zaobao.com.sg/news/china/story20261206-10089865)）
 
-12. **新闻人间：“猪无所依”与企业家被羁押后的命运**：河南一对养猪夫妇被错误羁押数百天，期间猪群大量死亡，无罪释放后上亿身家化为乌有还背巨债。文章《猪无所依》在中国热传，引发对企业家权益保护的广泛讨论。（[联合早报](https://www.zaobao.com/news/china/story20261205-10107162)）
+12. **河南封丘一医院暗藏代孕手术室 涉案人员被采取刑事强制措施**：河南封丘县联合调查组通报称，针对封丘和谐医院暗藏代孕手术室一事，公安机关已对相关涉案人员采取刑事强制措施，涉案医院已停业。（[联合早报](https://www.zaobao.com.sg/news/china/story20261205-10110799)）
 
-13. **“不只是谋杀，是屠杀” 港名媛蔡天凤前夫父子三人被判终身监禁**：香港名媛蔡天凤遭杀害及肢解烹尸案，高等法院裁定死者前家翁、前大伯和前夫谋杀罪成，判处三人终身监禁。案件经历52日审讯，陪审团一致或多数裁定罪名成立。（[联合早报](https://www.zaobao.com/news/china/story20261204-10107246)）
+13. **法媒称中国驻法使馆人员“与间谍人员联系” 中国驳斥“恶意诽谤”**：法国媒体报道称法国情报部门指中国驻法使馆人员与秘密警察站及间谍活动有关，中国驻法使馆对此强烈驳斥，指其为恶意诽谤并提出严正交涉。（[联合早报](https://www.zaobao.com.sg/news/china/story20261205-10110703)）
 
-14. **下午察：人类无需战死沙场的日子将至？**：珠海航展即将开幕，中国国产军用人形机器人首次公开亮相，可配合作战。解放军专家分析，机器兵加机器狼组合专攻城市巷战，有望大幅降低步兵伤亡。（[联合早报](https://www.zaobao.com/news/china/story20261204-10106817)）
+14. **中国指菲海警干扰中国科考船海洋调查作业**：中国海警局表示，中国“探索二号”科考船在南中国海作业时遭菲律宾海警船蓄意抵近和干扰，中方依法采取了喊话、水炮喷射等管制措施。（[联合早报](https://www.zaobao.com.sg/news/china/story20261205-10110717)）
 
-15. **特斯拉在华推送辅助驾驶功能 售价6.4万元人民币**：特斯拉宣布向中国市场部分车型推送辅助驾驶功能，收费约6.4万元。功能可在驾驶员监督下协助变换车道、驶经环岛等，预计交付后两至六周内激活。（[联合早报](https://www.zaobao.com/news/china/story20261204-10107067)）
+15. **全球运营时速最快 中国新型CR450动车组完成设计定型**：中国新型CR450动车组圆满完成各项设计定型试验与60万公里考核，标志着中国在全球率先构建起时速400公里的高速列车技术体系。（[联合早报](https://www.zaobao.com.sg/news/china/story20261205-10110220)）
 
-16. **中纪委暗访河北167个县市区 指部分问题仍很突出**：中纪委派出11个工作组历时15天暗访河北基层反腐情况，指出当地整治虽成效明显，但部分问题仍很突出，要求河北狠抓整改，实打实解决问题。（[联合早报](https://www.zaobao.com/news/china/story20261204-10107118)）
+16. **货车起火产生大量浓烟 福建沈海高速隧道事故26人遇难**：福建宁德市沈海高速吉坑隧道内发生重型半挂牵引车起火事故，浓烟导致大量车辆被困，最终酿成26人遇难的重大事故。（[联合早报](https://www.zaobao.com.sg/news/china/story20261205-10110094)）
 
-17. **卓荣泰第11度拒副署台立院三读法案 不施行普发现金2万新台币特别条例**：台湾行政院长卓荣泰拒绝副署立法院通过的普发现金2万元特别条例，称其违反权力分立原则。这是其任内第11项不副署的法案，引发在野党强烈反弹。（[联合早报](https://www.zaobao.com/news/china/story20261204-10106181)）
+17. **055型导弹驱逐舰亮相中国航展 首次向公众开放**：中国海军第11艘055型导弹驱逐舰（183舰）首次公开亮相并靠泊珠海开展舰艇开放活动，向公众展示中国万吨级主力战舰的风采。（[联合早报](https://www.zaobao.com.sg/news/china/story20261205-10110481)）
 
-18. **中国证监会首次拟出台“老鼠仓”处罚细则 涉及量化交易**：证监会就《利用未公开信息交易案件行政处罚实施规则（征求意见稿）》公开征求意见，首次针对“老鼠仓”行为制定处罚规则，并将程序化交易涉及的算法、模型参数纳入未公开信息认定范围。（[联合早报](https://www.zaobao.com/news/china/story20261204-10106897)）
+18. **王沪宁胡春华出席纪念杨汝岱诞辰100周年座谈会**：中共中央政治局常委、全国政协主席王沪宁与全国政协副主席胡春华等在北京出席了纪念杨汝岱诞辰100周年座谈会并缅怀其生平。（[联合早报](https://www.zaobao.com.sg/news/china/story20261205-10110657)）
 
-19. **日本前外长：日本应主动寻求与中国对话**：日本前外长岩屋毅指出，日本不应只是宣称对华对话大门敞开，而应主动寻求对话，“最初的原因出在日本，这是事实”。他强调日本主动接触中国对改善两国关系的重要性。（[联合早报](https://www.zaobao.com/news/china/story20261204-10106571)）
+19. **福建隧道火灾已致26死 官方称“中央领导做出具体部署”**：福建宁德沈海高速隧道火灾事故应急处置指挥部通报伤亡情况，称中央领导及地方负责同志高度重视并对事故善后做出具体部署。（[联合早报](https://www.zaobao.com.sg/news/china/story20261205-10110511)）
 
-20. **陈吉宁落马后 阶跃星辰据报暂停上市**：中共上海市委书记陈吉宁落马后，获上海国资支持的AI初创企业阶跃星辰和无问芯穹据报已暂停赴港上市计划。监管部门正加强对关联科技投资项目的审查。（[联合早报](https://www.zaobao.com/news/china/story20261204-10106433)）
-
----
-
-### 持仓动态与聚焦
-
-#### 个人持仓行情快照
-
-| 标的 | 代码 | 市场 | 最新价 | 涨跌幅 |
-|------|------|------|--------|--------|
-| 招商银行A | 600036 | A股 | 42.18 元 | **↑0.31%** |
-| 招商银行H | 03968 | 港股 | 51.40 港元 | **↓0.29%** |
-| 长江电力 | 600900 | A股 | 31.15 元 | **↑0.48%** |
-| 红利低波ETF易方达 | 563020 | A股 | 1.220 元 | **↑0.58%** |
-| QQQM | QQQM | 美股 | 269.52 美元 | **↓2.64%** |
-| SPY | SPY | 美股 | 728.08 美元 | **↓1.50%** |
-
-#### 持仓聚焦（未来催化）
-
-**AI算力/光模块｜三星拟150亿美元收购Modexus，拓展数据中心冷却市场（财联社）**
-
-**美股宽基｜Cheniere Energy和Roivant Sciences料将纳入标普500指数（格隆汇）**
-
-**有色/资源/煤炭｜国际贵金属期货普遍收涨，COMEX黄金本周累涨约4%（格隆汇）**
+20. **赖清德：面对外在威胁 台湾绝对不能退缩**：台湾总统赖清德在世界人权日典礼致词时称，面对威权扩张与外在威胁，台湾绝不能在民主自由道路上退缩。（[联合早报](https://www.zaobao.com.sg/news/china/story20261205-10110227)）
 
 ---
 
-### 估值水位与情绪
+## 二、深度观察专栏
 
-| 指数 | PE(TTM) | PE分位 | PB | PB分位 | 股息率 | 估值结论 |
-|------|---------|--------|-----|--------|--------|---------|
-| 红利低波 | 9.32 | 79.88% | 0.94 | 69.24% | 4.48% | 股息稳健 |
-| 中证红利 | 9.27 | 88.12% | 0.90 | 61.44% | 4.42% | 股息稳健 |
-| 中证白酒 | 23.70 | 30.52% | 4.44 | 7.76% | 3.99% | 深度低估 |
-| 沪深300 | 13.50 | 66.92% | 1.34 | 21.68% | 3.00% | 中性 |
-| 中证500 | 27.36 | 58.20% | 2.00 | 56.60% | 1.70% | 偏贵 |
-| 创业板指 | 26.58 | 4.56% | 3.74 | 14.40% | 1.33% | 偏低 |
-| 科创50 | 100.48 | 76.79% | 6.52 | 68.93% | 0.29% | 极贵 |
-| 恒生科技 | 16.41 | 1.23% | 1.77 | 0.32% | 1.37% | 偏低 |
-| 中概互联50 | 12.57 | 0.00% | 1.57 | 0.00% | 1.41% | 深度低估 |
-| 纳斯达克100 | 25.78 | 18.40% | 7.98 | 56.08% | 0.53% | 偏高 |
-| 标普500 | 22.84 | 25.20% | 5.16 | 85.00% | 1.10% | PB极贵 |
+### 胡德堡基地枪击案罪犯哈桑已于12月5日被执行死刑
 
----
+美国 – 周六，尼达尔·哈桑（Nidal Hasan）被执行死刑，他因2009年在德克萨斯州胡德堡枪杀13人而被定罪。这是美军65年来首次处决士兵。此前，这位前军事精神病学家向美国最高法院提出的上诉被驳回。
 
-### QDII 溢价与申购额度监测
+Le 5 novembre 2009, Nidal Hasan avait tué treize personnes, dont douze militaires, et fait plus de 30 blessés dans un attentat inspiré par l’organisation djihadiste Al-Qaida. © IMAGO/ZUMA Press Wire
 
-**场内ETF溢价率**
+军方在一份声明中表示，尼达尔·哈桑于美国中部时间下午1点17分（格林尼治标准时间晚上7点17分）被宣布死亡。军方称，他被绑在电椅上，并被宣读了对他的指控。在下达行刑命令前，他的头被戴上了头罩。
 
-| ETF | 代码 | 溢价率 | 对比昨日溢价 | 评估 |
-|-----|------|-------|------------|------|
-| 纳指ETF国泰 | 513100 | 15.90% | **↓3.03%** | △溢价 |
-| 纳指ETF广发 | 159941 | 14.34% | **↓3.10%** | △溢价 |
-| 纳斯达克100ETF招商 | 159659 | 14.66% | **↓3.06%** | △溢价 |
-| 纳指科技ETF景顺 | 159509 | 33.37% | **↓4.91%** | ⚠️高溢价 |
-| 标普500ETF博时 | 513500 | 9.02% | **↓1.26%** | △溢价 |
-| 标普500ETF国泰 | 159612 | 7.87% | **↓1.59%** | △溢价 |
-| 标普500ETF南方 | 513650 | 7.12% | **↓1.59%** | △溢价 |
-| 标普生物科技ETF嘉实 | 159502 | 0.15% | **↓2.45%** | ✓ |
-| 标普信息科技LOF | 161128 | 7.34% | **↓3.48%** | △溢价 |
-| 道琼斯ETF鹏华 | 513400 | 1.02% | **↓0.58%** | ✓ |
+据陆军称，行刑队由14名自愿执行任务的士兵组成：其中4人使用实弹，9人使用空包弹，还有一名军官担任队长。
 
-QDII溢价整体回落，最高溢价约33.37%（纳指科技ETF景顺），该品种溢价率>20%，需警惕回落风险；其余多数品种溢价在7%-16%区间，较昨日均有不同程度收窄。
+陆军方面补充说，约有55名幸存者和遇难者家属到场，还有来自福克斯新闻和路透社两家媒体的目击者。
 
-**场外QDII申购额度（纳指100系+标普500系，各取5只）**
+事件在国防部长皮特·赫格塞斯最初希望向全球直播处决后，发生了政治转变。在公众强烈抗议后，特朗普总统最终否决了直播。
 
-| 简称 | 代码 | 最新净值 | 申购状态 | 日累计限额 | 对比昨日限额 |
-|------|------|---------|---------|-----------|------------|
-| 天弘T纳指100 | 030178 | 1.8912 | 开放申购 | **不限购** | — |
-| 天弘T标普500 | 031530 | 2.1622 | 开放申购 | **不限购** | — |
-| 大成等权标普500a | 096001 | 2.8373 | 限大额 | 50.00 元 | **↓0.00元** |
-| 大成等权标普500c | 008401 | 2.8189 | 限大额 | 50.00 元 | **↓0.00元** |
-| 建信纳指100c | 012752 | 3.1123 | 限大额 | 10.00 元 | **↓0.00元** |
-| 南方纳指100a | 016452 | 2.1271 | 限大额 | 10.00 元 | **↓0.00元** |
-| 南方纳指100c | 016453 | 2.1171 | 限大额 | 10.00 元 | **↓0.00元** |
-| 摩根纳指100a | 019172 | 1.6303 | 限大额 | 10.00 元 | **↓0.00元** |
-| 摩根标普500a | 017641 | 1.6337 | 限大额 | 10.00 元 | **↓0.00元** |
-| 摩根标普500c | 019305 | 1.6170 | 限大额 | 10.00 元 | **↓0.00元** |
+尼达尔·哈桑出生于美国，父母是巴勒斯坦人。他对2009年的袭击事件毫无悔意。当时，他高喊“真主至大”（Allahu Akbar），并向同伴开枪。除死亡外，还有31人受伤。
 
-场外QDII额度整体收紧：2只不限购（天弘纳指/标普），8只限大额（最高50元），对比昨日限额基本持平。
+专门的死刑信息中心（DPI）记录显示，自1916年以来，美国军方共处决了135名士兵。根据盖洛普11月公布的一项民意调查，美国公众对死刑的支持率已降至1971年以来的最低水平，仅有49%的成年人表示支持对被判谋杀罪的罪犯执行死刑。
 
-**热门全球QDII关注**
-
-| 简称 | 代码 | 最新净值 | 申购状态 | 日累计限额 | 对比昨日限额 |
-|------|------|---------|---------|-----------|------------|
-| 华安法国CAC40 | 021540 | 1.0012 | 限大额 | 100000.00 元 | — |
-| 广发全球精选 | 021277 | 5.1198 | 限大额 | 20000.00 元 | — |
-| 华宝致远 | 008254 | 1.3905 | 限大额 | 2000.00 元 | — |
-| 浦银安盛全球 | 014002 | 2.8923 | 暂停申购 | 1000.00 元 | — |
-| 华安德国DAX | 015016 | 1.8514 | 限大额 | 1000.00 元 | — |
-| 建信新兴市场 | 018147 | 1.8430 | 限大额 | 1000.00 元 | — |
-| 银华海外数字经济 | 016702 | 1.7944 | 限大额 | 500.00 元 | — |
-| 汇添富全球移动互联 | 015202 | 4.4918 | 暂停申购 | 200.00 元 | — |
-| 华夏移动互联 | 002891 | 2.0540 | 限大额 | 100.00 元 | — |
-| 建信富时100 | 008706 | 1.4466 | 限大额 | 100.00 元 | — |
-| 国富全球科技互联 | 021842 | 5.6783 | 限大额 | 100.00 元 | — |
-
-热门QDII申购偏紧：2只暂停申购，9只限大额，额度最高10万元（华安法国CAC40）。
+（[法广中文](https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261205-%E8%83%A1%E5%BE%B7%E5%A0%A1%E5%9F%BA%E5%9C%B0%E6%9E%AA%E5%87%BB%E6%A1%88%E7%BD%AA%E7%8A%AF%E5%93%88%E6%A1%91%E5%B7%B2%E4%BA%8E12%E6%9C%885%E6%97%A5%E8%A2%AB%E6%89%A7%E8%A1%8C%E6%AD%BB%E5%88%91)）
