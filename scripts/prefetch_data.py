@@ -920,6 +920,20 @@ def _normalize_qdii_prev(prev):
     return _to_dict(_etf_raw), _to_dict(_qdii_raw)
 
 
+# ── 场外QDII 排除规则（2026-12-11 polo 反馈：表格显示「开放申购/不限购」但实际买不到）──
+#  ⚠️ 三类必须剔除，否则「额度整体宽松」的判断会被系统性带偏：
+#  ① **外币份额**：美元 / 美钞 / 美汇（"美元现汇""美元现钞"均含「美元」，已被覆盖）。
+#     外币份额要用美元申购，普通人民币渠道买不到 → polo 要求"只看人民币的额度"。
+#  ② **T 类份额**：特约销售机构专属（天弘 T 纳指100 030178 / 天弘 T 标普500 031530
+#     在 fund_purchase_em 里显示「开放申购 + 限额 0」，被读成"不限购置顶"，实则仅对特殊客户开放）。
+#     实测全部 T 类份额（030178/031530/030171/030911/031065/031256/031837）无一个有正常额度。
+#  ③ **状态缺失**（申购状态为空串/None/nan）与 **矛盾行**（限额 0 但状态非「开放申购」，
+#     多为 D/I/F 类特殊份额，如 022523 天弘标普500 D）→ 数据不可信，且会显示成"0.0 元"。
+#  ⚠️ 例外：D 类不一律排——建信纳指 D（023422）限额 10 元是正常可买的，靠②③规则自然放行。
+_EXCLUDED_QDII_CODES = {"030178", "031530"}      # polo 点名的两只，代码级双保险
+_FOREIGN_SHARE_KW = "美元|美钞|美汇"              # 外币份额关键词
+_SHARE_CLASS_T_RE = r"T(?:人民币|\(人民币\))?$"   # 份额字母 T（末尾，或 T 后接"人民币")
+
 # ── 热门全球 QDII 关注（固定清单，默认 C 类份额；东财代码 + 内置简称）──
 HOT_GLOBAL_QDII = [
     ("002891", "华夏移动互联"),       # 华夏移动互联混合人民币
@@ -1162,13 +1176,24 @@ def fetch_extra():
             _mask = (
                 _df['基金简称'].str.contains(_kw, na=False)
                 & _df['基金类型'].str.contains('海外|QDII', na=False)
-                & ~_df['基金简称'].str.contains('美元', na=False)
+                & ~_df['基金简称'].str.contains(_FOREIGN_SHARE_KW, na=False)
+                & ~_df['基金简称'].str.contains(_SHARE_CLASS_T_RE, na=False, regex=True)
+                & ~_df['基金代码'].astype(str).isin(_EXCLUDED_QDII_CODES)
                 & (_df['申购状态'] != '场内交易')
                 & (_df['申购状态'] != '暂停申购')
             )
             for _, _r in _df[_mask].iterrows():
                 _c = str(_r['基金代码'])
                 if _c in _seen: continue
+                # 状态缺失 → 跳过（多为刚成立/未披露的份额，额度不可信）
+                _st = str(_r['申购状态']).strip()
+                if _st in ("", "None", "nan", "NaN"):
+                    continue
+                # 矛盾行：限额 0 但状态非「开放申购」→ 数据不可信（会显示成 "0.0 元"），跳过
+                _lim_raw = _r['日累计限定金额']
+                _lim_chk = round(float(_lim_raw), 2) if pd.notna(_lim_raw) and _lim_raw else 0
+                if _lim_chk == 0 and _st != '开放申购':
+                    continue
                 _seen.add(_c)
                 _row = _mk_qdii_row(_r, _c)
                 _grp.append(_row)
