@@ -1,207 +1,55 @@
-# 2026年12月12日 星期六 全球金融资讯日报
+# 2026年12月13日 星期日 全球金融资讯日报
 
-查询时间（北京时间）：2026年12月12日 06:31
+查询时间（北京时间）：2026年12月13日 06:31
 
-**今日定性导语**：全球主要金融市场多数收跌，其中上证指数收报**3629.10**点（**↓0.65%**），美股三大指数涨跌不一而纳斯达克综合指数收报**23587.96**点（**↑1.09%**），亚太市场与欧洲主要股指集体回调；国际油价遭遇重挫，WTI原油与布伦特原油跌幅均超**6%**；美联储多位官员呼吁继续加息，市场定价与官员表态出现背离；国际大宗商品价格分化，COMEX黄金微涨而白银下跌；国内持续聚焦扩大内需与稳经济政策，多只热门QDII基金申购偏紧。
-
----
-
-## 一、市场全景
-
-### A股收盘（12月11日）
-
-| 指数 | 最新价 | 涨跌幅 |
-|------|--------|--------|
-| 上证指数 | **3629.10** | **↓0.65%** |
-| 深证成指 | **10684.36** | **↓1.03%** |
-| 沪深300 | **3989.75** | **↓0.68%** |
-| 科创50 | **1347.97** | **↓2.82%** |
-| 创业板指 | **2316.96** | **↓0.96%** |
-
-周五A股市场震荡调整，科创50指数领跌。市场整体承压，上证综指收报3629.10点，跌幅在0.65%以内。深证成指与创业板指跌幅均接近1%，显示中小盘科技股情绪偏弱。沪深300指数微跌，权重蓝筹股表现相对抗跌，但无法对冲全市场的调整压力。
-
-### 美股收盘（12月12日凌晨）
-
-| 指数 | 最新价 | 涨跌幅 |
-|------|--------|--------|
-| 道琼斯工业 | **48993.88** | **↓0.31%** |
-| 标普500 | **7066.17** | **↑0.28%** |
-| 纳斯达克综合 | **23587.96** | **↑1.09%** |
-
-美股三大指数收盘涨跌不一，费城半导体指数大涨4.24%。纳指在大型科技股带动下显著走强，Meta、SpaceX等个股表现亮眼；但道指受戴尔科技、游戏驿站等个股大跌拖累而收跌。能源板块遭遇重挫，标普500能源指数跌幅近5%，主要受国际油价大跌影响。
-
-### 港台市场（12月11日）
-
-| 指数 | 最新价 | 涨跌幅 |
-|------|--------|--------|
-| 恒生指数 | **22227.41** | **↓0.88%** |
-| 恒生国企指数 | **7533.42** | **↓0.11%** |
-| 恒生科技指数 | **3560.25** | **↑0.31%** |
-| 台湾加权指数 | **36814.39** | **↓5.31%** |
-
-港股市场分化明显，恒生科技指数逆势收涨，恒生国企指数微跌，恒生指数小幅回调。受多重因素影响，台股大幅下挫，台湾加权指数跌幅超过5%，领跌亚太主要市场。中概股表现相对独立，利弗莫尔中概股龙头指数当日收涨2.4%，理想汽车、百度等成分股涨幅居前。
-
-### 全球其他市场（12月11日）
-
-| 指数 | 代码 | 最新价 | 涨跌幅 |
-|------|------|--------|--------|
-| 日经225 | N225 | **57564.39** | **↓3.76%** |
-| 韩国KOSPI | KOSPI | **5064.32** | **↓5.36%** |
-| 新加坡STI | STI | **4777.30** | **↓2.69%** |
-| 欧洲STOXX 50 | SX5E | **6065.99** | **↓0.90%** |
-| 德国DAX | GDAXI | **25267.04** | **↓1.32%** |
-| 英国富时100 | FTSE | **10790.92** | **↓0.79%** |
-| 法国CAC40 | FCHI | **8206.37** | **↓0.66%** |
-
-全球主要市场普跌，亚太股跌幅尤为显著。韩国KOSPI指数大跌5.36%，日经225指数跌超3.7%，拖累亚太市场情绪。欧洲主要股指集体收跌，德国DAX与法国CAC40跌幅均超0.6%。新加坡STI指数也未能幸免，跌幅接近2.7%。
-
-### 大宗商品与汇率
-
-| 品种 | 最新价/值 | 涨跌幅 |
-|------|-----------|--------|
-| WTI原油 | **76.82** | **↓6.21%** |
-| COMEX黄金 | **3754.47** | **↑0.23%** |
-| 布伦特原油 | **84.44** | **↓6.36%** |
-| COMEX白银 | **43.94** | **↓0.86%** |
-| 美元/离岸人民币 | **6.6856** | — |
-| 中国10Y国债收益率 | **1.5173%** | — |
-| 美国10Y国债收益率 | **4.9300%** | — |
-
-国际油价遭遇重挫，布伦特原油与WTI原油跌幅均超6%。美国能源部长呼吁增加油轮过航霍尔木兹海峡以保障能源运输，市场担忧地缘局势对油价的支撑减弱。贵金属市场表现分化，COMEX黄金微涨，白银下跌。汇率与债市方面，离岸人民币兑美元小幅贬值，中美国债收益率保持稳定。
+**今日定性导语**：塞国营炸药厂连环爆炸致重大伤亡并波及多名中国公民，俄乌冲突持续升级引发G20峰会聚焦乌克兰议题；中美贸易与科技博弈加剧，加印达成自由贸易协定；德国总理默茨因执政危机面临党内逼宫压力。
 
 ---
 
-## 二、行业洞察
-
-### 全球 Top20
+## 一、全球 Top20
 
 **📌 谷歌精选**
 
-1. **美联储官员呼吁继续加息**：美联储多位官员近期表态称当前加息幅度仍不足，理事库克认为至少还应加息两到三次，理事古尔斯比表示未来可能需要采取更激进的行动。交易员已基本撤销对美联储2027年加息超过两次的押注，市场定价与官员表态出现背离。（[BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RbWxKS3Y0cE84RzAyRm54RVV0cWNDRXBoekwwRlY1OEVZWWxxQ0d6WVQ0aEZST2VSU2ZWRGdOZDVLVEl3UERLSzdSaEh1MWhhMkw0TVM0MEtRNVk?oc=5)）
-
-2. **OpenAI瞄准2027年初IPO**：OpenAI向IPO行业人士透露，公司对2027年上半年实现上市持乐观态度，并力争最早于2027年初做好上市准备。此前OpenAI高管也曾公开表示，公司可能于2027年上市。这一消息进一步提振了市场对该公司的估值预期。（[The Verge](https://news.google.com/rss/articles/CBMifEFVX3lxTE9JVUVTVy1TNmRTb0Z4ZG95NGFtcVJuMU5idG85SFo2WTlESTlBVFZIemhsZ3VnNEFlTzc2ZUtHUnhNVGRJQklpckFSb05RUkFVWGhGTWxtVUtRZVQ4ZU5Fc2hKc3FqU3c4emN3UXNnLUg1cE96cjloUU1EbnE?oc=5)）
-
-3. **马里兰州因AI网络攻击进入紧急状态**：美国马里兰州州长韦斯·摩尔宣布该州进入紧急状态，以应对近期政府机构遭到的网络攻击。马里兰州成为美国首个因政府机构遭受网络攻击而进入紧急状态的州，其失业保险门户网站已被关闭，十多个州的失业救济或支付系统受到影响。（[The New York Times](https://news.google.com/rss/articles/CBMiogFBVV95cUxQYVo1MGp2aXRMUDFWdDVORUhhZkFvS29yRE1xN2c0TV9SN0U0dkNReU5CaFlraDdDOGMxb3VYOENtcVlxWlRzOU5LUnI1dHlRQVZ5ank1RFAxWDMyY3hWMmg3YTNLa2lhNGlud09TT2J4TG9HN25fQndqREZEUFM1NjlGSzNtZ2dTUTVKSmtQcUlqTFl4T2JDUmYtSHphOG9Rc3c?oc=5)）
-
-4. **英伟达加码员工股权激励**：据Business Insider报道，英伟达正向部分新入职员工发放额外股票奖励，以弥补其入职时股票奖励因股价下跌而缩水的损失。英伟达股价自11月有关CEO黄仁勋接受调查的消息曝光以来已下跌约32%，此举是公司一系列留才措施的一部分。（[TechCrunch](https://news.google.com/rss/articles/CBMihgFBVV95cUxQS1ZwcHN0N0hvMU05MDRRTWpxU0VNRV8wV0IxN1MtNy1ZeHpXRUp6Ulo5YVRfaWxNZUpiU0hMZ2Rkc1pHVmZSSDBQdHZMbmhhQk54VlREOC1fc0RBN1dha1RNWTRVWGdnRzBXZVNtN0RsaGRjd0EwVWNYUkpSNVRNNVBBMHcyUQ?oc=5)）
-
-5. **沙特联军拦截胡塞武装导弹**：沙特主导的多国联军发言人称，联军防空部队成功拦截并摧毁了胡塞武装向利雅得发射的两枚弹道导弹。此前，也门胡塞武装曾威胁将对沙特吉达港和利雅得金融区发动袭击，并呼吁相关地区人员撤离。（[AP News](https://news.google.com/rss/articles/CBMijAFBVV95cUxOdy1PeVdPQXlxVHhDVWZNSlFEekdrTEFFSERhWmtEM0M5VFUtN1pwd3NUSU9NaFBoSVZmZVkwbGxrTDljWm1pdkJjMk96YWg4YlVsSVlIMWlxdlRIeURPZ1B6U0lhRzNoZ0RHNWlTM3FLa2sydEt3VTZlZ2ZYUjA4U2VCdW5xODNldXBmeQ?oc=5)）
-
-6. **乌克兰支持特朗普假日停火方案**：乌克兰总统泽连斯基表示，支持由特朗普提出的假日停火方案。此举被视为为俄乌冲突带来短暂和平的希望，也为后续的外交谈判创造了有利条件。（[AP News](https://news.google.com/rss/articles/CBMijAFBVV95cUxOT01xVXlLV29FaUNsM1pISkl6b0ZWUWRrNnAyNDRnNi1jQlBHX1V5RDFDY2R6eUZySkljbDhLVTZ6ZS1TWnhXZEowZ2FsSTBkd0phNTNtY2hvXzZTengtTDNpb2FlWlVzaUxwWFJLS0daeVpNV2tUMkYwc0NXUTQ3ZlRpbHlyX2FWdE9Nag?oc=5)）
-
-7. **微软发布严重漏洞补丁**：微软发布针对两个严重漏洞的补丁，并正在追踪这两个漏洞的活跃利用情况。此举引发了市场对企业网络安全支出的新一轮担忧，相关网络安全概念股的关注度也随之提升。（[The Guardian](https://news.google.com/rss/articles/CBMihwFBVV95cUxOZlRuZGRLakV3WU9KaWN6WC1aamJnOW9TaTBiZEtHdjMwUUtCRXlYOTJfNFVkS0UxSUduVTZSSzFIdXA2X25YZGhRbURKUEhhUlJPYnBhTXF2TzNFNXR0dS1wNUJPejJvVlpNMzZtMGpmanNwUnYyQnVYQVRqWnBBenhyQWVfdWc?oc=5)）
-
-8. **SEC拟修改卖空监管规则**：美国证券交易委员会（SEC）提出修改拜登政府时期制定的卖空监管规则。这些规则最初是在2021年游戏驿站逼空事件后推动制定的，旨在提高市场卖空活动的透明度。此举在投资者中引发了广泛讨论。（[NBC News](https://news.google.com/rss/articles/CBMitAFBVV95cUxPVHgzQ1JGSEFCdU9DNUpXclpueGxKN1IxU29sa3E0ZWlaLW85Z1V4b1BpanRwQ1kzVnQ0M0hvUmNDS3BRb2Z2SmZaTTNHOWhMakVvQTJDamJ1MHF4aUVsNWNLaFlNb3ZhMkVhRTdsLV9qQlZ1dHdsdjA2UmxDYVdpNF9iNV9WOWkxRktBQ05WODBRS1NCd3RaeDR1cVVVWDhMbWV2QW5YN0FnNmdaY195RXlqRGc?oc=5)）
-
-9. **欧盟对俄新制裁落地**：随着保加利亚解除否决，欧盟得以实施针对俄罗斯的新一轮制裁，涉及俄银行、士兵和运动员。此次制裁被视为欧盟在对俄施压上的又一次强硬表态，同时也反映出欧盟内部协调的艰难过程。（[Euronews.com](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZ2FSb2g0Qkd3bjRYMjFERGlIMU1rY0dpc0s2VldDVlBWUFFWLXZpVFJpT2U3Q0IxeXZqYWxETnJlOUdrVFljeUFXaVFyd3lzWkRpaHptZm1BT09teGE3VG5tUU0yS1hlMFRFN0hScTF6MERjWXY5MFNxOTZxYVBtbFRkNW1JMUI5NUxpVVFaM1luX2VPUGVNmJXRGZKNlFHZmNGakdzUzlRejA?oc=5)）
-
-10. **401(k)提供商网络攻击致账户锁定**：主要401(k)提供商遭遇网络攻击，导致客户账户被锁定超过一周。美国运通、McCormick等公司警告称，其正在面临由401(k)提供商故障引发的持续业务中断。这起事件凸显了金融系统数字基础设施的脆弱性。（[CNN](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWjMxcjI0Mng5ODRDeU5KNUR6ZWJhWGlCcktWMjZ1a2NTVUI5MVFkNXk4NURVZ0NhX0N2ck96M3lPR3MzVWRpNGYwNUI3anM4VzRmMW5Ka1NpXzVGUkRRRFp6UlI4RUw5cFNkTGtZTHhIY1Mzek90cGxIUlJQTmdTTlV5dzRYZGJERXV4Z3pod2lNdWZwOXVjbXJFX2dxUlctQm5KSFBNLWh4cFlQUV9xclFuanRYaDM4Z1hKa0pmeUVVMGJ0ZTl1TlY4RkNTa090Y0RtbUtWdw?oc=5)）
+1. **塞尔维亚炸药工厂连环大爆炸**：当地时间周六凌晨，塞尔维亚贝尔格莱德郊区一家国营炸药厂发生连环爆炸。官方通报确认已造成11人死亡，超过1700人受伤，周边大量民宅被毁，当局已宣布进入紧急状态并疏散居民。（[Reuters](https://news.google.com/rss/articles/CBMinAFBVV95cUxQZ3lDZ3EybG4zT2g0NEFVWmlqdkQ0YjVfY0swOGxyQ3Y5ZTVaZndwbXdHQy1aQ1VURlNZOFVPdnVJblJsQTBpczlIY2dPVGpwUktwc05UcFB1NXJLRkItWnozbVNpc2FudGRWaUZKYWlza2I4X0ptdV9EZHZfUEswbVpxa2Zkblg1RWUtYWlTTktYdnlRWGotd2VzZks?oc=5)）
+2. **俄乌：俄军打击乌大巴致重大伤亡**：俄罗斯对乌克兰某市公交车发动袭击，造成至少27人死亡、多人受伤。泽连斯基谴责此次袭击极其疯狂，事件发生之际正值俄乌冲突局势紧张。（[Reuters](https://news.google.com/rss/articles/CBMixAFBVV95cUxQMHRKLTJUemx6T3hoZEVQdzhXZDN6Vl9HNURmV0R5UHpWc0lRTjllcHl1RTlSRGxDNHpGeXhsd2NOaWFNWU1SSG9HMWRodHRWakIzbE5jcHZPZGVnb2lsMW5UanlxeC1ZSlAtZWVOenN4OHgtdHB3Vlp6d1FSWTFyOTFvNWp6azFPSVZGSWpiWXFnY0RHSnhYXzNrYWZudE8wVUV4Z1BIODM1b0tZRHl4ZjdteGFkeGVfRVd2QTZkNHRaTVZt?oc=5)）
+3. **中美：G20峰会聚焦乌克兰，普京缺席**：下周二即将在迈阿密举行的G20峰会，因俄罗斯总统普京未获邀请出席而备受瞩目。乌克兰议题在峰会上盖过经济议题，泽连斯基对特朗普在普京问题上的立场表示质疑。（[Politico](https://news.google.com/rss/articles/CBMikAFBVV95cUxNeFFYUjh3RlBLd01ucExsa1AyYXJPako5YlBfdWcxeEU3emJFeGJjdHR5TVhuaXl5TElKN0tlclU0R0U4Q1RFLW41SVBkVUdQbU9Ba0FXdDh4amRBV0Y1WTlVXzJRNURyd1hMQXRpZ1pVWGhGNlFlenBZVXQxVEJpOVpvYTh3WDBZelM3Nlpxc1Q?oc=5)）
+4. **加印：两国达成自由贸易协定**：加拿大总理卡尼宣布，加拿大和印度结束贸易谈判，同意削减或消除占双边贸易总额95%以上商品的关税，双方有望于下周达成新的贸易框架。（[AP News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb1dzRnY5elkxRTdZTGswU0N2S3dvbE50dTNkTktZZGhhQkpObDl3UVFZUE1iaXF5VlFDaThyQ0hWRWhnLVdnaUZPRUFoMU5mZkRrNGtrRW9MUUNJbDJwMEtsY2JtbHF0bFZibnNCMldwQm5KRy12ZUxhRTdmQWpsQzJJMnhiQlRPSUNZ?oc=5)）
+5. **美政府：特朗普签署法案结束停摆**：美国参议院通过政府拨款法案，特朗普签署该法案，避免了政府再次陷入停摆，但两党在明年3月的新一轮预算博弈已开始酝酿。（[The Hill](https://news.google.com/rss/articles/CBMigwFBVV95cUxQc3YwTllCOXZPSjVtaU9NSWtuakRraGRjdmtpT0lhV0VwM3BJeHBDa25Ncm43TVZJUXo0azRhbEwzSlQ5a3NDOGVnR0NJc3VHU055VjhNUVgzM3p2dEpCckg1Y1gwcGVnUjhybTZrTUdpUWRrUGVCWVhqRTJYNFFFRWZEc9IBiAFBVV95cUxNNkNQV081cU0zRmVaN0h4ckFDLWMwYzlkbFdFVVNwempQbm9kS0VacVZxMDVmZGtZbENuYTB5OW1xTVp4bElHcjJfbEROLUxjRk50dzliOURnSE1kV1VFd1NWN2RZb2JkbVVuZjRtM3ItT1dnRnQ4SXlBYl84VnZqVzc2Z25MckJs?oc=5)）
+6. **美国密尔沃基清真寺枪击案**：密尔沃基的一座清真寺发生枪击事件，导致2死1伤，21岁枪手在袭击过程中被安保人员击毙。现场安保人员的快速反应被认为挽救了更多生命。（[The Guardian](https://news.google.com/rss/articles/CBMihAFBVV95cUxPbFpDT0tnV2RhNE5pYVZwUW1SSUNQT3Q4VUdUT0tjSXBPVC1kMk5qN0Fab29RV0dNb0IyVmVVcWw1elhoc0lwWEpPSDZacVBIUVNBd011UC1GSFpqZE95ZFFySzBkOWp2ajZDQVVnSnNiYWJadnZpYU1KR2VEQmZMQWQzRHU?oc=5)）
+7. **纽约亚裔厨师惨案引发全美声援**：42岁华裔厨师梁杰财在纽约地铁遭未成年人袭击身亡，全美45个州的至少84个城市爆发游行集会，呼吁保障移民和劳工安全，并重新审议未成年人暴力犯罪的法律责任。（[NPR](https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZRmdCLU1ZQm83WW02UGN5Y0JDT09QNjR5UDk2ZVBUaU91Rk9tZ1JYLV8zNFUzVVVwNkFuVC1pLS03cFFZWDBoaHhVQ0stQ2VlNk5oWmVuUDV6Ty1GdDVYSmRTRWlTLTd2S1lsOWRvZTJlN1dzejFB?oc=5)）
+8. **英伟达转型：改变芯片销售模式**：英伟达宣布将停止向部分区域性云服务提供商直接销售GPU，转而出售“集成计算机系统”。此举被解读为应对出口管制压力，试图将AI算力基础设施的整合控制权留在企业内部。（[Data Center Dynamics](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOVGFaMlJlNU9Kd1ktSDIzQlJpZ0g0aHdaYldncnh6b1B6OGVkZzU3NXJTLXNpWkFtU1hCM3pTMWx4U1h5M2lyR2RwRWlOc3ZjYzV5T0lhdmlNblJzZ1NfajRBTFA4TFNubTNHWEo4RFZtUUNSSTRDejhTbXFLR2ZuWWNBZjdZNUhlb1BRZ09RS2JxNm51Q0U3c0xJWHhHanNrOHpHNnJPWS1ESXNnS25Ndl96UUNLcUxoYVpCTi1XYm0tb0RlVWtyU1NQZjdjNkhLdG1jcThGSjBnVWtOZzdpbVU2S1JpaWs?oc=5)）
+9. **科技：AI攻击破解新思路**：研究人员发现，利用经典的视频游戏（如俄罗斯方块）逻辑，可以有效干扰和防御AI驱动的网络安全攻击，为AI对抗AI的“武器化”提供了一种新解法。（[The Verge](https://news.google.com/rss/articles/CBMiswFBVV95cUxPYXA0dTU2cWJ1V1V4dEdkYXVGRm1ycnRXbWhPOVMxWmlubWFUU09TT2lPUG1pUHQwQjJMUDVldmFsbklmVjBES00yUEZSajFJMHNVSzJrOXQ1dUZrclcxblA0ZFc2WUMxejdlTnBwRV9fNVdMc2VPN0RCQkI2dUNqTEgxTEJwM09EUjBVNmZTZDc5TXpPSUpyRUFyQVRlMDVQSlVlU3JKSmdWMjdTeWpwOUYybw?oc=5)）
+10. **西班牙：加泰罗尼亚分离主义领袖回国**：在流亡自封的9年后，前加泰罗尼亚主席普伊格德蒙重返西班牙。这一事件预计将再次搅动西班牙的政治局势，引发关于宪法和区域自治的新一轮法律与政治辩论。（[NPR](https://news.google.com/rss/articles/CBMilgFBVV95cUxQZnBZaFpnbkU5SWczT2RZOGhiaEhaeVJQODhiUEV1S2FZYXVKeUxuVE9pM1JkOFhCNG1rWnlNSjlYSkVfNlhmYzV3UnExSy1PRG5XZ1dITkN6NXZZRjZHcF9IM3BFQl9wM0lsbVdQSzZtVzhBclJtMG01RzVxeWJqTVY3aDNhbGxiMzlfWWVNWkQxZXo3UXc?oc=5)）
 
 **📌 联合早报**
 
-11. **中国经济的内需挑战**：中央经济工作会议再次将“扩大内需”列为明年首要任务，这已是连续第三年。疲弱的内需愈发成为制约中国经济发展的主要因素，决策层希望通过“培育和激发内需潜力”来提振经济。（[联合早报](https://www.zaobao.com.sg/news/china/story20261212-10142235)）
+11. **“中国好莱坞”横店逆风求变 AI冲击下影视业何去何从？**：横店影视城正面临演员过剩与AI冲击的双重压力。为求生存，众多失业演员转型为景区NPC，通过即兴互动吸引游客，折射出传统影视业在技术变革下的深层调整。（[联合早报](https://www.zaobao.com.sg/news/china/story20261213-10083380)）
+12. **“习特四会”前中美贸易休兵科技博弈加剧 学者：明年或开打新一轮科技战**：随着G20峰会临近，中美贸易虽现缓和（如中国采购高粱），但美方针对量子计算技术的管制收紧。学者预测，科技博弈将在明年成为两国的核心焦点。（[联合早报](https://www.zaobao.com.sg/news/china/story20261212-10145795)）
+13. **白宫：特朗普下周二晚设宴款待习近平**：据白宫官员透露，特朗普计划在G20结束当晚于迈阿密设小型晚宴款待习主席，以回赠11月深圳APEC期间的午宴，主要议程将涉及延长贸易休战。（[联合早报](https://www.zaobao.com.sg/news/china/story20261212-10146044)）
+14. **华为轮值董事长：昇腾今年发货量突破百万**：华为高管徐直军在供应伙伴大会上表示，昇腾芯片年发货量已破百万，未来五年有望实现10倍增长，显示国产算力正在加速替代。（[联合早报](https://www.zaobao.com.sg/news/china/story20261212-10145892)）
+15. **反对美国加快推动网联汽车安全法案 中国商务部约谈美车企**：中国商务部约谈通用汽车等美企，反对美《2026年网联汽车安全法案》对在华车企的歧视性限制，中方强调维护稳定营商环境的立场。（[联合早报](https://www.zaobao.com.sg/news/china/story20261212-10145742)）
+16. **14名中国公民在塞尔维亚军工厂爆炸事故受伤送医**：中国驻塞尔维亚大使馆通报，贝尔格莱德郊区的军工厂爆炸事故波及多名中国公民，目前14人正在医院接受治疗，爆炸引发的震动甚至导致当地出现2.8级地震。（[联合早报](https://www.zaobao.com.sg/news/china/story20261212-10145657)）
+17. **在华被拘美籍学者妻子寄望其夫案列入习特四会议程**：美国学者敏津6月在昆明被中国以涉嫌间谍罪拘押。其家属希望此案能成为下周G20峰会上中美领导人的议题，美方官员称已就此案进行高层磋商。（[联合早报](https://www.zaobao.com.sg/news/china/story20261212-10145586)）
+18. **中国民航局征求意见：不得在机上使用充电宝**：民航局拟出台新规，严禁旅客在托运行李中携带充电宝，并禁止在飞机上使用充电宝。该规定旨在防范电池热失控风险，目前正向社会征求意见。（[联合早报](https://www.zaobao.com.sg/news/china/story20261212-10144766)）
+19. **浙江一高校老师要求学生“自愿捐赠器官截图复活考试资格”**：浙江工商大学杭州商学院一名教师被指在《应用伦理学》课程考核中，要求因考勤造假被取消考试资格的学生，通过上交器官捐赠截图来恢复资格，校方称已介入处理。（[联合早报](https://www.zaobao.com.sg/news/china/story20261212-10144461)）
+20. **哈尔滨通报宰销濒死猪肉事件 涉事企业负责人被控制**：哈尔滨通报查处一起病死猪非法流入屠宰环节案件，有猪贩将带有假耳标的病死猪低价卖给屠宰企业。目前企业负责人已被控制，案件仍在深入调查中。（[联合早报](https://www.zaobao.com.sg/news/china/story20261212-10144337)）
 
-12. **台政圈热点追踪**：台湾民进党立委沈伯洋在落选台北市长后，其网络直播节目首晚最高在线人数突破14万，成为一场结合生成式AI和跨平台算法的传播实验，凸显了网络流量动员在新媒体时代的影响力。（[联合早报](https://www.zaobao.com.sg/news/china/story20261212-10142044)）
+---
 
-13. **欧盟营商环境报告**：最新调查显示，在欧盟经营的中国企业认为欧盟营商环境已连续七年恶化。随着欧盟强调经济安全，企业在投资、公共采购等方面面临更多不确定性，报告呼吁欧盟维护公平、透明的营商环境。（[联合早报](https://www.zaobao.com.sg/news/china/story20261211-10142404)）
+## 二、深度观察专栏
 
-14. **中国反腐案例引发关注**：有“南京和珅”称号的巨贪杨有林被执行死刑，其逾22亿元人民币的受贿金额打破了中共建政以来的公开纪录。其作为“裸官”却能驰骋官场多年，引发了外界对反腐机制的讨论。（[联合早报](https://www.zaobao.com.sg/news/china/story20261211-10142085)）
+### 德国电视一台：德国总理的宝座开始摇晃
 
-15. **英伟达或面临台出口违规处罚**：英伟达在财报中披露，公司正审查涉台晶片出口违规情况，潜在罚款金额可能较大。这是其首次披露与台湾业务有关的潜在重大合规问题，台湾经济部正就此与公司了解情况。（[联合早报](https://www.zaobao.com.sg/news/china/story20261211-10140877)）
+德国 – 德国萨安州于本月8日选出首位选择党籍州长后，德国基民盟籍总理默茨的声望继续下滑。要求他下台的呼声再次响起。
 
-16. **欧洲政要密集访华**：G20峰会前夕，德国、波兰及法国政要接连访华，就经贸关系及安全问题与中国磋商。学者分析指出，此举旨在避免在欧洲与中国的分歧中，欧洲被大国协商边缘化，为后续谈判创造条件。（[联合早报](https://www.zaobao.com.sg/news/china/story20261211-10141851)）
+默茨 REUTERS - Annegret Hilse
 
-17. **中国政府会议定调经济**：中国国务院常务会议强调，有关部门要推动政策靠前发力，以保持明年经济平稳运行。会议要求各部门找准工作切口，围绕突出矛盾、卡点堵点谋划政策，以确保完成既定经济目标。（[联合早报](https://www.zaobao.com.sg/news/china/story20261211-10142124)）
+卡塞尔《黑森汇报》（Hessische Allgemeine）批评默茨说：他的言论简直令人感到不安。面对齐格蒙德以及选择党（AfD）的崛起，默茨却以所谓的“冷静”和“正常状态”作出回应。一方面，这听起来反映出他的联邦政府目前所表现出的茫然无措和犹豫不决，而这种状态正是导致政府工作陷入瘫痪的原因之一。另一方面，这样的措辞也让人无法确定：这是否意味着基民盟与德国选择党之间的“不相容决议”即将走向终结。因为，一旦极端主义被视为“正常”现象，它似乎就获得了某种合法性，并可能成为一个正在不断萎缩的联盟党获取议会多数席位的工具。
 
-18. **OpenAI上海设子公司**：OpenAI在上海设立了首家中国大陆子公司“奥链”，经营范围涵盖软件开发、工业设计等。此举是为了为其进军消费电子领域、高度依赖中国供应链的硬件业务提供支持。（[联合早报](https://www.zaobao.com.sg/news/china/story20261211-10141840)）
+《法兰克福评论报》（Frankfurter Rundschau）认为：基民盟正处于其历史上最为严峻的危机时刻，而现任党主席默茨却拒绝哪怕在一定程度上承认这一现实。这位经不起批评、情绪敏感的总理，在这种局势下竟然还认为，公开贬低自己的执政联盟伙伴是一个好主意，而且这种贬低甚至是从根本上、原则性地针对对方的。他的做法使本来就已经十分脆弱的执政联盟受到更大压力。这简直是一场令人痛心的闹剧。
 
-19. **万科债券展期遇阻**：中国房地产开发商万科的境内债券持有人否决了三年展期方案，但同意给予30个工作日的偿付宽限期。这是万科第二次寻求为到期债券展期，凸显了其面临的流动性压力。（[联合早报](https://www.zaobao.com.sg/news/china/story20261211-10141503)）
+德国电视一台（ARD）认为：萨安州选举后，德国总理的宝座开始摇晃。基民盟内部的气氛正在发生变化。越来越多的联盟党人士认为，继续让默茨担任总理，可能已经不是一个明智的选择。 就在今年夏天，德国政坛还曾经讨论和报道过更换总理人选的可能性。如今，这个话题再次浮出水面。本周发生的一系列事件进一步加剧了这种局面。有人开始提出：如果必须更换总理，那么越早越好。因为总理每多执政一个月，若其政治地位继续受到削弱，整个联盟党的风险就会进一步增加，民调支持率也可能继续下滑。总理在萨安州议会选举之后发布的一段视频显示，默茨在沟通方式上缺乏亲和力和人情味。据说，默茨就是不擅长这一点，而且今后也不可能再学会。此外，默茨还在联邦议院声称：在萨安州州长选举中，没有任何一张投给德国选择党（AfD）候选人的选票来自基民盟。这种说法存在风险。因为如果后来有一名基民盟议员站出来承认，自己确实投票支持了德国选择党候选人齐格蒙德（Siegmund），那么默茨就会陷入非常尴尬的境地。当然，默茨仍然担任总理，而联盟党内部发生公开叛乱的情况此前并不常见。但是，人们已经开始或多或少公开地讨论其他人选。这本身就进一步削弱了默茨的领导权威。可以肯定的是：默茨不会成为2029年德国联邦大选中基民盟的下一任总理候选人。
 
-20. **港银上调最优惠贷款利率**：美联储加息后，香港多家银行调高最优惠贷款利率12.5个基点，为三年多来首度。业界担忧加息可能影响香港楼市复苏，但金管局认为强劲的经济增长有望抵消负面影响。（[联合早报](https://www.zaobao.com.sg/news/china/story20261211-10136407)）
+《汇报》认为：总理时代的黄昏到来了：现在是基社盟主席马库斯 · 索德尔登场的时候了。德国总理默茨正在失去政治优势。现在应该让索德尔进入总理府，出任德国总理。 默茨本人并不需要为周二萨安州的选举结果承担个人责任。然而，真正让人再次怀疑默茨领导能力的，是他对这一事件的处理方式。默茨发布了一段视频讲话，呼吁大家保持冷静。这段视频显得非常失败。它试图在一个极不寻常的日子里营造正常的氛围，因此传递出了错误的信号。面对一个合理的问题——基民盟议员究竟在多大程度上参与了马格德堡的权力更迭——默茨在接受采访时却以强硬、粗鲁的态度回避了这个问题。他的言辞经常显得不耐烦，而且很容易表现出被冒犯的情绪。这种行为让人觉得他缺乏职业素养。此外，他还毫无必要地挖苦了联合执政伙伴、社民党政治人物拉尔斯·克林拜尔（Lars Klingbeil），甚至说：“社民党过去也曾经有过强有力的党主席。” 默茨暴露出来的是弱点，而索德尔则在展现出优势。索德尔 能够对普通民众的担忧和恐惧表现出同理心，他表现出了默茨缺乏的温暖和亲和力。不过，索德尔也有一个明显的不足：默茨在外交领域表现得相当出色，而泽德在这方面几乎还是个新手，今后可能需要付出很大努力才能胜任。尽管如此，大多数选民似乎已经对默茨失去了信心。他的支持率低得惊人。即使在联盟党内部，他的领导权威也正在迅速消失。联盟党必须尽快采取行动。无论如何，如果继续让默茨担任总理，那么联盟党在明年各州议会选举中的前景将十分黯淡。
 
-### 持仓动态与聚焦
-
-#### 个人持仓行情快照
-
-| 标的 | 代码 | 市场 | 最新价 | 涨跌幅 |
-|------|------|------|--------|--------|
-| 招商银行A | 600036 | A股 | 42.51 元 | **↑0.09%** |
-| 招商银行H | 03968 | 港股 | 51.85 港元 | **↓0.38%** |
-| 长江电力 | 600900 | A股 | 30.64 元 | **↑1.12%** |
-| 红利低波ETF易方达 | 563020 | A股 | 1.211 元 | **↑0.25%** |
-| QQQM | QQQM | 美股 | 263.72 美元 | **↑1.23%** |
-| SPY | SPY | 美股 | 705.29 美元 | **↑0.25%** |
-
-#### 持仓聚焦（未来催化）
-
-**美股宽基｜美联储官员呼吁继续加息，市场定价出现调整**（格隆汇）
-**券商/金融｜SEC提出修改卖空监管规则，市场透明度有望提升**（格隆汇）
-
-### 估值水位与情绪
-
-| 指数 | PE(TTM) | PE分位 | PB | PB分位 | 股息率 | 估值结论 |
-|------|---------|--------|-----|--------|--------|---------|
-| 红利低波 | **9.11** | 79.32% | **0.92** | 67.40% | **4.92%** | 股息稳健 |
-| 中证红利 | **9.09** | 85.88% | **0.89** | 58.60% | **4.78%** | 股息稳健 |
-| 中证白酒 | **24.35** | 32.80% | **4.56** | 9.48% | **3.88%** | 深度低估 |
-| 沪深300 | **13.37** | 63.72% | **1.33** | 18.64% | **3.13%** | 极贵 |
-| 中证500 | **27.67** | 59.48% | **2.03** | 58.36% | **1.68%** | 偏贵 |
-| 创业板指 | **26.17** | 40.00% | **3.70** | 13.44% | **1.38%** | 中性偏贵 |
-| 科创50 | **99.95** | 76.32% | **6.68** | 73.18% | **0.27%** | 极贵 |
-| 恒生科技 | **17.12** | 284.00% | **1.99** | 291.00% | **1.33%** | 偏低 |
-| 中概互联50 | **13.02** | 52.00% | **1.62** | 32.00% | **1.32%** | 深度低估 |
-| 纳斯达克100 | **24.18** | 7.36% | **7.52** | 48.56% | **0.56%** | 偏高 |
-| 标普500 | **21.67** | 17.76% | **4.91** | 79.08% | **1.16%** | PB极贵 |
-
-### QDII 溢价与申购额度监测
-
-**场内ETF溢价率**
-
-| ETF | 代码 | 溢价率 | 对比昨日溢价 | 评估 |
-|-----|------|-------|------------|------|
-| 纳指ETF国泰 | 513100 | **18.51%** | ↑1.07% | △溢价 |
-| 纳指ETF广发 | 159941 | **16.54%** | ↑0.52% | △溢价 |
-| 纳斯达克100ETF招商 | 159659 | **17.29%** | ↑0.92% | △溢价 |
-| 纳指科技ETF景顺 | 159509 | **37.70%** | ↑0.08% | ⚠️高溢价 |
-| 标普500ETF博时 | 513500 | **13.11%** | ↑2.52% | △溢价 |
-| 标普500ETF国泰 | 159612 | **10.85%** | ↑1.15% | △溢价 |
-| 标普500ETF南方 | 513650 | **9.98%** | ↑1.08% | △溢价 |
-| 标普生物科技ETF嘉实 | 159502 | **0.83%** | ↑0.04% | ✓ |
-| 标普信息科技LOF | 161128 | **9.80%** | ↑0.03% | △溢价 |
-| 道琼斯ETF鹏华 | 513400 | **1.49%** | ↑0.61% | — |
-
-QDII溢价整体正常，最高溢价约**37.70%**（纳指科技ETF景顺），**⚠️高溢价**，需警惕回落风险。
-
-**场外QDII申购额度（纳指100系+标普500系）**
-
-| 简称 | 代码 | 最新净值 | 申购状态 | 日累计限额 | 对比昨日限额 |
-|------|------|---------|---------|-----------|------------|
-| 大成等权标普500c | 008401 | 2.7285 | 限大额 | 50.0元 | — |
-| 大成等权标普500a | 096001 | 2.7464 | 限大额 | 50.0元 | — |
-| 建信纳指100c | 012752 | 2.9382 | 限大额 | 10.0元 | — |
-| 南方纳指100a | 016452 | 2.0081 | 限大额 | 10.0元 | — |
-| 南方纳指100c | 016453 | 1.9987 | 限大额 | 10.0元 | — |
-| 摩根纳指100a | 019172 | 1.5425 | 限大额 | 10.0元 | — |
-| 摩根纳指100c | 019173 | 1.5271 | 限大额 | 10.0元 | — |
-| 摩根标普500a | 017641 | 1.5623 | 限大额 | 10.0元 | — |
-| 摩根标普500c | 019305 | 1.5462 | 限大额 | 10.0元 | — |
-
-均限大额，最高50元，申购偏紧。
-
-**热门全球QDII关注**
-
-| 简称 | 代码 | 最新净值 | 申购状态 | 日累计限额 | 对比昨日限额 |
-|------|------|---------|---------|-----------|------------|
-| 华安法国CAC40 | 021540 | 0.9941 | 限大额 | 100000.0元 | — |
-| 广发全球精选 | 021277 | 4.8619 | 限大额 | 20000.0元 | — |
-| 建信新兴市场 | 018147 | 1.6540 | 限大额 | 3000.0元 | — |
-| 华宝致远 | 008254 | 1.3254 | 限大额 | 2000.0元 | — |
-| 浦银安盛全球 | 014002 | 2.7450 | 限大额 | 1000.0元 | — |
-| 华安德国DAX | 015016 | 1.8450 | 限大额 | 1000.0元 | — |
-| 银华海外数字经济 | 016702 | 1.6836 | 限大额 | 500.0元 | — |
-| 汇添富全球移动互联 | 015202 | 4.2135 | 暂停申购 | 200.0元 | — |
-| 华夏移动互联 | 002891 | 1.9270 | 限大额 | 100.0元 | — |
-| 建信富时100 | 008706 | 1.4447 | 限大额 | 100.0元 | — |
-| 国富全球科技互联 | 021842 | 5.3305 | 限大额 | 100.0元 | — |
-
-申购偏紧：1只暂停申购（汇添富全球移动互联），10只限大额，额度最高10万元（华安法国CAC40）。
+（[法广中文](https://www.rfi.fr/cn/%E5%BE%B7%E5%9B%BD%E7%94%B5%E8%A7%86%E4%B8%80%E5%8F%B0-%E5%BE%B7%E5%9B%BD%E6%80%BB%E7%90%86%E7%9A%84%E5%AE%9D%E5%BA%A7%E5%BC%80%E5%A7%8B%E6%91%87%E6%99%83)）
