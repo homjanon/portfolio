@@ -1,79 +1,197 @@
-## 2026年12月14日 星期一 全球金融资讯日报
+# 2026年12月15日 星期二 全球金融资讯日报
 
-查询时间（北京时间）：2026年12月14日 06:31
+查询时间（北京时间）：2026年12月15日 06:32
 
-**今日定性导语**：## 2026年12月14日 星期一 全球金融资讯日报 查询时间（北京时间）：2026年12月14日 06:31 **今日定性导语**：中美元首及多国领导人即将齐聚G20峰会，地缘政治局势持续紧张；加拿大与印度达成全面贸易协议以提升双边经贸合作；香港公布亮丽年度经济数据但呈现K型分化复苏；同时AI技术与算力政策在多地持续推进。
+**今日定性导语**：全球主要金融市场表现分化，其中上证指数收报3632.59（**↑0.10%**），标普500收报6984.58（**↓1.15%**），恒生指数收报22332.37（**↑0.47%**）。市场主线围绕：A股指数呈分化态势且权重蓝筹稳健而科创50逆势下挫；美股受科技股回调拖累集体下跌，英伟达股价创年内新低；美联储1月加息预期受鹰派立场支撑，概率达**82.7%**；甲骨文第二财季云基建营收达**100.4亿美元**超预期带动盘后大涨；国际贵金属普遍收跌，COMEX白银显著下挫。
 
 ---
 
-## 一、全球 Top20
+## 一、市场全景
+
+### A股收盘（12月14日）
+
+| 指数 | 最新价 | 涨跌幅 |
+|------|--------|--------|
+| 上证指数 | 3632.59 | **↑0.10%** |
+| 深证成指 | 10748.88 | **↑0.60%** |
+| 沪深300 | 3998.25 | **↑0.21%** |
+| 科创50 | 1333.12 | **↓1.10%** |
+| 创业板指 | 2322.64 | **↑0.25%** |
+
+市场呈指数分化态势，权重蓝筹板块表现稳健，上证指数与沪深300小幅收涨，但科创50指数逆势下挫，显示科技成长股短期承压。A股核心指数年中与年末两次调样重塑被动资金配置版图，半导体、光通信等硬核科技领域龙头持续进入旗舰指数样本池，为科技资产带来增量配置力量并逐步重塑交易生态。
+
+### 美股收盘（12月15日凌晨）
+
+| 指数 | 最新价 | 涨跌幅 |
+|------|--------|--------|
+| 道琼斯工业 | 48499.55 | **↓1.01%** |
+| 标普500 | 6984.58 | **↓1.15%** |
+| 纳斯达克综合 | 23308.75 | **↓1.18%** |
+
+科技股集体回调带动三大指数下跌，英伟达股价创年内新低加剧市场情绪低迷。甲骨文在财报发布后股价盘后大涨逾4%，其第二财季云基建营收**100.4亿美元**超预期。华尔街七大行建议客户押注美债收益率曲线趋平，美联储鹰派立场及**82.7%**的1月加息概率预期对短期美债利率形成支撑。
+
+### 港台市场（12月14日）
+
+| 指数 | 最新价 | 涨跌幅 |
+|------|--------|--------|
+| 恒生指数 | 22332.37 | **↑0.47%** |
+| 恒生国企指数 | 7587.75 | **↑0.72%** |
+| 恒生科技指数 | 3632.82 | **↑2.04%** |
+| 台湾加权指数 | 37028.17 | **↑0.58%** |
+
+港股市场整体走强，恒生科技指数在扩容至50只样本标的后定位转向泛硬科技，领涨港股主要指数。保险资金正筹谋明年布局，看好A股估值优势并聚焦“六张网”、AI应用等领域；头部公募基金机构亦研判中国资产韧性强、估值低，认为2027年投资前景向好，长线资金对港股科技与成长板块的配置关注度有所提升。
+
+### 全球其他市场（12月14日）
+
+| 指数 | 代码 | 最新价 | 涨跌幅 |
+|------|------|--------|--------|
+| 日经225 | N225 | 58683.34 | **↑1.94%** |
+| 韩国KOSPI | KOSPI | 5131.24 | **↑1.32%** |
+| 新加坡STI | STI | 4821.85 | **↑0.93%** |
+| 欧洲STOXX 50 | SX5E | 6088.8101 | **↑0.22%** |
+| 德国DAX | GDAXI | 25407.0098 | **↑0.36%** |
+| 英国富时100 | FTSE | 10757.71 | **↓0.31%** |
+| 法国CAC40 | FCHI | 8245.0801 | **↑0.18%** |
+
+全球主要市场表现分化，亚洲主要股市普涨，日经指数表现尤为强劲；欧洲市场则小幅波动，英国富时100指数逆势微跌。地缘政治方面，泽连斯基与各方就岁末年初三个时段停火安排达成共识；G20峰会期间，默茨警示勿低估人工智能风险，特朗普则希望达成与伊朗的协议。
+
+### 大宗商品与汇率
+
+| 品种 | 最新价/值 | 涨跌幅 |
+|------|-----------|--------|
+| WTI原油 | 77.26 | **↑0.08%** |
+| COMEX黄金 | 3686.50 | **↓1.53%** |
+| 布伦特原油 | 84.56 | **↓0.25%** |
+| COMEX白银 | 42.03 | **↓3.78%** |
+| 美元/离岸人民币 | 6.698 | — |
+| 中国10Y国债收益率 | 1.51 | — |
+| 美国10Y国债收益率 | 4.88 | — |
+
+国际贵金属期货普遍收跌，COMEX白银跌幅显著；美国天然气期货跌超4%。美元兑离岸人民币较上周五纽约尾盘报**6.6983**，下跌**127**点。中国国债收益率维持在低位，而美国10年期国债收益率因预期美联储进一步收紧政策而处于较高水平，反映短期利率上行压力。
+
+---
+
+## 二、行业洞察
+
+### 全球 Top20
 
 **📌 谷歌精选**
 
-1. **特朗普拟会泽连斯基与普京，G20峰会聚焦地缘政治**：特朗普计划在迈阿密举行的G20峰会上安排乌克兰总统泽连斯基与俄罗斯总统普京进行视频通话或会晤，试图推动乌克兰冲突解决。尽管普京未直接出席，但通过视频连线参与引发多方关注。（[The Washington Post](https://news.google.com/rss/articles/CBMikgFBVV95cUxQcm9YanpTY3BpMGVGSDBrU2tLZEtqNFA1RE5KTVFPUFJ4RVBfZ29nejREd3cwZlI5ZzAzeF9Yc0JnWF8xM0RYMC0zMUFWTmdHNnhYaGlFeWFtY2hfT1Zvai1icUhuX21QY2dxa2E5OWdNMk44blFlNHo2TWNKYW1mWDNDM2FLR1NyNUlNSlhwVkZUZw?oc=5)）
-
-2. **加拿大与印度达成全面贸易协议，大幅降低关税**：加拿大总理卡尼与印度总理莫迪在渥太华宣布达成战略贸易伙伴协议，双方将取消几乎所有关税，目标是将双边贸易额从目前的300亿加元提升至700亿加元，涵盖农业、关键矿产和能源领域。（[The Washington Post](https://news.google.com/rss/articles/CBMioAFBVV95cUxOdGtnQUFnaGhPel9UZTY2TG1fMlMyUHlqZnpPakpGYUhVNEsxTUtaaEsxeGtDU0Rrb2pfUnFNYy1UMzZmYUhWaHFuLW01ekc3SlhEWGRNQXZBR3RCb1RFYmlNVWcxYTl0RmpjaWMtQ21wTjR0ZWdhcXVSbUlDT1BiV3M2UUVBN0poZDVLOG96S1ppUHR5NmNuM242LUdNNDd1?oc=5)）
-
-3. **塞尔维亚军工工厂特大爆炸，全国进入紧急状态**：塞尔维亚首都贝尔格莱德附近一家军民两用炸药工厂周六发生灾难性爆炸，已造成至少14人死亡、近1800人受伤，数万居民被疏散。爆炸威力巨大，甚至监测到2.8级地震活动，政府宣布全国哀悼三天并启动紧急状态。（[AP News](https://news.google.com/rss/articles/CBMipAFBVV95cUxPOHRyTDRlTndmQnFDVFBvY1ZwaHdXNVpjdmZkQ2N2VXBoV19VUFFrMjJWVkxOWldBTEVtb21xQ19JMV8yb0Z1cVhIZWdzQXlfZFN1cUl2UUZwQzhmTHZTXzJHODNKcDBoc1ZubEdEOWdkRGN6RXdRRVlJYkp4VXlVRzVPU0FtaENLT21HckQzalpOYk1OTXlQSVRPUzNqak5uZ1VqVw?oc=5)）
-
-4. **伊朗称霍尔木兹海峡五艘油轮遭水雷袭击，美方否认**：伊朗官方宣布其水雷击中霍尔木兹海峡内五艘油轮并引发火灾，但美国官方坚称没有任何船只受损。这一指控若属实将加剧地区紧张局势，并对全球原油运输造成冲击。（[Reuters](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLVVUTDR5ckRsMlczQTJzTlY4RGItVEo5Zm5CeUdfUVViN2hzU2xjbEgxbUN6U2RmbDlUMW5FS0ZrQ2VLZ1lWTFVDeTRhUlNteF9tQmdzZ1hKZTc4b1FNM1JtQTRlTkVUUkVxaDRpTWQwV2pFdTBES3YzbGFiSS1GZ2ZfV01pOWJOMHpMZnpDYkZ1M1U1ejZ1a0VRN2EyTWdKSVFINngzc0pNdw?oc=5)）
-
-5. **泽连斯基与图斯克通话，强调中国在俄乌冲突中的作用**：乌克兰总统泽连斯基与刚结束访华行程的波兰总理图斯克通话，讨论欧洲安全局势。泽连斯基表示，如果中国决定推动俄罗斯走向和平，那么俄罗斯将不得不听取中国意见，凸显中国在解决东欧危机中的关键角色。（[POLITICO.eu](https://news.google.com/rss/articles/CBMipgFBVV95cUxQTVJzcm5LM2I1cWNsdm1FaF9uSTZvZVFPYmkzaXBPZ0UzNHhRU1VTanQyMU5CWlNFdjJtWHB4ZEs1cVk5ZjRzMEVCdVZ5Y2xLSGZ6bTZ3UzVzOThXek9ac2VUR09rNHJ5SVlFbDV0dXQ0T2gzYVlSelNITmh4T1RJRHRqVENvR3ZJb3R6Q1ZnVS1sV2hOUjVucjczR3B4SXFMck1saGhR?oc=5)）
-
-6. **华尔街担忧股市需要更深度“洗盘”才能反弹**：彭博社报道，华尔街分析师认为当前科技股回调不足以触发市场反转，需要更大幅度的下跌（washout）才能清除泡沫。美联储暗示2027年可能继续加息，增加了市场不确定性。（[Bloomberg](https://news.google.com/rss/articles/CBMisgFBVV95cUxQejJ2VlRkdWVnVWE5MnFzR2dYZ2JMOFFzVk5Qc0hhZE9kWnNiYmRtVHF6MGpsVnVjdHFHSU0xc0s2U3h3NHZZUXA2Tk4wb3FpTEQtUEF4T0pKUWVleTAxb3lnSUhDVWRvdmRpbE1TWkFIaDRnRTljRE1qWWpfbm90NF84SGJuWGMycGN4Y3BrV21hNE1rWGdmOS1oUzd1dUlIdFBnbE9Ia1VMV19EeFF0WEpB?oc=5)）
-
-7. **阿兹特兰生物制药接近达成逾105亿美元收购协议**：阿斯利康（AstraZeneca）接近完成对肥胖症药物开发商Rhythm的收购，交易金额可能超过105亿美元，凸显制药巨头在减肥药市场的激烈竞争。（[WSJ](https://news.google.com/rss/articles/CBMiogFBVV95cUxOSzJQQnhZSV85YTFiQlhiNS1WeW1kSzVBZ0dyUS13R0l6T0VQNnZJVElKQlR1ZEkxTG95cC1tWEUtVkx4elBtTm01RlpRYU1maEZaaExoX3NjQTA4ODJNSWNTV2VnTTE4emJWWG1RNDdpeTBUMTRGVnpXM0tQaVBQRlhiOFVudGgxNGVqMGpLX2FiTTYzSmdRMmY0RkZHY09FakE?oc=5)）
-
-8. **纽约市长称厨师遇袭案缺乏仇恨犯罪证据**：纽约市市长马姆达尼表示，目前没有任何证据表明华裔厨师梁杰财在布鲁克林地铁遇袭身亡是出于种族仇恨的犯罪。这一声明引发亚裔社区争议，部分民众感到失望。（[NBC News](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTEZkMkxxTXBjbE56RXE4QjFFVHJtaTFibTlTa3BxMUg1clVGMUlmS181MkdjRkdGNDIwZzJUSk45d1BTM2M1TF9vc0JCOHlTcEJBM3dwTTVLM29aVnEwY1oyNFVQdDdmOWl1cmdQSUkzS29kanAwVXoyMklnZDZNM1BnUGlST0dNdWdRaU5POWFjZlBBYXA2U2hza2hvS0djcXJobWtzUW1xOFNaWVhfc3gyN25ubGpFMFBLbWtNQXRpSjg?oc=5)）
-
-9. **GTA 6横扫2026年游戏大奖，赢得八项提名**：《侠盗猎车手6》在2026年TGA游戏大奖上表现强势，斩获包括年度游戏在内的八项大奖，成为最大赢家。Xbox方面也发布了来自冲绳的新游戏公告。（[TechPowerUp](https://news.google.com/rss/articles/CBMinAFBVV95cUxPNTlrWFg3aUtrUkM3RFN6UnFEQmowQ01LbjNlNGVtRU5GYlRacDZVWkMxaXJ5d2xzLWVQenNvZDc0NWRRZWNfNjJaLVVlbUowVHJ1Z0Z0VVd1THBfMGxUeXhldy1jX19NMDh4ZEJfWEY2SktmeXU2WFhXTVU1aFdsTU5QbXdsaFBHU3pYUlMwV1NnWnhUZWZ1R3hwX3nSAaIBQVVfeXFMUEZCd1VZYnY1SWJNb2h2Qmt4cDZEMWRBZXE4cTUtRHE2WmplTnA1djdZLWlZSWtoZlI1OURqcGxNbFNjS2J3Nm9vT1ZEYmlkdkRfaXdHWWp2RkJvZjVfSC1MbHNEU2xZM3JKZHNuWjZwd2lsQ1VyUnR0NXhObWFsWjE2d3B5b0FTVHdHM3M3b2lReVUyTUpIa2Z1R005QUlodThR?oc=5)）
-
-10. **法官阻止特朗普华盛顿高尔夫球场重建计划**：美国联邦法官最新裁定阻止特朗普总统对华盛顿特区某高尔夫球场进行现代化改造的计划，这是特朗普总统在华盛顿特区多项改造计划中遭遇的最新法律挫折。（[WTOP News](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRjh3ejN6OFlTTm9mRFR5d0x2N3BZWUhranhuaU9xN0YzQk1NWUI5aHMzdzlNTTBKclppNE1SNlBMeFp2amZGZ2xQZkxvTV9aVk1DYWU4LThRQ29CTVE1OXVjVGxDSkZXWDI3cUNLNmhULXZLSE5kVE1XVlpnYVc2Mk9kSXR2MzRoYVpNS3lKLXNaMWRzbENLdGl3b1RTYk84RWp5SG1pOUtyV2JEUnNuWS11OGlzVTJqRTNtZzF6dEQ?oc=5)）
+1. **G20峰会：特朗普在迈阿密主办，聚焦贸易、AI与乌克兰**：G20峰会于迈阿密举行，全球领导人围绕AI和战争展开讨论，特朗普向媒体展示会议内部，凸显在人工智能和地缘政治问题上的全球分歧。俄乌冲突、贸易及AI治理成为核心议题。 ([Reuters](https://news.google.com/rss/articles/CBMisAFBVV95cUxOWHFUTWh6eXZSSU83emxTbDRzblBhUWs2XzUyNC12ZkhJbmhIRU9WeF9FVzRVUTh4THd4SHAzSUxqZ2hjeEpBTnUtYWg2Z3RkZkFUbmp5ZEFFS3F1NE5xWkdKNUlvemNyRzBFcU1DWlllU09xZ1A5S2liTE5Id1ZlcC1PT2tsYl9waW5LS2RlajNMRm9FWDZ5M2M4Mi1JNERPRnNydllqdVN4bkNxQzJIcQ?oc=5))
+2. **以色列启动10月7日调查，涵盖内塔尼亚胡行动**：以色列正式启动对2023年10月7日哈马斯袭击的长期调查，审查内塔尼亚胡在行动前的相关举措，该调查旨在追究安全与情报系统的失职责任，或深刻影响以色列政治与军事领导层。 ([The New York Times](https://news.google.com/rss/articles/CBMilAFBVV95cUxOVHlPS2FSSUtjSGh0OF9keEhqMDVOQTdpT25rR25zNW01VzZfTDIzaURtMlh0SDB3N1M3VDl5Vi00MHFFSDVoWkZRVENHMUZ4Z0R5TXExUzhTX2JNaGZVQVVyQll3Z2RRQ0VNWE9vLThfcTN1eXYzbFNNLVhzUWd1cUQzOEFYQ0N5WkI5RFJMdk55WFVr?oc=5))
+3. **美最高法院裁定德克萨斯州和路易斯安那州十诫法有效**：美国最高法院拒绝了针对德克萨斯州和路易斯安那州公立学校展示十诫法律的挑战，裁定相关州法有效，此举引发关于宗教与政府分离原则的争议，保守派法官群体对此举表示支持。 ([The Washington Post](https://news.google.com/rss/articles/CBMisgFBVV95cUxPVktKeEE0Z1drMmZEM3BFbkY0UldpNGZkdlB1c0stcXg4enFNS1lLdEVXdGkwaklGYTVlVmhBRzAtNU5nRFZqemliOHFRdHhwSWNJQVJFQklNTXdqREZJbW92RDhzd3E1cHNoZTFmQUl6bnF4ZFFyMXhaWVV1d1M4RlNpLTAtX3N6ZjZFelFpbGVOdEUwYjFZWjFtVnlWSnZGTTc3QjhmWG5jak5IMVNvSnRR?oc=5))
+4. **中国西北地区发生强震，至少62人遇难**：中国西北部发生强烈地震，救援人员基本完成搜救工作，至少**62**人遇难。地震造成重大人员伤亡，中国官方迅速启动应急响应机制，调派救援力量前往震区进行抢险和伤员救治。 ([AP News](https://news.google.com/rss/articles/CBMiigFBVV95cUxQUW9TYWhnLU5JSF9KVXZFY3c4VTJNUm1qY3M4b19tRnNrcThDQlI2ZHZ5NmFEM3Vid3hEaTNJdkFMcXB5a1NpdmRLbjR0Y3NheGIzLVV4TnBwdDIxM25lNldFdWw0Y3NjVG1mLTZtZ2djSXJDd085OTN4MHFzS3FOeXZOd1o3WGRxQlE?oc=5))
+5. **巴西酋长Raoni逝世，享年94岁**：巴西原住民酋长Raoni Metuktire逝世，享年**94**岁。作为亚马逊雨林保护和国际原住民权利运动的重要领袖，他通过非暴力抗争将雨林保护议题推向全球，其离世标志着亚马逊保护运动的一个重要时代终结。 ([NPR](https://news.google.com/rss/articles/CBMid0FVX3lxTE9pckQ1dlRTWDlOUUhZSGVfVTBsWkNCLU14dGtCVl80YUVxM1JBY2pYaU1Md3ZZX3htNDltVXlHWkxUQ1EtVm4wQW9nZW5vU01kaVZzbEpFUjNTWUJjTGtVUnBpbEpFdTFlbW96OTN3RkU3b1ItU3l3?oc=5))
+6. **Oracle财报公布，云基础设施营收大超预期**：Oracle公布财报，第二财季营收**220.9亿美元**，分析师预期**213.1亿美元**；云基建营收**100.4亿美元**，预期**90.6亿美元**。市场原本对其资本支出扩张持谨慎态度，财报后股价盘后反弹。 ([CNBC](https://news.google.com/rss/articles/CBMifEFVX3lxTE05Rld5OVdoTWpGRXZ6YjAtYXpFWXc3VndSbV9nb1pkWEdMNGl2ZnlCQnBranVwRS15TlBIWW92dVAyMkd3S254MTdZX0d2SGM1LTZ6aUpBbG8ybUxCSl9fQVg3TzRQVElvXzZ2VGZqaVpYc1hXZnJyRnBiMmjSAYIBQVVfeXFMTWpaLWJMcjNQUlhycFpSWi1DdzBWNFdGOExVaV9Jc0M0NGVLTzh6MWthWjItdzFBMXlLd0pNYWIxdmFibEdqb3hyZFYwRkphSXpYakc0QmUwVnBMZ2R1WlFycFU4cGdseGtGT0ItZWhyLVNCbHcwR3lERDZtNnJFV3M0Zw?oc=5))
+7. **Apple Watch AI功能因隐私问题推迟**：Apple因隐私反馈问题无限期推迟Apple Watch的新AI聆听功能。此举凸显了大型科技公司在AI健康应用部署中面临的隐私挑战与监管审查压力，引发了关于个人健康数据收集边界的广泛讨论。 ([CNBC](https://news.google.com/rss/articles/CBMijAFBVV95cUxQbWd4Z0tpTVhZWS1xbFNBdEhUOVIwR0wxTWxFM1JNTjVnRk5DNW4xWEdRVFEzdHJXZkN4Q1FseFpHYkdrOTZ6QjgydHNCU24zVm1pTmNnMWRKTXlibDhZR1dvdEx6UTZ4bHFKSm5wVEJINE9FZVptN3pIbVRTRWxZZkc4MVdjbW9fM1dPR9IBkgFBVV95cUxNUWZKUjJUR24tcEdxUFltYXRDd0hCcjNWU0NrTVRReVAwclg2VFJFaGFQRGNJdTRjUGcyVm5lZWNBQ3ItNm9xX1cxU2dEb2kxRF9YbEJlTG91bW8tTGd6ckNYZkRxUDlIZ29FTERPTGNud1JnVm1WRXdleE82aVFsb3AwZmU4Y1VZZ1Vqc1NPWVlLUQ?oc=5))
+8. **美国堪萨斯州警方因争议性交通拦截辞职**：堪萨斯州Hoover市警方部门全员辞职，此前因一名70岁女性因交通拦截事件引发愤怒，该市警察局在公众强烈反对下全员辞职，凸显了执法争议与警务人员问责之间的复杂关系。 ([The Guardian](https://news.google.com/rss/articles/CBMiigFBVV95cUxQdUZfQjhkWTFmeWg1RHZVTzQ3Z2FDRWludVhyUzh4MTdFY041UDVQbFNJQm9oa1liUlROMlQ0cWtGaVZxVktrTVg5ZmdyQmJub3ZxVnlGRzk5Z1ZzM3JpbUZXbjRtSWx0a2tISFRmWEhMSVAzS3hNblRpNXoxRGNUYktfUVUyblBfU1E?oc=5))
+9. **白宫将就Lisa Cook指控举行“听证会”**：白宫表示将就美联储理事Lisa Cook的指控举行“听证会”，此前官方声明无活跃刑事调查，该举动引发了关于美联储内部治理、独立性以及司法审查边界的广泛关注。 ([NPR](https://news.google.com/rss/articles/CBMiowFBVV95cUxOLUtxdzE3VG01MG96cUE0Q3JtUXRid2I1a3VXd1hHM1FocE0zOXkwTzU3U2VTcDRXMVNtanlyV1ctUEJscGtRSzNxOXRxalhNR3luWTNFejYwc2NuTUNuVU1qNklGLUtoSFhIaFRPdTFyNllqS1pCeENLTUdielM1cHVTUVJjdnlvWEtuZ2RxSEpJOHN3SDNaOWZpYTN5ZkNQZXkw?oc=5))
+10. **Apple iOS 27.3更新扩展Siri AI**：Apple发布iOS 27.3更新，扩展Siri AI功能。此举标志着Apple在将生成式AI集成到操作系统层面的持续推进，同时新健康应用通过Apple Watch评估用户衰老状况，反映了Apple在个人健康AI分析领域的深耕。 ([The Verge](https://news.google.com/rss/articles/CBMifEFVX3lxTE1JVVQ0SE43RUFPZ2lyU281Q0dpUWpmSURtVGFyMnBTb0EzNzRWWGNQUzZCWi1xQlNNRXc2UnhDN1l0eWJrWXlZNEY2TTlUSWxFZGU2Rng0Q1AyenZobnk5RW90bDJ2MmYzcmUzMHFGYVJ2ZGZEc0Mtblp2ckw?oc=5))
 
 **📌 联合早报**
 
-11. **戴庆成：亮丽数据背后的香港“K型经济”**：香港政府及商会发布年度经济回顾，预测今年实际GDP增长4.9%，明年增速3%。尽管首三季GDP同比增长5.1%创五年来最快，但社会反应复杂，反映出经济复苏呈现“K型”分化，部分群体未能充分受益。（[联合早报](https://www.zaobao.com.sg/news/china/story20261214-10148652)）
-
-12. **中美元首会晤在即，两国AI对话据报陷入停滞**：在美国G20峰会期间，中美将举行年内第四次元首会晤，但原定在峰会期间举行的正式AI对话进展甚微甚至停滞。英国《金融时报》报道称，上月深圳APEC会议前的AI对话也未能举行，凸显中美科技合作面临的现实障碍。（[联合早报](https://www.zaobao.com.sg/news/china/story20261213-10149029)）
-
-13. **中国科技业者用GPT新模型五分钟仿制《王者荣耀》游戏**：中国互联网企业猎豹移动董事长傅盛透露，使用OpenAI最新GPT-6.3模型，仅用五分钟就生成了一款类似《王者荣耀》、具备基本战斗功能的网页游戏原型，显示AI代码生成能力的惊人进步。（[联合早报](https://www.zaobao.com.sg/news/china/story20261213-10147500)）
-
-14. **中国多地密集推出“算力券”，算力政策转向消费端**：海南、辽宁、北京、湖北、江苏等地陆续推出“算力券”政策，通过财政补贴降低企业、高校和科研机构使用AI算力的成本。政策重心正从基础设施建设转向促进供需两端的良性循环，以培育数字经济并扶持国产算力。（[联合早报](https://www.zaobao.com.sg/news/china/story20261213-10147996)）
-
-15. **南京大屠杀公祭日，刘国中警告“军国主义余毒潜滋暗长”**：今年是南京大屠杀89周年，中国举行第13个南京大屠杀死难者国家公祭日。国务院副总理刘国中指出“日本军国主义余毒未清，潜滋暗长”，强调要坚决维护战后国际秩序。与此同时，中国驻日使馆社媒账号据报遭日本右翼网民围攻。（[联合早报](https://www.zaobao.com.sg/news/china/story20261213-10147299)）
-
-16. **卢秀燕据报已向国民党内要角表态有意竞选总统**：国民党在九合一地方选举中失利后，台中市长卢秀燕据报密集拜访党内要角，包括立法院长韩国瑜、桃园市长张善政等，明确表态有意角逐2028年总统大位，并计划在本月卸任市长后尽快宣布参选。（[联合早报](https://www.zaobao.com.sg/news/china/story20261213-10148306)）
-
-17. **邱毅称国民党内有人不论选举输赢都要逼郑丽文下台**：国民党在台湾九合一选举失利后，党主席郑丽文面临党内“逼宫”声浪。前立委邱毅指，党内部分人士不满郑丽文的两岸路线，也担心她巩固权力，因此无论选举结果如何，都要将她拉下台，党内路线分歧加剧。（[联合早报](https://www.zaobao.com.sg/news/china/story20261213-10147587)）
-
-18. **中国海警编队在黄岩岛海域公祭南京大屠杀死难者**：今年是南京大屠杀89周年，中国海警舰艇编队（包括达濠舰、南域舰和万山舰）在南海黄岩岛海域举行海上公祭活动。执法人员脱帽肃立，为死难者默哀一分钟，凸显在中日关系紧张背景下中国的历史立场。（[联合早报](https://www.zaobao.com.sg/news/china/story20261213-10148299)）
-
-19. **《环球时报》批日本右翼围攻中国驻日使馆社媒账号**：《环球时报》发文批评日本右翼网民在南京大屠杀死难者国家公祭日集中围攻中国驻日大使馆的悼念帖文，称这是日本“数字军国主义”的表现，警惕其借网络舆论攻势为修改和平宪法铺路。（[联合早报](https://www.zaobao.com.sg/news/china/story20261213-10148463)）
-
-20. **习近平启程赴美出席G20，分析：“习特四会”难有实质突破**：中国国家主席习近平启程前往美国迈阿密出席G20峰会，并将与美国总统特朗普进行今年第四次会晤。分析认为，经贸将是讨论重点，可能取得一些进展，但其他方面难有实质性突破，维持中美关系大体稳定即达预期。（[联合早报](https://www.zaobao.com.sg/news/china/story20261213-10148670)）
+11. **缪宗翰：谁在动员谁？民进党与洋流的双向考验**：台湾九合一地方选举落幕后，民进党政治人物忙着谢票与动员，支持者手持“洋流”海报和入党申请书等候签名。民进党主席赖清德宴请落选人，台北市党部为有意入党民众担任推荐人，凸显了民进党在选举后的基层动员与组织扩张策略。 ([联合早报](https://www.zaobao.com.sg/news/china/story20261215-10151869))
+12. **中欧领导人G20会晤 保持沟通管控分歧但核心矛盾未消**：G20峰会期间，中国习近平与欧洲理事会主席科斯塔和欧盟委员会主席冯德莱恩会晤，讨论中欧贸易摩擦，强调“去风险”不应减少合作，未就实质问题取得突破，但释放了通过对话管控分歧的信号。 ([联合早报](https://www.zaobao.com.sg/news/china/story20261214-10154083))
+13. **中共中央党校副校长赴港宣讲五中全会精神 分析：对港府换届有启示作用**：香港特区政府面向港府官员及各界人士举行中共二十届五中全会精神宣讲会，谢春涛强调港澳长期繁荣稳定的关键在于中共，认为《关于持之以恒推进全面从严治党若干重大问题的决定》对特区政府换届有启示作用。 ([联合早报](https://www.zaobao.com.sg/news/china/story20261214-10153739))
+14. **中国商务部批美一再将科技经贸问题政治化武器化**：中国商务部批评美国滥用出口管制措施，将科技经贸问题政治化、武器化，针对量子计算、尖端半导体等出台新出口限制，敦促美国纠正错误做法，并强调将深入评估新规影响及采取必要反制措施。 ([联合早报](https://www.zaobao.com.sg/news/china/story20261214-10154277))
+15. **刘国中：要深入分析超强厄尔尼诺事件影响**：中国国务院副总理刘国中强调深入分析超强厄尔尼诺事件影响，科学研判灾害风险，完善应急预案，并要求安全生产治本攻坚三年行动，落实“党政同责、一岗双责、齐抓共管、失职追责”要求。 ([联合早报](https://www.zaobao.com.sg/news/china/story20261214-10154072))
+16. **蔡英文：九合一遭近年最大规模资讯操弄 公民社会成重要防线**：蔡英文在演讲中称台湾九合一选举遭遇近年最大规模资讯操弄，AI使威权影响力更迅速低成本，但选民查核事实程度高，公民社会成为捍卫民主的重要防线，反映台湾对AI时代信息操控与社会韧性的关注。 ([联合早报](https://www.zaobao.com.sg/news/china/story20261214-10153109))
+17. **破坏能量较大 专家：甘肃会宁5.8级地震为逆冲型破裂**：中国甘肃省白银市会宁县发生**5.8**级地震，震源深度**10**公里，搜救结束，死者**62**人，地震台网专家研判为逆冲型破裂，破坏能量较大，与印度板块与欧亚板块碰撞挤压有关。 ([联合早报](https://www.zaobao.com.sg/news/china/story20261214-10153914))
+18. **甘肃会宁地震死者人数升至62人 刘国中赴灾区指导救灾**：甘肃会宁**5.8**级地震搜救结束，死者升至**62**人，刘国中赴灾区指导，强调保障群众基本生活和温暖过冬，调派消防救援队伍**1568**人、**378**车及**33**犬开展救援。 ([联合早报](https://www.zaobao.com.sg/news/china/story20261214-10153802))
+19. **下午察：习近平在年度经济会议上“加重语气”**：中共中央经济工作会议为2027年定调，习近平“加重语气”指出低价无序竞争乱象必须解决，点名整治过高抽成、强制压价、算法诱导等“内卷式”竞争，部署明年经济工作。 ([联合早报](https://www.zaobao.com.sg/news/china/story20261214-10152720))
+20. **中央党校副校长：港澳长期繁荣稳定关键在中国共产党**：港府举行中共二十届五中全会精神宣讲会，谢春涛称保持港澳繁荣稳定的关键在于中共，强调中共是“一国两制”事业的创立者和维护者，文件将对中共自身建设和港澳长期稳定起重要长远作用。 ([联合早报](https://www.zaobao.com.sg/news/china/story20261214-10153066))
 
 ---
 
-## 二、深度观察专栏
+### 持仓动态与聚焦
 
-### 加拿大与印度达成贸易协议，寻求新的战略伙伴关系
+#### 个人持仓行情快照
 
-据法新社报道，加拿大总理马克·卡尼与印度总理纳伦德拉·莫迪星期六在渥太华会晤，两国宣布将推动战略伙伴关系，正式翻开两国外交关系的新篇章。
+| 标的 | 代码 | 市场 | 最新价 | 涨跌幅 |
+|------|------|------|--------|--------|
+| 招商银行A | 600036 | A股 | 42.85 元 | **↑0.80%** |
+| 招商银行H | 03968 | 港股 | 51.45 港元 | **↓0.77%** |
+| 长江电力 | 600900 | A股 | 30.60 元 | **↓0.13%** |
+| 红利低波ETF易方达 | 563020 | A股 | 1.216 元 | **↑0.41%** |
+| QQQM | QQQM | 美股 | 260.22 美元 | **↓1.33%** |
+| SPY | SPY | 美股 | 697.43 美元 | **↓1.11%** |
 
-2026年12月12日，加拿大总理马克·卡尼和印度总理纳伦德拉·莫迪抵达加拿大安大略省渥太华的国会山，参加欢迎仪式。 REUTERS - Patrick Doyle
+#### 持仓聚焦（未来催化）
 
-卡尼在迎接莫迪时表示，两国正在为“深层战略伙伴关系”奠定基础，未来合作范围将涵盖贸易、防务、安全、文化联系以及科技领域。双方预计将在会谈后发表联合声明，并公布一系列重要协议。
+- **AI算力/光模块**：三星电子官宣以约145亿美元现金收购Modexus，AI算力需求激增带动热管理并购风生水起（财联社）
+- **AI算力/光模块**：甲骨文联席CEO称沙克尔福德、萨林数据中心项目已获全部许可，正争取威斯康星州项目最终批准（格隆汇）
+- **AI算力/光模块**：Anthropic罕见为TeraWulf分担52.5亿美元融资利息，AI算力融资成本飙升（财联社）
+- **美股宽基**：美联储明年1月加息25个基点概率为82.7%，美债收益率曲线趋平策略获七大行建议（财联社）
 
-加拿大与印度关系曾因2023年的外交风波急剧恶化。当时，加拿大前总理特鲁多政府指控印度涉嫌参与在温哥华杀害锡克教分离主义人士尼贾尔的案件。印度方面一直否认相关指控。
+---
 
-不过，自卡尼去年上台后，两国关系明显回暖。卡尼认为，作为全球人口最多的国家之一，印度是加拿大加强经济合作、降低对美国依赖的重要伙伴。
+### 估值水位与情绪
 
-据法新社报道，莫迪在访问加拿大首站多伦多时，曾向超过两万名印度裔民众表示，两国关系正在迎来“新的动力”。
+| 指数 | PE(TTM) | PE分位 | PB | PB分位 | 股息率 | 估值结论 |
+|------|---------|--------|-----|--------|--------|---------|
+| 红利低波 | 8.97 | 78.96% | 0.86 | 60.84% | 5.00% | 股息稳健 |
+| 中证红利 | 8.96 | 84.16% | 0.88 | 56.72% | 4.72% | 股息稳健 |
+| 中证白酒 | 24.39 | 32.88% | 4.57 | 9.56% | 3.88% | 深度低估 |
+| 沪深300 | 13.21 | 60.16% | 1.37 | 30.12% | 2.96% | 极贵 |
+| 中证500 | 25.97 | 50.24% | 1.91 | 48.44% | 1.81% | 偏贵 |
+| 创业板指 | 26.89 | 5.28% | 3.85 | 17.32% | 1.32% | 中性偏贵 |
+| 科创50 | 43.92 | 25.74% | 7.63 | 89.86% | 0.16% | 极贵 |
+| 恒生科技 | 17.38 | 3.35% | 2.02 | 3.94% | 1.30% | 偏低 |
+| 中概互联50 | 13.59 | 68.00% | 1.66 | 60.00% | 1.32% | 深度低估 |
+| 纳斯达克100 | 24.44 | 8.76% | 7.60 | 49.52% | 0.56% | 偏高 |
+| 标普500 | 21.72 | 18.12% | 4.92 | 79.40% | 1.16% | PB极贵 |
 
-目前，加拿大与印度双边贸易额约为300亿加元。双方期待通过新的贸易协议，将贸易规模提升至700亿加元，合作领域包括农业、关键矿产和能源等。
+---
 
-不过，这次关系缓和也引发加拿大部分锡克教团体和人权组织的批评。他们呼吁政府在改善与印度关系的同时，继续追究尼贾尔案件，并关注外国干预问题。
+### QDII 溢价与申购额度监测
 
-加拿大政府表示，双方目前已就外国干涉等敏感议题展开坦诚对话，并强调维护国家安全的重要性。
+**场内ETF溢价率**
 
-（[法广中文](https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261212-%E5%8A%A0%E5%8D%B0%E5%A4%96%E4%BA%A4%E5%9B%9E%E6%9A%96-%E5%8D%A1%E5%B0%BC%E4%B8%8E%E8%8E%AB%E8%BF%AA%E4%BC%9A%E6%99%A4%E5%AF%BB%E6%B1%82%E6%96%B0%E5%90%88%E4%BD%9C)）
+| ETF | 代码 | 溢价率 | 对比昨日溢价 | 评估 |
+|-----|------|-------|------------|------|
+| 纳指ETF国泰 | 513100 | 18.94% | **↑0.43%** | △溢价 |
+| 纳指ETF广发 | 159941 | 17.40% | **↑0.86%** | △溢价 |
+| 纳斯达克100ETF招商 | 159659 | 17.69% | **↑0.40%** | △溢价 |
+| 纳指科技ETF景顺 | 159509 | 36.98% | **↓0.72%** | ⚠️高溢价 |
+| 标普500ETF博时 | 513500 | 13.47% | **↑0.36%** | △溢价 |
+| 标普500ETF国泰 | 159612 | 12.05% | **↑1.20%** | △溢价 |
+| 标普500ETF南方 | 513650 | 11.20% | **↑1.22%** | △溢价 |
+| 标普生物科技ETF嘉实 | 159502 | 3.23% | **↑2.40%** | △溢价 |
+| 标普信息科技LOF | 161128 | 9.62% | **↓0.18%** | △溢价 |
+| 道琼斯ETF鹏华 | 513400 | 2.20% | **↑0.71%** | △溢价 |
+
+QDII溢价整体偏高，最高溢价约36.98%（纳指科技ETF景顺），需警惕高溢价回落风险。
+
+**场外QDII申购额度（纳指100系+标普500系）**
+
+| 简称 | 代码 | 最新净值 | 申购状态 | 日累计限额 | 对比昨日限额 |
+|------|------|---------|---------|-----------|------------|
+| 大成等权标普500c | 008401 | 2.7257 | 限大额 | 50 | — |
+| 大成等权标普500a | 096001 | 2.7436 | 限大额 | 50 | — |
+| 建信纳指100c | 012752 | 2.9743 | 限大额 | 10 | — |
+| 南方纳指100a | 016452 | 2.0336 | 限大额 | 10 | — |
+| 南方纳指100c | 016453 | 2.024 | 限大额 | 10 | — |
+| 摩根纳指100a | 019172 | 1.5612 | 限大额 | 10 | — |
+| 摩根纳指100c | 019173 | 1.5455 | 限大额 | 10 | — |
+| 摩根标普500a | 017641 | 1.5671 | 限大额 | 10 | — |
+| 摩根标普500c | 019305 | 1.5509 | 限大额 | 10 | — |
+
+场外QDII额度整体收紧：9只均限大额，额度最高50元（大成等权标普500），无不限购品种，申购偏紧。
+
+**热门全球QDII关注**
+
+| 简称 | 代码 | 最新净值 | 申购状态 | 日累计限额 | 对比昨日限额 |
+|------|------|---------|---------|-----------|------------|
+| 华安法国CAC40 | 021540 | 0.9822 | 限大额 | 100000 | — |
+| 广发全球精选 | 021277 | 4.8971 | 限大额 | 20000 | — |
+| 浦银安盛全球 | 014002 | 2.7676 | 限大额 | 5000 | — |
+| 建信新兴市场 | 018147 | 1.661 | 限大额 | 3000 | — |
+| 华宝致远 | 008254 | 1.3365 | 限大额 | 2000 | — |
+| 华安德国DAX | 015016 | 1.811 | 限大额 | 1000 | — |
+| 银华海外数字经济 | 016702 | 1.7057 | 限大额 | 500 | — |
+| 汇添富全球移动互联 | 015202 | 4.2839 | 暂停申购 | 200 | — |
+| 华夏移动互联 | 002891 | 1.955 | 限大额 | 100 | — |
+| 建信富时100 | 008706 | 1.4225 | 限大额 | 100 | — |
+| 国富全球科技互联 | 021842 | 5.4153 | 限大额 | 100 | — |
+
+热门QDII申购偏紧：1只暂停申购（汇添富全球移动互联）、10只限大额，额度最高10万元（华安法国CAC40）。
