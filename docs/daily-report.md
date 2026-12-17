@@ -1,24 +1,24 @@
 # 2026年12月17日 星期四 全球金融资讯日报
 
-查询时间（北京时间）：2026年12月17日 06:31
+查询时间（北京时间）：2026年12月17日 18:34
 
-**今日定性导语**：全球主要股市涨跌互现，其中上证指数收报 **↓0.15%**，标普500收报 **↑1.17%**，恒生指数收报 **↓0.77%**。美科技股强势上行带动大盘，费城半导体大涨近6%且台股表现显著走强；欧股普遍下挫，欧洲央行议息会议临近叠加地缘政治不确定性致避险情绪升温；大宗商品中原油大幅上行，WTI原油收报 **↑3.43%**、布伦特原油收报 **↑4.02%**，而贵金属期货收跌；QDII溢价整体维持高位，纳指科技ETF景顺溢价率高达 **39.31%**。
+**今日定性导语**：今日全球主要股市多数上涨，其中美股纳指收涨 **↑1.48%**、标普500收涨 **↑1.17%**、日经225大涨 **↑2.99%**，而A股上证指数收跌 **↓0.17%**、恒生指数收跌 **↓0.38%**。市场主线聚焦于美股连日反弹及季末再平衡买盘预期、大宗商品全线上涨（其中白银大涨 **↑4.05%**）、亚太主要股指普涨以及场内多只QDII产品整体处于高溢价区间。
 
 ---
 
 ## 一、市场全景
 
-### A股收盘（12月16日）
+### A股收盘（12月17日）
 
 | 指数 | 最新价 | 涨跌幅 |
 |------|--------|--------|
-| 上证指数 | 3622.14 | **↓0.15%** |
-| 深证成指 | 10806.19 | **↑0.32%** |
-| 沪深300 | 3995.20 | **↑0.10%** |
-| 科创50 | 1343.79 | **0.00%** |
-| 创业板指 | 2359.21 | **↑1.29%** |
+| 上证指数 | 3616.04 | **↓0.17%** |
+| 深证成指 | 10813.23 | **↑0.07%** |
+| 沪深300 | 3992.54 | **↓0.07%** |
+| 科创50 | 1340.12 | **↓0.27%** |
+| 创业板指 | 2366.47 | **↑0.31%** |
 
-三大指数涨跌互现，科创50微幅震荡收平，创业板指领涨主要指数。富时A50期指夜盘延续升势，为周四A股开盘提供温和支撑，市场整体观望情绪略浓，成交量未见明显放大。
+A股三大指数窄幅震荡，上证指数微跌，创业板指在科技板块带动下小幅收涨。市场成交量平稳，资金对年末再平衡效应关注度提升。
 
 ### 美股收盘（12月17日凌晨）
 
@@ -28,46 +28,46 @@
 | 标普500 | 6974.08 | **↑1.17%** |
 | 纳斯达克综合 | 23448.50 | **↑1.48%** |
 
-美科技股带动大盘上行，费城半导体指数大涨近6%创逾三周最佳表现，芯片、存储、光通信及云计算板块集体走强，市场情绪显著回暖。
+美股三大指数连日反弹，标普500与纳指涨幅明显，市场关注Lutnick听证及美光财报。摩根大通预测季末再平衡将带来千亿美元股票买盘。
 
-### 港台市场（12月16日）
+### 港台市场（12月17日）
 
 | 指数 | 最新价 | 涨跌幅 |
 |------|--------|--------|
-| 恒生指数 | 21956.81 | **↓0.77%** |
-| 恒生中国企业指数 | 7487.92 | **↓0.63%** |
-| 恒生科技指数 | 3556.93 | **↓1.10%** |
-| 台湾加权指数 | 36866.52 | **↑2.12%** |
+| 恒生指数 | 21872.67 | **↓0.38%** |
+| 恒生国企指数 | 7472.74 | **↓0.20%** |
+| 恒生科技指数 | 3553.97 | **↓0.08%** |
+| 台湾加权指数 | 38267.23 | **↑3.80%** |
 
-港股承压下行，恒生科技领跌，而台股显著走强。台日签署经济架构协议，深化半导体及AI合作，成为台股当日上涨的重要驱动因素。
+港股三大指数小幅回调，恒生科技指相对抗跌；台湾加权指数大涨近4%，表现强劲，主要受半导体与AI板块带动。
 
-### 全球其他市场（12月16日）
+### 全球其他市场（12月17日）
 
 | 指数 | 代码 | 最新价 | 涨跌幅 |
 |------|------|--------|--------|
-| 日经225 | N225 | 58032.89 | **↓0.28%** |
-| 韩国KOSPI | KOSPI | 5039.69 | **↑0.59%** |
-| 新加坡STI | STI | 4754.81 | **↓0.10%** |
-| 欧洲STOXX 50 | SX5E | 5943.16 | **↓1.08%** |
-| 德国DAX | GDAXI | 24798.35 | **↓1.37%** |
-| 英国富时100 | FTSE | 10496.61 | **↓1.02%** |
-| 法国CAC40 | FCHI | 8010.63 | **↓1.40%** |
+| 日经225 | N225 | 59765.74 | **↑2.99%** |
+| 韩国KOSPI | KOSPI | 5153.66 | **↑2.26%** |
+| 新加坡STI | STI | 4687.86 | **↓1.41%** |
+| 欧洲STOXX 50 | SX5E | 6020.87 | **↑1.21%** |
+| 德国DAX | GDAXI | 25101.33 | **↑1.12%** |
+| 英国富时100 | FTSE | 10524.64 | **↑0.27%** |
+| 法国CAC40 | FCHI | 8038.44 | **↑0.32%** |
 
-欧股普遍下挫，主要指数跌幅居全球前列。欧洲央行即将召开议息会议，叠加地缘政治不确定性，投资者避险情绪升温，资金流出欧洲市场。
+亚洲主要股指普涨，日经225领涨近3%；欧洲主要市场小幅收高，欧盟通过第22轮对俄制裁。新加坡STI逆势下跌。
 
 ### 大宗商品与汇率
 
 | 品种 | 最新价/值 | 涨跌幅 |
 |------|-----------|--------|
-| WTI原油 | 78.29 | **↑3.43%** |
-| COMEX黄金 | 3672.56 | **↓1.75%** |
-| 布伦特原油 | 86.52 | **↑4.02%** |
-| COMEX白银 | 42.59 | **↓1.72%** |
-| 美元/离岸人民币 | 6.7191 | — |
-| 中国10Y国债收益率 | 1.50% | — |
-| 美国10Y国债收益率 | 4.84% | — |
+| WTI原油 | 79.23 | **↑1.65%** |
+| COMEX黄金 | 3697.59 | **↑1.62%** |
+| 布伦特原油 | 87.48 | **↑1.51%** |
+| COMEX白银 | 43.46 | **↑4.05%** |
+| 美元/离岸人民币 | 6.7139 | — |
+| 中国10Y国债收益率 | 1.4908% | — |
+| 美国10Y国债收益率 | 4.9000% | — |
 
-油价大幅上行，贵金属期货收跌。美元指数走强推升美元对主要货币表现，人民币汇率保持稳定，中美利差维持高位。
+大宗商品全线上涨，白银涨幅超4%领跑；哈萨克斯坦因无人机袭击致石油产量损失，欧盟制裁加码推升油价预期。
 
 ---
 
@@ -77,47 +77,47 @@
 
 **📌 谷歌精选**
 
-1. **美国两州起诉OpenAI等AI公司**：多名州长起诉OpenAI、Anthropic和Google，指控其发布的“超危险”AI技术缺乏安全保障，要求监管机构介入。（[The Washington Post](https://news.google.com/rss/articles/CBMitAFBVV95cUxNUXpfdTRqMEJaR1pSYXg1SG5QYkZ3Zy1xblBMRlRQa1JYTXIybktGRmhTa09KNFpaSW5VYWNfOVBMOFA2bHFLTWpjNkJGUzJXOGVwZVRsSWpWMEt0c2FhNXMtNHk5dTdXbE5vNDREVm5XV1hHVFlLU0RvT1BnOTVkVThPTTJvOWE2MmwxdFlRRHJTNEpWdDB5M2E1V016eWM0dHY4TGJWeW1YNGUxbXZCakwxNkc?oc=5)）
+1. **特朗普在法案生效前几分钟否决爱泼斯坦文件法**：特朗普在国会即将使相关法案成为法律前的最后时刻行使否决权，引发广泛争议。（[The New York Times](https://news.google.com/rss/articles/CBMiekFVX3lxTE1oRk9xTmdvbHlZMGV1Q2lIdV9JUDJCWlpWd3RjcXUyQkJ5ZmRsMTBjTjJyLUJmd0dzaGdNbWZGS1BRMnUwM1pfRDdtaVM3RllmTFFRTG80dVd3ZV9JWDB1aXIzZjd1Y05Nc2llbFJHOXNnWURzTFkwUFRn?oc=5)）
 
-2. **OpenAI融资进度受阻**：OpenAI最新一轮融资目标为1.25万亿美元估值，拟融资200亿美元。目前仅完成110亿美元，投资者对其高估值持怀疑态度，剩余资金募集困难。（[财联社](https://www.cls.cn/detail/2564331)）
+2. **美光科技评级被富国银行下调至持股观望**：富国银行将美光科技目标价从1400美元大幅下调至860美元，反映半导体行业前景担忧。（[NBC News](https://news.google.com/rss/articles/CBMinwFBVV95cUxQY3VqNXBiVTIxR0tBQWExX3R3N1BkSXhLeWFVbmg0em5XTjN6cndGclVYYXFCQXlScF9WNXRlUkhSN0t6M29MenA2aFk0ZS1BcllLQVZrOVBkMlB3czdtN3V3aVM0NVNuNTcycGNUdWRObnY2b2QzQjQ3QXVhQ1hXenB1SnJWUlNReGh1QXB1QW9BUjRSRUdZakhKNmxKQ2c?oc=5)）
 
-3. **SpaceX联手博通自研AI芯片**：SpaceX正与博通合作开发AI芯片，计划最早2028年中期生产，此举将降低其对英伟达的依赖，可能重塑AI算力供应链格局。（[财联社](https://www.cls.cn/detail/2564327)）
+3. **加州警方追回2亿美元被盗英伟达芯片**：在公路追逐中从拖车里追回价值2亿美元的被盗英伟达芯片，引发对高科技产品供应链安全的关注。（[Al Jazeera](https://news.google.com/rss/articles/CBMisgFBVV95cUxQelAzRExVcUhWNDlNcjlpLXlJM0hjX0ZUQ3UzUEduRDRLNUVKVlVBZHF3bS1xZ0NlWTNPOWJSZW9ueEpqbFZuY2xURGhuRG5ZWV8zWGdlVWhXQXlLWkJCRlctYTZPSk44ZUhwamExYTR6TjhsRFBFS2RVV2JyYkRneEl0d3c0ODQwQ0hoTEp2NXR4VXAxMEVUc0xSRXZ2TlZwMDBtN05ZQkZRaC0wMllvSkJn0gG3AUFVX3lxTFBDc1Vuc3JzMnNWeV8xdjZCUnVvdlNrQkxFemtKSnVZLVBTd0w4UnhIV0xqTEhJZU01REIxWkNFQU5xQUwxeHE2WmtDQkkzV1MyRlF6d3otcWNSMHRhNlBfazE0VHdkYjNrSm8zMjdvM2p4dDlpdHZnaXM3MGp5aDZaaU9ZRnlvVE52c3I4cDZEUVNfY21IZXRTLWZKa3ZTX05VSk9Uam4yelZfTUNyNFBYb1NhVmh1VQ?oc=5)）
 
-4. **Google达成FTC和解协议**：Google同意支付10亿美元，并允许学校选择退出其搜索工具中的AI模式，以解决联邦贸易委员会关于AI功能强制捆绑的指控。（[Reuters](https://news.google.com/rss/articles/CBMirAFBVV95cUxQMTFXUjJ6Rk5iaE5mZURmWVdrNnZDMm14XzB1UDVwak11YUM2cXFpd1RiQ2tVMGNsay1VdThYSks0RU1xeWx2TVVGakxrQmhaQVFiNklfa1kyV1pXUWhVQmhmNVh0R1VoeVVUSDRSU3Nmb2I4aXg0WFA0c19KenVlMmZnOUtFN1g1VURBdFVudkV3cWdoeHFjVzZPLTdLdDVXMHBxaUxDQ1QwZjZK?oc=5)）
+4. **伊朗扩大对霍尔木兹海峡船只的打击范围**：伊朗将打击目标从油轮扩大到各类船只，包括运送气体甚至山羊的船舶，地区局势紧张。（[WSJ](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOEs0TTNQNzhpZVlHeDA3UUptdzMyVkFUbmxJWHNPTmJwQUFreVh2VEVoV0FzaVE2ckhWUGRqcHBYd0dfcXJJMlBEb09YT2V6clpLQVlTREw5NjB6RTI2Y25HTVNvOEp4eEdLSWdBMnFjNlItLTV5dkh1UUQzaWQwZ2wweFowTWFSQ0RPbV9IN3VyRVlfMnlSQXJ5WnRadzZTUW10UC01R1JmR0ZpbVdTYVZNR21PNUtYZ1Nn?oc=5)）
 
-5. **加州警方查获2亿美元被盗Nvidia芯片**：警方在追捕一辆逃逸的半挂卡车时，发现车内载有估计价值2亿美元的被盗Nvidia芯片，凸显AI硬件安全漏洞。（[PBS](https://news.google.com/rss/articles/CBMizwFBVV95cUxPM0xKd1JrVHA5ZFVQbFF2WGU0X054eS1MTmtoaUNSd09kTEhBSVFXSi1FazhlcDNpdVBidFpZUDZaQVljUU1qOVZLNkFNTEtoeUxXV2RSajY5bnh1enRXRThqc1A1SkVXUHVlcjZsaEFnRjRndnpWeUk3LVdDOVRmMC1wN0FScU0tb3l1UjZmMkNZbUhpYTlheGkzQzk4VXAtYm5qWnNqX054U2liRlAwWW1FUWNBMV9nZVNYNGpwTGcxbFFRSkw5eGhGZUktVjQ?oc=5)）
+5. **美国多个州起诉OpenAI、Anthropic和谷歌**：为阻止所谓“超危险”AI，多个州对大型AI公司提起诉讼，倡导团体要求法院冻结前沿AI模型。（[BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE82RUtkY1ZiYkc1aUhsXzJJSWJnTEtmWm9yYXhjdUlRV0U3ZUZjVHQ0MWpNekstT1JfcXZYcllXQktwamg4X3BaVk51bGlONU1qSU56S3RES2pvNjA?oc=5)）
 
-6. **乌克兰与俄罗斯交换1000名战俘**：在Witkoff和Kushner的关注下，乌俄双方再次进行大规模战俘交换，这是战争期间规模最大的一次人道主义行动。（[Reuters](https://news.google.com/rss/articles/CBMipwFBVV95cUxNY0pLNHhNT2JfUnBucUZNalMyeWRfdU5JUW9xbnVIRjdDV1k1U1RLdFJpRE9vdG9TLXdTNjhieEdEMWZyOENqNjVoMURDb05RRXJ5MmNuYlZhN3F3MlJLY3BqVE1kcXh3dmtJWFE3aGhuazVFeGxJWHFMRjBad29Idzh0Y1lWdDZLaFp6bUY2ZUI3UjdFdzUzc0UzRDN3WjVYdHJ1cjBGdw?oc=5)）
+6. **乌克兰和俄罗斯在Witkoff和Kushner见证下交换1000名囚犯**：最新一轮交换为持续数月的谈判取得进展，双方各释放部分被拘留人员。（[Reuters](https://news.google.com/rss/articles/CBMipwFBVV95cUxNY0pLNHhNT2JfUnBucUZNalMyeWRfdU5JUW9xbnVIRjdDV1k1U1RLdFJpRE9vdG9TLXdTNjhieEdEMWZyOENqNjVoMURDb05RRXJ5MmNuYlZhN3F3MlJLY3BqVE1kcXh3dmtJWFE3aGhuazVFeGxJWHFMRjBad29Idzh0Y1lWdDZLaFp6bUY2ZUI3UjdFdzUzc0UzRDN3WjVYdHJ1cjBGdw?oc=5)）
 
-7. **加拿大指控伊朗暗杀事件**：加拿大安全情报局负责人称，多伦多犹太会堂及美国领事馆枪击案具有“伊朗特工手段的特征”，暗示伊朗政府可能在幕后策划。（[The Guardian](https://news.google.com/rss/articles/CBMihwFBVV95cUxORmJOeTVpRWtNZ3BwSXR5QVpZQ1JJZDRWVklyUUdqdjJySWlFMmhXcl9Pa3lGN3AtXzdRT1pBNS1UcjN0c2JQUGJOZ3ZkcDBqelc3czNYSk83eUU4V1MtSTJ5ZDVhSzhJR3Z1cVE3dDVIUXZRSWlBUmQ2ZHVmZDZIRXE2dVhPVjA?oc=5)）
+7. **英国首相Burnham公布重塑英国的十年计划**：该计划涉及公交票价、铁路和水务公司改革，旨在应对英国面临的系统性挑战。（[Reuters](https://news.google.com/rss/articles/CBMiowFBVV95cUxNZ3lNY2oxd01uWlFoNHJjMUZTODRjdU5tLV9LcF93RW1haXVRaThHbkFQbnZuVFhTVkhtVm45eEVWXy1ITzNkMG0tMjZYU29oRXZlQ1JYSnloblBNd0JLMkI0SFkxdDNabzRYdXVwbUdDVzFzZXJQNDhHU2VZS1FaWDNqREotLU43U0l6ZER1dVI3bWdJa1B0SkxmVEFzWlZSbmcw?oc=5)）
 
-8. **AI网络攻击瞄准美国司法部**：多起AI驱动的网络攻击事件针对美国司法部，利用微软系统漏洞进行精准渗透，暴露了政府机构在AI安全防御上的短板。（[Forbes](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQS0hCb2hEZktZYmFYZXFKRjF4TE5aek03a3EtUjdxdG1ua1JQOU9OSVQ2WkV0TEpmZmpwNGhnckN5Rkt4dmVWeU53WlcyajlpUjYwdGdKS0FySjNDOTJQekcwTkZKYjZ4TlBDT1RDV2FEb2EtTUZKM0pYTlA1T01Ha0V5Vi1EN2lwU3JTV1dCZW54QnV1SGdEU0hPdG5tb3RIMVM5MTJCY0c0UG5YX0NJamI0dlhUaXhX?oc=5)）
+8. **众议院第三次否决1.15万亿美元国防法案**：美国众议院再次否决巨额国防支出法案，参议院仍在寻求达成协议，凸显国会内部分歧。（[Al Jazeera](https://news.google.com/rss/articles/CBMiogFBVV95cUxPWWNEdURkWE5KSUhjZ0xYSFFaS0pydllwU05UdmNiWDAyQy10TDFtNFo5TERINUxFdkpNMkFwQUhZcTVIMEF2QnpmYnlxRDJERE9BY0Z3QWppUHJ1M1VyNHpUcXhZcU0zR2NBdFBCYmgzR2NLQkpmb2x0MjNQRG5jWWlzT085MjlDbnFUUzhMWVVIcVVMaThIWnA1aXRSMklMMkHSAacBQVVfeXFMT1JRTlFZbzhDNEZjakVIYWRqNVlDRENIU3l2YWZYN1ZnSmd1RE9BZ0RISVhhQU9VZGlFUGRuWlFtdHF4TV9YU2hCRGxFc01HNVFDZlRKeVJfc3RJNTJHNXBPSVctSXJ6R0VKVmhDN0kwSTZSQzF0WWIzOC1MeUUzUHNnSmYxOVl5RVpxd3JOQXo4aVZYRGplRUxZMUowcnN3dWdVTFpfTTA?oc=5)）
 
-9. **苹果缩减Vision Pro销售**：由于市场需求减弱，苹果已缩减Vision Pro的头显销售，美国99%的零售门店不再提供该设备，未来前景存疑。（[Bloomberg](https://news.google.com/rss/articles/CBMixwFBVV95cUxQeHFuX3dvc1VIMXlSWDduQWtFNDlET2p2LXdoV2x1VmI4TVQ1NFk0MU93c3lCQnZPcHhPX25KdE5RSWhPME5mNG1PdjViN3lrcjI1NldOVHU1Vk9kVWJsaTZCWVpxLW94VVNDSFIyU0VuUkZjMFdjV2JtMkJGSDB1RFlLcExjcEhrbFBjdTFybG9MQy1oUmxENW1lV2oyYlZ2c2JZcTJWenVQNnU4NjRuV2JIb3Q4V3pvZ3dPSHA4WkIwa01TV0Zv?oc=5)）
+9. **菲律宾副总统杜特尔特面临罢免投票结果**：参议院发现她拥有未解释财富，罢免程序进入关键阶段，其政治命运悬而未决。（[BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zUDF3R29RMTQzQ1YwaTZFUDAxZUlHYWVrUFJOcnF1R0p5ZVpNY2VOS09oN2ljVUJZM3VTLXcwMmFrOWpSTUJ5My0zTWhFRk1xMXRMNGZUd3pHNUk?oc=5)）
 
-10. **OpenAI推出Skydive突破**：OpenAI发布Skydive技术，允许ChatGPT直接运行用户电脑，被视为消费级AI的新突破，引发关于数据隐私和系统安全的广泛讨论。（[Financial Times](https://news.google.com/rss/articles/CBMihAFBVV95cUxOTGVYeGRQdElSenhKLTN6ZVFaU3Q0dDRhT09QdnZUZVZveDFhWHFaRFFGUmVkZl9wMHc5OFlwSTBVNWxGXzJnak0zU1h4dFpUU2d1SGdtdXFrZGwxTjN4SEoyb3JrMmowaWtHUlBBZTFjYkYzY1lwQXdCUHNWNVFyME56LTI?oc=5)）
+10. **美国司法部在AI驱动的黑客攻击浪潮中遭入侵**：作为一系列AI辅助网络攻击的一部分，美国司法部系统遭到入侵，暴露关键基础设施的安全漏洞。（[CNBC](https://news.google.com/rss/articles/CBMioAFBVV95cUxQZlF2ZEtBSHJDUnVUcWRQR0JsdnVqaWxjeFV5R3NUbk5SVmZBaUwyelBSdFpyVV93ZVNBeU8yYVh6UGVHV3RwLTJKckVoRGFfT0lEMW9fRUFRdnZXZ2VOeElxOGZ0NzhlWFRUT3FLalRhUjRRUVB4WXQxOHpxVmdfSjRNQ1A3YzJaTkM2MW5rOEtwYklLRGJ1SWdPNU5LLTRM?oc=5)）
 
 **📌 联合早报**
 
-11. **土耳其为何紧挨G20“C位”？**：国际多边会议大合照成为观察政治风向的窗口。G20峰会“全家福”中，美国总统特朗普两旁分别是习近平和埃尔多安。分析认为，土耳其在俄罗斯缺席的情况下占据重要位置，反映了其地缘政治角色的提升。（[联合早报](https://www.zaobao.com.sg/news/china/story20261217-10160249)）
+11. **赖清德国防大学演讲被学员笑声打断 事后要求校长不惩处**：赖清德在国防大学演讲时因学员大笑中断，当场指正但事后要求不予惩处，引发舆论关注。（[联合早报](https://www.zaobao.com.sg/news/china/story20261217-10169722)）
 
-12. **国民党选后陷内忧**：台湾在野的中国国民党在“九合一”地方选举失利后，党内检讨声浪不断。主席郑丽文与台中市长卢秀燕密会，强调“绝不会被外界见缝插针”，但未透露是否就立委改选或2028年大选达成共识。（[联合早报](https://www.zaobao.com.sg/news/china/story20261216-10165446)）
+12. **厦门翔安机场明年1月启用 两岸就飞航安全达成共识**：毗邻金门的厦门翔安国际机场将于明年启用，两岸民航部门就飞行安全达成协议，通过飞行高度隔离等措施保障安全。（[联合早报](https://www.zaobao.com.sg/news/china/story20261217-10169532)）
 
-13. **哈尔滨濒死病猪再引中国食安担忧**：黑龙江省会哈尔滨被曝宰杀大量濒死病猪并销往多地，原报道和官媒评论被删，加剧公众信任危机。分析认为，删稿无法消解疑虑，反而引发更多猜测，让食安信任危机叠加政务信任危机。（[联合早报](https://www.zaobao.com.sg/news/china/story20261216-10163683)）
+13. **中国明起新增20国公民免签入境海南**：中国实施新的海南免签政策，新增20个国家公民可免签入境海南，停留不超过30天，适用国家总数增至108个。（[联合早报](https://www.zaobao.com.sg/news/china/story20261217-10169409)）
 
-14. **“习特四会”谈晶片合作**：备受瞩目的“习特四会”在美国迈阿密G20峰会结束后举行。双方同意在晶片领域开展合作，特朗普表示愿向中国出口更多晶片。虽然具体安排未提及，但释放了务实合作信号，台湾与地区安全成为焦点。（[联合早报](https://www.zaobao.com.sg/news/china/story20261216-10163648)）
+14. **美网红“甲亢哥”据报明天到港 旅发局：协助洽商拍摄场地**：拥有6300万粉丝的美国网红IShowSpeed将在开展亚洲巡游期间再次访港拍摄节目，香港旅游发展局正协助洽商拍摄场地。（[联合早报](https://www.zaobao.com.sg/news/china/story20261217-10169148)）
 
-15. **国民党要求明年3月提总统候选人**：国民党在“九合一”选举失利后，其立法院党团发表声明，要求党中央在明年3月中旬前完成2028年总统选举参选人提名，强调政党必须轮替，蓝白必须合作，避免重演2024年在野党的分裂。（[联合早报](https://www.zaobao.com.sg/news/china/story20261216-10165511)）
+15. **台日签署经济架构协议 北京促日停止在台湾问题上挑衅**：台日签署协议深化半导体和AI合作，中国外交部表示已向日方提出严正交涉，敦促其停止挑衅。（[联合早报](https://www.zaobao.com.sg/news/china/story20261217-10168836)）
 
-16. **台日签署经济架构协议**：台湾与日本签署《台日经济架构协议》，同意在半导体、人工智能等领域加强合作。声明指出，这是继与美国和英国达成贸易协议后，台湾与主要经济伙伴签署的另一项重大成果，深化半导体及AI合作。（[联合早报](https://www.zaobao.com.sg/news/china/story20261216-10165138)）
+16. **面对培训中国机师指控 美海军陆战队前飞行员被引渡至美国**：涉嫌培训中国飞行员的美海军陆战队前飞行员杜根已从澳大利亚被引渡至美国，面临违反军控法律的指控。（[联合早报](https://www.zaobao.com.sg/news/china/story20261217-10168894)）
 
-17. **华春莹再度出任外交部发言人**：中国国务院新闻办公室公布2027年新闻发言人名录，外交部副部长华春莹将再度出任新闻发言人。她曾担任外交部新闻司司长，是继王海容、傅莹之后中国第三位女性副外长。（[联合早报](https://www.zaobao.com.sg/news/china/story20261216-10165366)）
+17. **中国对三家欧盟企业在华实体展开外国补贴影响初步调查**：中国商务部对三家欧盟企业在华实体开展初步调查，认为欧盟补贴可能对中国公平竞争环境造成负面影响。（[联合早报](https://www.zaobao.com.sg/news/china/story20261217-10168771)）
 
-18. **习近平与多国领导人会面**：G20峰会期间，习近平与巴西总统卢拉、荷兰首相杰滕、韩国总统李在明等领导人会面，探讨关键矿产、半导体和朝鲜半岛局势。双方同意深化人工智能、关键矿产、卫星通信、金融等重点合作。（[联合早报](https://www.zaobao.com.sg/news/china/story20261216-10164926)）
+18. **吴克群赴陆出席文联大会 台陆委会：已违法由文化部适当处理**：台湾艺人吴克群以代表身份出席大陆文联大会，台陆委会称此举违反《两岸人民关系条例》，将由文化部处理。（[联合早报](https://www.zaobao.com.sg/news/china/story20261217-10168721)）
 
-19. **双城论坛落幕**：台北上海双城论坛结束，台北市长蒋万安呼吁两岸减少军事对峙，珍惜对话平台；上海市副市长卢山以三个“家”重申“两岸一家亲”，强调深化城市治理与民生合作。（[联合早报](https://www.zaobao.com.sg/news/china/story20261216-10165054)）
+19. **中国商务部：中美将落实贸易休战协议进一步延期**：中美经贸团队将落实吉隆坡磋商联合安排的进一步延期，为两国企业提供稳定预期，但未透露具体延期时长。（[联合早报](https://www.zaobao.com.sg/news/china/story20261217-10168499)）
 
-20. **浪潮集团仍向字节供应服务器**：货运记录显示，中国服务器制造商浪潮集团被美国列入黑名单后，其关联企业仍向字节跳动供应总值至少40亿美元的服务器，部分设备可能搭载受管制的先进晶片，凸显出口管制执行难点。（[联合早报](https://www.zaobao.com.sg/news/china/story20261216-10164154)）
+20. **人民日报：“输定了”与“赢麻了”皆不可取 认清优势和问题**：针对AI和工业领域的两种极端舆论，《人民日报》发文指出“输定了”与“赢麻了”皆不可取，强调认清自身优势和问题。（[联合早报](https://www.zaobao.com.sg/news/china/story20261217-10168393)）
 
 ---
 
@@ -127,19 +127,18 @@
 
 | 标的 | 代码 | 市场 | 最新价 | 涨跌幅 |
 |------|------|------|--------|--------|
-| 招商银行A | 600036 | A股 | 42.11 元 | **↓0.45%** |
-| 招商银行H | 03968 | 港股 | 51.10 港元 | **↑0.39%** |
-| 长江电力 | 600900 | A股 | 30.67 元 | **↑0.16%** |
-| 红利低波ETF易方达 | 563020 | A股 | 1.203 元 | **↓0.82%** |
+| 招商银行A | 600036 | A股 | 42.24 元 | **↑0.31%** |
+| 招商银行H | 03968 | 港股 | 50.25 港元 | **↑0.74%** |
+| 长江电力 | 600900 | A股 | 30.37 元 | **↓0.98%** |
+| 红利低波ETF易方达 | 563020 | A股 | 1.197 元 | **↓0.50%** |
 | QQQM | QQQM | 美股 | 263.01 美元 | **↑1.96%** |
 | SPY | SPY | 美股 | 696.15 美元 | **↑1.10%** |
 
 #### 持仓聚焦（未来催化）
 
-**半导体/AI芯片｜SpaceX与博通合作开发自研AI芯片，降低对英伟达依赖（财联社）**
-**AI算力/光模块｜存储股与光通信大涨，SK海力士涨超9%，迈威尔科技涨超6%（财联社）**
-**银行｜德科斯获任欧洲央行新任行长，2027年2月接替拉加德（格隆汇）**
-**美股宽基｜高盛预计美联储2027年1月加息25个基点，概率达80.4%（财联社）**
+**银行｜美光科技评级下调至持股观望，目标价降至860美元**（财联社）
+**AI算力/光模块｜中兴通讯启动终端业务架构调整，承载AI终端软硬件研发**（财联社）
+**美股宽基｜纳指ETF广发等多只QDII ETF 12月18日停牌，10:30复牌**（财联社）
 
 ---
 
@@ -147,17 +146,17 @@
 
 | 指数 | PE(TTM) | PE分位 | PB | PB分位 | 股息率 | 估值结论 |
 |------|---------|--------|-----|--------|--------|---------|
-| 红利低波 | 8.93 | 78.8 | 0.86 | 59.72 | 4.67 | 股息稳健 |
-| 中证红利 | 8.94 | 83.92 | 0.87 | 56.16 | 4.30 | 股息稳健 |
-| 中证白酒 | 23.86 | 31.0 | 4.47 | 8.28 | 3.96 | 深度低估 |
-| 沪深300 | 13.17 | 58.84 | 1.37 | 29.24 | 2.82 | 极贵 |
-| 中证500 | 26.05 | 50.92 | 1.92 | 49.16 | 1.81 | 偏贵 |
-| 创业板指 | 27.21 | 6.08 | 3.90 | 18.08 | 1.30 | 中性偏贵 |
-| 科创50 | 43.81 | 24.94 | 7.61 | 89.40 | 0.16 | 极贵 |
-| 恒生科技 | 17.09 | 2.71 | 1.98 | 2.71 | 1.33 | 偏低 |
-| 中概互联50 | 13.19 | 0.68 | 1.61 | 0.20 | 1.36 | 深度低估 |
-| 纳斯达克100 | 23.89 | 5.92 | 7.43 | 47.60 | 0.58 | 偏高 |
-| 标普500 | 21.21 | 14.80 | 4.80 | 76.76 | 1.19 | PB极贵 |
+| 红利低波 | 8.90 | 78.68% | 0.86 | 59.12% | 4.69% | 高估 |
+| 中证红利 | 8.90 | 83.64% | 0.87 | 55.40% | 4.32% | 高估 |
+| 中证白酒 | 23.77 | 30.60% | 4.46 | 8.00% | 3.98% | 中性 |
+| 沪深300 | 13.15 | 58.00% | 1.36 | 28.48% | 2.83% | 中性 |
+| 中证500 | 25.94 | 50.08% | 1.91 | 48.36% | 1.82% | 高估 |
+| 创业板指 | 27.28 | 6.16% | 3.91 | 18.44% | 1.30% | 低估 |
+| 科创50 | 43.75 | 24.63% | 7.60 | 89.22% | 0.16% | 中性 |
+| 恒生科技 | 17.15 | 2.96% | 1.99 | 3.03% | 1.33% | 低估 |
+| 中概互联50 | 13.09 | 64.00% | 1.60 | 20.00% | 1.37% | 低估 |
+| 纳斯达克100 | 24.25 | 7.80% | 7.54 | 48.84% | 0.56% | 中性 |
+| 标普500 | 21.46 | 16.16% | 4.86 | 77.88% | 1.17% | 中性 |
 
 ---
 
@@ -167,18 +166,18 @@
 
 | ETF | 代码 | 溢价率 | 对比昨日溢价 | 评估 |
 |-----|------|-------|------------|------|
-| 纳指ETF国泰 | 513100 | 21.20% | **↑0.59%** | **⚠️高溢价** |
-| 纳指ETF广发 | 159941 | 19.47% | **↑0.55%** | **△溢价** |
-| 纳斯达克100ETF招商 | 159659 | 19.75% | **↑0.64%** | **△溢价** |
-| 纳指科技ETF景顺 | 159509 | 39.31% | **↑0.97%** | **⚠️高溢价** |
-| 标普500ETF博时 | 513500 | 14.87% | **↑0.18%** | **△溢价** |
-| 标普500ETF国泰 | 159612 | 13.97% | **↑0.60%** | **△溢价** |
-| 标普500ETF南方 | 513650 | 12.34% | **↓0.27%** | **△溢价** |
-| 标普生物科技ETF嘉实 | 159502 | 1.99% | **↓0.17%** | **—** |
-| 标普信息科技LOF | 161128 | 10.76% | **↑0.22%** | **△溢价** |
-| 道琼斯ETF鹏华 | 513400 | 2.73% | **↑0.21%** | **—** |
+| 纳指ETF国泰 | 513100 | 20.18% | ↓1.02% | ⚠️高溢价 |
+| 纳指ETF广发 | 159941 | 19.65% | ↑0.18% | ⚠️高溢价 |
+| 纳斯达克100ETF招商 | 159659 | 19.37% | ↓0.38% | ⚠️高溢价 |
+| 纳指科技ETF景顺 | 159509 | 38.25% | ↓1.06% | ⚠️高溢价 |
+| 标普500ETF博时 | 513500 | 13.88% | ↓0.99% | ⚠️高溢价 |
+| 标普500ETF国泰 | 159612 | 13.52% | ↓0.45% | ⚠️高溢价 |
+| 标普500ETF南方 | 513650 | 11.28% | ↓1.06% | ⚠️高溢价 |
+| 标普生物科技ETF嘉实 | 159502 | 3.45% | ↑1.46% | △溢价 |
+| 标普信息科技LOF | 161128 | 10.18% | ↓0.58% | ⚠️高溢价 |
+| 道琼斯ETF鹏华 | 513400 | 2.40% | ↓0.33% | △溢价 |
 
-QDII溢价整体处于高位，最高溢价39.31%（纳指科技ETF景顺），需警惕回落风险。
+QDII场内溢价整体偏高，最高溢价达38.25%（纳指科技ETF景顺），多只品种处于⚠️高溢价区间，回落风险显著。
 
 **场外QDII申购额度（纳指100系+标普500系）**
 
@@ -189,27 +188,25 @@ QDII溢价整体处于高位，最高溢价39.31%（纳指科技ETF景顺），�
 | 建信纳指100c | 012752 | 2.9104 | 限大额 | 10元 | — |
 | 南方纳指100a | 016452 | 1.9900 | 限大额 | 10元 | — |
 | 南方纳指100c | 016453 | 1.9805 | 限大额 | 10元 | — |
-| 摩根纳指100a | 019172 | 1.5296 | 限大额 | 10元 | — |
-| 摩根纳指100c | 019173 | 1.5142 | 限大额 | 10元 | — |
-| 摩根标普500a | 017641 | 1.5328 | 限大额 | 10元 | — |
-| 摩根标普500c | 019305 | 1.5169 | 限大额 | 10元 | — |
+| 宝盈纳指100a | 019736 | 1.2978 | 限大额 | 10元 | 新进 |
+| 宝盈纳指100c | 019737 | 1.2878 | 限大额 | 10元 | 新进 |
 
-均限大额，最高50元，申购偏紧。
+场外QDII额度整体偏紧：7只全部限大额，最高限额50元，无不限购品种，申购难度较大。
 
 **热门全球QDII关注**
 
 | 简称 | 代码 | 最新净值 | 申购状态 | 日累计限额 | 对比昨日限额 |
 |------|------|---------|---------|-----------|------------|
-| 华安法国CAC40 | 021540 | 0.9677 | 限大额 | 100000元 | — |
-| 广发全球精选 | 021277 | 4.8419 | 限大额 | 20000元 | — |
-| 浦银安盛全球 | 014002 | 2.7230 | 限大额 | 5000元 | — |
-| 建信新兴市场 | 018147 | 1.6150 | 限大额 | 3000元 | — |
-| 华宝致远 | 008254 | 1.3175 | 限大额 | 2000元 | — |
-| 华安德国DAX | 015016 | 1.7956 | 限大额 | 1000元 | — |
-| 银华海外数字经济 | 016702 | 1.6707 | 限大额 | 500元 | — |
-| 汇添富全球移动互联 | 015202 | 4.1825 | 暂停申购 | 200元 | — |
-| 华夏移动互联 | 002891 | 1.9320 | 限大额 | 100元 | — |
-| 建信富时100 | 008706 | 1.3923 | 限大额 | 100元 | — |
-| 国富全球科技互联 | 021842 | 5.3080 | 限大额 | 100元 | — |
+| 华安法国CAC40 | 021540 | 0.9570 | 限大额 | 100000元 | 新进 |
+| 广发全球精选 | 021277 | 4.8419 | 限大额 | 20000元 | 新进 |
+| 华宝致远 | 008254 | 1.3308 | 限大额 | 5000元 | 新进 |
+| 浦银安盛全球 | 014002 | 2.7230 | 限大额 | 5000元 | 新进 |
+| 建信新兴市场 | 018147 | 1.6150 | 限大额 | 3000元 | 新进 |
+| 华安德国DAX | 015016 | 1.7770 | 限大额 | 1000元 | 新进 |
+| 银华海外数字经济 | 016702 | 1.7052 | 限大额 | 500元 | 新进 |
+| 汇添富全球移动互联 | 015202 | 4.1825 | 暂停申购 | 200元 | 新进 |
+| 华夏移动互联 | 002891 | 1.9950 | 限大额 | 100元 | 新进 |
+| 建信富时100 | 008706 | 1.3923 | 限大额 | 100元 | 新进 |
+| 国富全球科技互联 | 021842 | 5.3080 | 限大额 | 100元 | 新进 |
 
-1只暂停申购，10只限大额，额度最高10万元（华安法国CAC40）。
+热门QDII申购偏紧：1只暂停申购（汇添富全球移动互联）、10只限大额，额度最高10万元（华安法国CAC40）。
