@@ -91,7 +91,7 @@ Cloudflare qdii-dispatch → workflow_dispatch
 | 美股指数 | **腾讯财经**（`usDJI`/`usINX`/`usIXIC`/`usNDX`） | `u_open` | 新浪 `gb_$dji` 等 → yfinance |
 | 全球指数（日经/KOSPI/新加坡STI/欧洲STOXX 50/德国DAX/富时/CAC） | **新浪 `znb_*`**，**一次批量取全部**（日期取 `[6]`） | `u_open` | yfinance（`^N225`/`^KS11`/`^STI`/`^STOXX50E`/`^GDAXI`/`^FTSE`/`^FCHI`）。单条失败只标该指数暂不可得，不影响其余。<br>⚠️ **新增指数前必须先验证字段数**：新浪 `znb_` 有**两套代码** —— **13 字段 = 新鲜可用**（日期在 `[6]`）；**6 字段 = 陈旧必弃**（数据停在 2025-09，如 `znb_SXXP`/`znb_TWSE`/`znb_SMI`）。代码名不可按常规缩写猜（台湾加权是 `znb_TWJQ`，不是 `znb_TWSE`） |
 | 汇率/商品/债券 | **新浪外盘期货 `hf_`**（`hf_CL`/`hf_OIL`/`hf_GC`/`hf_SI`，一次批量取，详见下方「原油／贵金属取数口径」）→ 新浪缺失时以 akshare `futures_global_spot_em` 的 `00Y`（当月连续）兜底（**布伦特不用该兜底**）+ 中美债收益率 | 完整模式 | — |
-| 估值/PE 分位（11 指数，固定顺序） | 雪球蛋卷 API `danjuanfunds.com/djapi/index_eva/dj`（1 次返回 63，白名单 11） | `a_open` | — |
+| 估值/PE 分位（11 指数，固定顺序） | 雪球蛋卷 API `danjuanfunds.com/djapi/index_eva/dj`（1 次返回 63，白名单 11）。**「估值结论」直接取蛋卷官方 `eva_type`：low → 低估 / mid → 中性 / high → 高估**（2026-12-17 起统一口径——红利低波/中证红利也走同一标准，不再按股息率单独判；此前为 prompt 表格里写死 11 个结论、LLM 或照抄或自编，已废弃） | `a_open` | — |
 | 个人持仓行情 | 腾讯财经 `qt.gtimg.cn` | `a_open OR u_open` | yfinance |
 | QDII监测+USD/CNH汇率 | 腾讯API(ETF 价+IOPV 溢价率)+东方财富(净值，仅 LOF 兜底)+新浪外汇(fx_susdcnh离岸即期市场价，买卖中值；→yfinance USDCNH=X兜底→外汇局中间价末位兜底并标注非市场价，场外QDII：纳指/标普各取5只(含QDII-FOF；**剔除外币份额/T类特殊份额/不可信项**后实际约 9 只) + 热门全球QDII固定清单11只，均不限购置顶) | `a_open` | — |
 | **全球 Top20 新闻** | **Google News 美国区 Top stories（承载当日最重要新闻含国际大事；20条全量交LLM去重精选10条,剔除后从候选内补位；解析带 HTTP 状态检查 + lxml recover 容错，429/非法XML不整份失败；失败/空结果指数退避重试3次，仍失败兜底谷歌英国区 hl=en-GB&gl=GB&ceid=GB:en，同 TOPIC 换地域参数）+ 联合早报 RSS（统一六实例兜底，最新10）；两块独立互不补位** | 始终抓 | `data_news.json` + `data_cls_zaobao.json` |
