@@ -455,11 +455,17 @@ def _fetch_danjuan_valuation():
             "SP500":     "标普500",
         }
         
+        # ⚠️ 2026-12-17 修复：「估值结论」此前是 prompt 里写死的 11 个示例值（LLM 照抄或自行编造，
+        #    同一组 PE/PB 分位隔天给出「极贵」和「中性」两种结论）。改用蛋卷官方评估 eva_type
+        #    （low/mid/high → 低估/中性/高估）；红利低波/中证红利也统一用此口径（polo 定：化繁为简）。
+        #    `评估` 原样保留（英文原始值，便于追溯蛋卷原始口径）。
+        _EVA_CN = {"low": "低估", "mid": "中性", "high": "高估"}
         result = {}
         for item in items:
             code = item.get("index_code", "")
             if code in targets:
                 yeild_val = item.get("yeild")
+                _eva = str(item.get("eva_type", "") or "").strip().lower()
                 result[code] = {
                     "名称": targets[code],
                     "PE": round(item["pe"], 2) if item.get("pe") and item["pe"] > 0 else None,
@@ -468,6 +474,7 @@ def _fetch_danjuan_valuation():
                     "PB分位": round(item["pb_percentile"] * 100, 2) if item.get("pb_percentile") is not None else None,
                     "股息率": round(yeild_val * 100, 2) if yeild_val is not None else None,
                     "评估": item.get("eva_type", ""),
+                    "估值结论": _EVA_CN.get(_eva, ""),
                     "source": "雪球蛋卷API",
                 }
         
