@@ -1,194 +1,85 @@
-# 2026年12月19日 星期六 全球金融资讯日报
+# 2026年12月20日 星期日 全球金融资讯日报
 
-查询时间（北京时间）：2026年12月19日 06:31
+查询时间（北京时间）：2026年12月20日 06:30
 
-**今日定性导语**：全球主要金融市场整体延续修复态势，其中A股三大指数涨跌不一（上证指数 **↑0.10%**，创业板指 **↓1.19%**），美股纳指大涨 **↑1.92%** 并领衔全球主要股市全线走强，COMEX黄金则下跌 **↓1.67%** ；多项主线显示：欧美AI与科技板块持续走高并推动Anthropic市值突破2万亿美元；全球芯片供应链与出口管制在华盛顿听证会后再度收紧；离岸人民币兑美元连续第二日反弹，而国内多只热门QDII基金继续呈现大额限购与高溢价降温状态。
-
----
-
-## 一、市场全景
-
-### A股收盘（12月18日）
-
-| 指数 | 最新价 | 涨跌幅 |
-|------|--------|--------|
-| 上证指数 | 3619.74 | **↑0.10%** |
-| 深证成指 | 10722.55 | **↓0.84%** |
-| 沪深300 | 3990.70 | **↓0.05%** |
-| 科创50 | 1343.90 | **↑0.28%** |
-| 创业板指 | 2338.39 | **↓1.19%** |
-
-A股三大指数涨跌不一，上证指数微涨、创业板指与深证成指收跌；富时A50期指夜盘收涨0.21%，显示离岸资金对下周A股开盘情绪偏暖，整体市场处于高位震荡整固阶段。
-
-### 美股收盘（12月19日凌晨）
-
-| 指数 | 最新价 | 涨跌幅 |
-|------|--------|--------|
-| 道琼斯工业 | 49574.63 | **↑1.23%** |
-| 标普500 | 7301.33 | **↑1.46%** |
-| 纳斯达克综合 | 24888.18 | **↑1.92%** |
-
-美股三大指数集体收涨，纳指大涨近2%，本周累涨5.51%，AI与网络安全概念领涨，Anthropic总市值突破2万亿美元；恐慌指数VIX大跌14.7%至11月以来低位，市场风险偏好明显回升。
-
-### 港台市场（12月18日）
-
-| 指数 | 最新价 | 涨跌幅 |
-|------|--------|--------|
-| 恒生指数 | 22006.64 | **↑0.61%** |
-| 恒生中国企业指数 | 7514.94 | **↑0.56%** |
-| 恒生科技指数 | 3552.74 | **↓0.03%** |
-| 台湾加权指数 | 38437.38 | **↑0.44%** |
-
-港股恒生指数与国企指数双双收涨，恒生科技微跌，显示资金在科技与权重间切换；台湾加权指数亦小幅走高，中概股龙头指数收涨0.19%，小鹏、蔚来等车企表现突出。
-
-### 全球其他市场（12月18日）
-
-| 指数 | 代码 | 最新价 | 涨跌幅 |
-|------|------|--------|--------|
-| 日经225 | N225 | 60482.13 | **↑1.20%** |
-| 韩国KOSPI | KOSPI | 5150.48 | **↓0.06%** |
-| 新加坡STI | STI | 4710.94 | **↑0.49%** |
-| 欧洲STOXX 50 | SX5E | 6124.75 | **↑1.21%** |
-| 德国DAX | GDAXI | 25477.64 | **↑1.20%** |
-| 英国富时100 | FTSE | 10684.84 | **↑0.84%** |
-| 法国CAC40 | FCHI | 8161.51 | **↑1.08%** |
-
-全球主要市场全线走强，日经225与欧洲股市涨幅居前，欧美法股齐涨超1%；韩国KOSPI微跌，亚太市场分化中整体风险偏好延续修复。
-
-### 大宗商品与汇率
-
-| 品种 | 最新价/值 | 涨跌幅 |
-|------|-----------|--------|
-| WTI原油 | 81.103 | **↑0.24%** |
-| COMEX黄金 | 3672.319 | **↓1.67%** |
-| 布伦特原油 | 88.33 | **↑0.71%** |
-| COMEX白银 | 43.16 | **↓1.29%** |
-| 美元/离岸人民币 | 6.7119 | — |
-| 中国10Y国债收益率 | 1.5054% | — |
-| 美国10Y国债收益率 | 4.99% | — |
-
-国际贵金属普遍收跌，COMEX黄金跌1.59%、白银跌1.41%；油价小幅走强，离岸人民币较前收涨5点连续第二日反弹，中美利差倒挂背景下人民币企稳迹象初现。
+**今日定性导语**：__LEAD__今日全球金融与宏观要点涵盖：AI浪潮持续深化与科技巨头动态，多国面临地缘政治紧张及社会抗议活动，多地经贸与产业政策迎来调整。其中，人工智能企业Anthropic上市一个月市值突破**2万亿**美元跻身全球第七，英伟达董事会批准黄仁勋回归；美欧法等国受AI冲击引发年轻人就业率下降及抗议生活成本示威；中国宣布延长对美韩欧进口合成橡胶反倾销税五年，韩国对华半导体出口持续增长；塞尔维亚与孟加拉等地发生冲突事件，多国加码应对地缘政治风险与经济调控。
 
 ---
 
-## 二、行业洞察
-
-### 全球 Top20
+## 一、全球 Top20
 
 **📌 谷歌精选**
 
-1. **道指涨600点，纳指涨近2%，终结三日反弹行情**：美股周五收高，道指大涨600点，纳指涨近2%，为连续第三日反弹收官，科技股与金融股领涨。（[CNBC](https://news.google.com/rss/articles/CBMid0FVX3lxTFB4SmlPYVdCTWJ5WHN3RWdPcFNlOTdUTVlCNUp4RnQzc3M3eF9LbVJSWEYwYk94Und2SlZnSHdVMFlwVXVMWkVUeDViYmx0LXdTTDgwMjNBOXctOGtOYjl1eWRXUkx2TXltRUNpVDlZT3BsbVpYRzhZ?oc=5)）
-2. **卢特尼克言论令芯片丑闻加剧，特朗普英伟达困境扩大**：劳埃德·卢特尼克在参议院听证会上的表态引发争议，华盛顿邮报称特朗普经济顾问指卢特尼克“说了实话”，芯片出口管制与地缘政治角力再度聚焦。（[Los Angeles Times](https://news.google.com/rss/articles/CBMipwFBVV95cUxOYTNfNlNsTktybmlfOU13N1R5c21GeUVEbElaR3FyblRqWnQ1YkZTdDEyQmREeHlGZFBmdDZyRHlvcWtpbTZyb05LY0E1SHBSa3gtX1BRUE5PQmUwWVAtQmh6QWNHanREaUstYldkY2FMM3pGdExQdHROeGp0d25BeVQxdWd6RXBtWGtUVTRKd01OSmt2N3R4ZVl4SXg0b0Q3d3U3VDRwMA?oc=5)）
-3. **卢特尼克为黄仁勋带来3000亿美元单日市值，也给特朗普增添国会烦恼**：卢特尼克表示英伟达芯片“不太可能”直接流入中国，科技股单日市值大增1.5万亿美元，引发两党对芯片政策与政治干预的新一轮争论。（[Fortune](https://news.google.com/rss/articles/CBMipAFBVV95cUxPYlhqSTlodVBrVjVMREEzeDdwWnpEVXdEa1I4UU94NmFWTlVJNVRLOEhuTHFiZXNFdTA1dVVXbUxub3RJa1c4dE9rLVhXMWFTQjNDZWJUellWX2hxenlYdlJKUEVGV2prR1k1cFBPeXJFN3lnY0Q4azVDaDd1d29XVjA0Z3lFRzRRZWNQUl9GSWZUOUZKSUxrZlBVYU9uWVBCaWlmaw?oc=5)）
-4. **美国商务部将数十家外国公司列入黑名单**：在卢特尼克参议院听证会后，商务部将印尼Megaspeed等实体列入黑名单，芯片出口管制持续收紧，全球供应链承压。（[Axios](https://news.google.com/rss/articles/CBMijwFBVV95cUxPTHlVY1NWSDFzelBjd3RtTmFJLWZkakdRUDJodXVxM2hpZlJDTi1DN0ZNaHlLRUdWZWN4dFhBUThydFJ6VmI0YTNBOUhBLVlaYnkyQk9XU2dBd2NnZ3RmT21uNmE2bnBwdmZmM0ZQN2tSeU1TWmhaVXFjd3hjaGVmaGNTRndFakRVSHJ0ajktbw?oc=5)）
-5. **乌克兰再次打击连接俄罗斯与克里米亚的刻尔奇大桥**：莫斯科任命的州长称，乌克兰军队对这座关键桥梁发动新一轮袭击，俄军南方战线的后勤补给线再受威胁，战事延烧。（[CBS News](https://news.google.com/rss/articles/CBMihAFBVV95cUxNbHl3OW1PLUR1YnlaTXRNktEbDE5UzB2SGFPS1NrYkI1dVg5WmdTWFd5V0sxdlFLMFp0Q0FheFB4VlhLYjlJRGJvSktodzRNOXk4N3JreFBwYXhoMmNYUlFKVGVWVHNKU2stZWFRLWtqQlk5TjZraEhaMV9ZVlRNcDBGY0Q?oc=5)）
-6. **日本北海道外海发生7.2级地震，当局警告或将有更大余震**：这场地震发生在环太平洋地震带，日本气象厅提醒公众警惕后续强震风险，部分地区出现停电与海啸警戒。（[AP News](https://news.google.com/rss/articles/CBMikgFBVV95cUxPZUJLRUJBMGhwZjBOWmFLZTQ5dWt6aUs1alRLMWprcmw1ekJjd2pEMGZaYkZvUkNVRG5XVTE3VnZPRV8tUWRCY2pndmpoY2ZUMkVod0g2dUFycHAxYzdyNlNHSi1lMU1mWXVTYWRGcks1OHEwZ2ctbTJlNG42OWlEZUZMTTBvU2RzZTdweElrdm5GUQ?oc=5)）
-7. **15名移民在意大利兰佩杜萨岛外沉船中丧生，溺水婴儿被冲上岸**：一艘载满移民的橡皮艇在靠近兰佩杜萨岛时撞上礁石，造成至少15人死亡，其中包括婴儿，欧洲移民危机再掀人道争议。（[Reuters](https://news.google.com/rss/articles/CBMiswFBVV95cUxQMXdQTjhZT3ZHelJLc1h0NVM5eFdMLUNOY19vZGxPbkREclhrU3RDYlZPenhYNDZYVGs4T1lISHNOQ0doZ1dnZ1hNd2VlUjBKMGdPMW5CQ0F3bDFJUVNZR3F6eXNFaTdCeWxGZHNBMURCN3cwaXhUdUFIUExqYWVXQkFGYl8yNjM3U2dWZFctRWlLYWpIcm9CMmdBbFc1NE1YVFNpV3BCcThXX1kwR1Z5VVdHWQ?oc=5)）
-8. **法官叫停特朗普政府将ICE拘留者关押至关塔那摩湾的政策**：一名联邦法官裁定该政策违反美国法律，称将移民关押在关塔那摩军事基地缺乏法律依据，为移民执法体系再添变数。（[Politico](https://news.google.com/rss/articles/CBMijwFBVV95cUxQQTM3Y2VuZm9aODJKRzFITkd1bUoxSG1QZkhReWxYME9fYXNHV3pQQXNHVVVNVlY0RWtfaFJMZDlBQUhaQVMzN2pIY0E5ME9lWUt4QUlJbm5OZXhaWEEzSFRHdFFiYkdMQzhDUmZVb2l6V05zMG4zcEJkTVU0eU5OQnRhd0oybDBSN0dsLXVHaw?oc=5)）
-9. **谷歌取消AI版本号，推出轻量级模型Gemini Helium**：谷歌宣布新的AI产品策略，取消复杂的版本号体系，并推出主打低成本的Gemini Helium模型，可在机器人、编程等场景降低使用门槛。（[Ars Technica](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcGYtbFBVQmtETDZ4MjBZNGJFQjhBUXRwNE5fbGtidnRJRlVYSDFxYXI2d0l3OWhNeEVYYm5PT2MxSzlhUTBtdnVIX1BDVjlHZzdKYW5VZl9EWkt1bzBqWG1aVlRGSmJkOGl0SkZMV0tVNlNXNUJhZ1dKRlNXejBNYXo1NEtXd29RTDA1eU9ZWlFiVHBOUUJTSDRfaU83dVlZZDBDcUFxLTZFdjBDajEwOEJsUWZ0MjZS?oc=5)）
-10. **智能手机一直是双手操作设备，宽屏折叠屏让这成为官方现实**：随着苹果与三星等厂商推出护照尺寸的宽折叠屏手机，行业正式将“双手操作”作为设计核心，折叠屏渗透率仍低但体验革新加速。（[Ars Technica](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcXI0QzBueVJ6NXJJal9mc0s4WUUxME1XUzlaY3FhRlZvcnFpaHFYeUotMW1nV3QtbERrVVdfMElQbnM2a082czdCY2JzYnl0Xy0xX0Q3aVJRd2lWczlWWnFsY2FON3lGZ3JGc3paZ3NFMnFKMW4zLV9mNUExM3F3WDBvd0JwUDBDMVloQnAycGNaNGpGZGwzUkJITXoydlRXQWpodF9xQzA4Y0R5Q3pILXQzeDBMdlV1RlJLREtHZ3k?oc=5)）
+1. **塞尔维亚炸药工厂爆炸，美国情报部门指俄罗斯军事情报机构幕后策划**：美国《纽约时报》援引官员消息报道，美国情报部门评估认为俄罗斯军事情报总局（格鲁乌）是上周塞尔维亚爆炸事件的策划者。此次爆炸已致至少16人死亡，巴里奇镇沦为废墟。俄罗斯外交部发言人扎哈罗娃谴责有关猜测，称肆意进行政治炒作“不可接受”。（[The New York Times](https://news.google.com/rss/articles/CBMimAFBVV95cUxQVnZYaVAxR3NJM1prWlQ5Z3BlbXVINDdiNEZ4V3hQZkZCd1pnVHFmQ2Q1bGNkUV9KWVlNMms1dzF2WHBSSm5fNzRHOU92SjFfQlFrWGFQcjJvY0lGSkpHVkJsdlFPVXlHRmZsN3RpRF9NX2F0TldjX25rOGNoSUs1bTZMR0IxdmZ1OVhvM0FldEltOWVwTUJVWg?oc=5)）
+
+2. **法国多地爆发抗议生活成本示威，部署7万警力应对骚乱**：法国内政部周六公布，全国共有7.3万人参加抗议生活成本高涨的示威，其中巴黎5500人，662人被捕。尽管适逢圣诞前夕，当局仍因担忧重演10月17日的大规模骚乱，在全国部署7万名警察和宪兵维持秩序。内政部长称安保部署“完全发挥了预期作用”。（[Reuters](https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ01Rd05qV2Z0b2hmd2ZzMUdTX284STJVTzBGRmhkTFhSMmR1ekJELUozS1VhdC1pZzFvQmJxR2JNY2ZiWGczVTE5a2lpM0cxWlJaOTc2LUFrd0YzNnpZUmdydVlmY2Y5b0xHMkNHeHJUUEprSm52SE9WZ1ZYU180TlJjYnVlcEpDN0ZPemZ0U1dGOFBOTnpLOW01azBIVkhxLXhsRjN2R0N4Z0dkSE9rb2RXMEVRSWVSN1lLaGlHYw?oc=5)）
+
+3. **AI冲击全球年轻人就业，马克龙呼吁企业继续招聘**：法国、中国、美国等多国研究显示，受人工智能影响，年轻人就业机会明显减少。法国央行数据显示易受AI影响的职业领域年轻人招聘人数下降约28%；斯坦福大学研究发现相关职业年轻人实际就业人数比预期低19%。法国总统马克龙在巴黎AI会议上呼吁企业继续招聘年轻人，以确保未来高级管理人才供应。（法广中文相关报道在深度观察专栏中呈现）
+
+3. **以色列前总理内塔尼亚胡号召支持者上街抗争，数千人在特拉维夫示威**：数千名内塔尼亚胡支持者周六在特拉维夫卡普兰大街集会，反对艾森科特领导的新政府，集会人数达7000至8000人。内塔尼亚胡誓言将在街头及“其他一切地方”展开抗争。鉴于近期针对阿拉伯裔少数族群的暴力事件，新政府呼吁各方保持冷静并打击暴力行为。（[CNN](https://news.google.com/rss/articles/CBMikAFBVV95cUxPSk1SbXdHTmZFVXUyeG13TlR4MFlUZ3MzZUJJam0xTVA5eW01QXlDTjNiZk1DUGpubm9SQS1MS1Y5eHl6a1ZzcTNiOXJQWGVRdkI1TUZ0dllhRUdGZUZLNy1VSC1aWTRjWFQySWRyaE5TOEVDTXZnQkE3NV96TXRMb3lxLU5tc3piS2FHMjNQUTY?oc=5)）
+
+4. **AI巨头Anthropic上市一个月市值突破2万亿美元，跻身全球第七**：人工智能Claude的开发商Anthropic股价周五大涨12.78%，收于155.07美元，单日市值增加约2000亿美元。该公司11月19日上市时估值约为1.75万亿美元，现仅次于苹果、Alphabet、英伟达、微软、亚马逊和SpaceX。与此同时，谷歌工程师尼尔·南达因担忧AI安全与可解释性问题辞职。（[法广中文](https://www.rfi.fr/cn/%E7%A7%91%E6%8A%80%E4%B8%8E%E6%96%87%E5%8C%96/20261219-%E4%B8%8A%E5%B8%82%E4%B8%80%E4%B8%AA%E6%9C%88%EF%BC%8Canthropic%E5%B8%82%E5%80%BC%E9%A6%96%E6%AC%A1%E7%AA%81%E7%A0%B42%E4%B8%87%E4%BA%BF%E7%BE%8E%E5%85%83)）
+
+5. **美国风暴威胁圣诞期间东部交通，多州面临暴雪、洪水与雷暴**：一股大规模风暴正威胁美国东部地区的圣诞假期出行，预计将带来降雪、严重雷暴和洪水。此次恶劣天气正值数百万人进行节日长途旅行的时段，多地交通部门发布警告。（[PBS](https://news.google.com/rss/articles/CBMivAFBVV95cUxORk5mUEVjWHRwNUtoNFhvb3lSY3AxUFNYQ3FRTDRBNm4wdzg4QmRCcXU3V3ltdHJNanU5b0lyckMyUlYzX3VtYnMxeHBQRllhRmJoTFRwMHZRRmpjSDc1bEFyMXR2WmJZVWFPNFhwVi1oN1kxNGJHbUs2LVFnMk43WmxtR2pSNlktcmg5U1Y2YW5VMTY2SzNkRXFGUUViV281SHZaSmg3ekhkbFRlelVjNFdJUGUyTlFnYTBfOA?oc=5)）
+
+6. **波兰指控俄罗斯资助少年破坏纪念碑，涂鸦煽动反俄情绪**：波兰官方称，俄罗斯支付款项给青少年，指示其在战争纪念碑上涂抹煽动性涂鸦。此举被视为俄罗斯对欧盟和北约成员国实施“混合战争”的一部分，旨在通过蓄意破坏和干预行动削弱西方对乌克兰的支持。（[The New York Times](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSTM0TlhmeGxodFk1UTFFY0Ryd0RBTmlETGlndmsyNGw0bWpfV0EwcVlEZUFqZXlQbGxXMElYZkZyOWRLd3JuTlo4VEJTNXRzZFJKRnNrNG1MX2pady1QX0g4YkdGMGR3VUc5Yk1oZFN6NnpXZkdIZWlmbU5ibjhlaHJDS2VOUnBrLVBj?oc=5)）
+
+7. **孟加拉安全部队与哈西纳支持者发生冲突，5人死亡**：孟加拉国安全部队与前总理谢赫·哈西纳的支持者发生冲突，导致5人死亡、数十人受伤。这一事件加剧了该国政治紧张局势，此前该国因哈西纳下台后的权力真空已多次爆发暴力。（[AP News](https://news.google.com/rss/articles/CBMimwFBVV95cUxQTzl1ODhIVTh1cE9aMW5QbmxseWpKM3pMZE4tcU9rUVhHWnkxbDh2ZkhsaWVrcG1semJyQWNpRmo3MF9MOGEtLWR2dFVNN2NXaGF5dURqLUd3SjRDb0htdUV2Sk5FTDJyZnEtX2UzSGhLQnA5RWUyeXQ3S0xPa2ktWTFMVmFJUUJrVHVodEkzQmswd3J0NUNLNEZnQQ?oc=5)）
+
+8. **美国国会通过八年来首项农业法案，更新农民补贴**：美国国会通过八年来首项农业法案，更新了农民补贴制度，并包括一项将SNAP（补充营养援助计划）削减推迟至2030年的条款。该法案对农业产业和食品券政策产生重大影响。（[NPR](https://news.google.com/rss/articles/CBMivwFBVV95cUxNeks2WFA0dHNrZ3RDUFRVdmdLSUVOc3JZOGZlek10QU5lSjEtazZkZ3RrOHhOS09ya0J4WUJ6TzlkUHN2ZDNLM0JRRlptX05yVlJsa0E1MThLQW9kVDVmTDNiVHV0bkRDcXlubmNDdTBRb2I2S3NrRmJ3MnlTYW1KVG1vMEtoRGhtX29mRFlQVkFmcGlHeV9sTE92THRueG1fWXJ1UmhKb2NSMGlCZ0F4SlNzcEwybFMxMENibmgwZw?oc=5)）
+
+9. **英伟达董事会咨询国家安全官员后批准黄仁勋回归**：英伟达董事会表示，在CEO黄仁勋此前因健康原因离岗后，曾咨询美国国家安全官员，随后批准其回归领导公司。英伟达向国会提供了白宫施压的详细情况，称此举出于国家安全考量。（[Reuters](https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ2J2X3lSUzFUUGRYT1d5U1ZuTGx1YjJEMWJvV3VqNThaYzloZ0pEbUVUV2dndDdodUVqQnlRZXJhTzB1TWZuTnU0bTg3ZWlKZVBmTzRlUzE5c1l4dXFLWHJ2cmh4ZDdDSktWR0dFMVFCeHpVN3NHMmM4TVluVzA4QnMtSC1MUjJhUVFJdEo3WWM3bnZGY1NGUDNrTUUwWll3WjF5WWJab0w2bWJDX2VRYzVWQXg5VU84VDdqUFJpNA?oc=5)）
 
 **📌 联合早报**
 
-11. **吕爱丽：从“鸡排博士”到溪谷高材生**：一名台大电机系高材生放弃高薪科技业，搬到台东山林种菜捕鱼，其故事通过台湾公共电视节目《谁来晚餐》走红网络，YouTube两周内观看量超370万次，引发关于都市与乡村生活方式选择的广泛讨论。（[联合早报](https://www.zaobao.com.sg/news/china/story20261219-10176165)）
-12. **新闻人间：王菲能否唱回那个年代？**：中国歌手王菲12月15日推出迷你专辑《是名王菲》，话题迅速登上微博热搜，专辑在多国iTunes榜登顶，这是她自2003年以来首张专辑，网友评价褒贬不一，怀旧与新意之争持续发酵。（[联合早报](https://www.zaobao.com.sg/news/china/story20261219-10170104)）
-13. **中国民航高官梁潮平被开除中共党籍，涉搞迷信和违规放贷**：中纪委通报，梁潮平被指搞迷信活动、违规通过民间借贷获取大额回报、无偿接受装修服务等，已被开除党籍并移送司法，民航系统反腐再添新案。（[联合早报](https://www.zaobao.com.sg/news/china/story20261218-10176838)）
-14. **中天前主播涉共谍案延烧，台法务部长与司法院秘书长爆激烈口角**：台湾中天新闻前主播林宸佑交保裁定两度被撤销，最终被羁押禁见，此案引发高雄桥头地方法与地检署连日隔空交锋，法务部长郑铭谦与司法院秘书长高金枝在立法院因案件审理方式爆发口角。（[联合早报](https://www.zaobao.com.sg/news/china/story20261218-10176131)）
-15. **解放军暂停中国移动设计院和北京永辉超市参加全军采购**：中国军方公布，中国移动设计院因“围标串标”、北京永辉超市因“投标提供虚假材料”被暂停参加全军采购，暂停处理生效范围为全军，军队采购纪律再收紧。（[联合早报](https://www.zaobao.com.sg/news/china/story20261218-10176437)）
-16. **下午察：病死猪肉与经济下行**：中国媒体曝光黑龙江哈尔滨一条低价收购、屠宰、销售濒死病猪的产业链，国务院食安办挂牌督办；从3月漂白鸡爪到12月病猪肉，今年食品安全风波贯穿全年，背后折射出经济下行下的行业困境。（[联合早报](https://www.zaobao.com.sg/news/china/story20261218-10175952)）
-17. **重庆反腐风暴关键人物“红顶”女律师彭静被撤中国政协委员资格**：全国政协12月18日主席会议撤销彭静的全国政协委员资格，彭静据报今年4月被带走调查，被视为重庆官场反腐风暴的关键人物，政商法界震动。（[联合早报](https://www.zaobao.com.sg/news/china/story20261218-10175951)）
-18. **台立院通过动支普发1万台币预算，民众有望农历年前领红包**：虽然台湾行政院不副署国民党推动的普发2万元特别条例，但国民党党团坚持推动1万元预算，立院三党团同意迳付二读，民众有望在农历新年前领到现金红包。（[联合早报](https://www.zaobao.com.sg/news/china/story20261218-10175253)）
-19. **南京地铁车厢冒烟乘客敲碎玻璃疏散，官方：排查故障原因**：南京地铁机场线12月18日发生弓网打火故障，车厢内冒出浓烟，乘客使用应急锤敲碎列车和站台玻璃门疏散，事件未造成人员受伤，线路8时58分恢复运营。（[联合早报](https://www.zaobao.com.sg/news/china/story20261218-10175053)）
-20. **中国教育部部署研考安全工作：严防利用AI大模型实施作弊**：2027年全国硕士研究生招生考试12月19日至20日举行，教育部提醒考生严禁携带智能手机、智能手表、智能眼镜等违禁物品，并加强智能作弊设备检测，严防AI大模型作弊。（[联合早报](https://www.zaobao.com.sg/news/china/story20261218-10174883)）
+10. **中国高校开放合规访问谷歌等网站，需实名登记**：中国正在全国高校快速推广允许师生合规访问谷歌学术、维基百科等此前被封网站的服务，使用需实名登记并下载特定软件，以解决学术界信息获取障碍，官方在开放与管制间寻求平衡。（[联合早报](https://www.zaobao.com.sg/news/china/story20261219-10179655)）
+
+11. **中国延长对美韩欧进口合成橡胶征收反倾销税五年**：中国商务部裁定，若终止反倾销措施，来自美韩欧的三元乙丙橡胶倾销可能继续发生并损害国内产业，建议继续实施反倾销措施。自12月20日起，对相关进口产品继续征收反倾销税，税率与2020年裁决一致。（[联合早报](https://www.zaobao.com.sg/news/china/story20261219-10179649)）
+
+12. **中国12年来首次不派部长级官员参加中日韩环境部长会议**：日本环境部长透露，中国将派司级官员而非部长级官员出席在横滨举行的中日韩环境部长会议，这是2014年以来首次。中方未说明缺席理由，外界猜测或与近期外交关系有关。（[联合早报](https://www.zaobao.com.sg/news/china/story20261219-10178462)）
+
+13. **韩国对华半导体出口额近10年激增逾六成，输华结构转向高科技**：韩国官方报告显示，2015年至2025年，韩国对华半导体出口额从626.6亿美元激增至1004.8亿美元，增幅达60.4%，而总出口额仅增长7.7%，显示韩国输华重点正转向高新产业核心零部件。（[联合早报](https://www.zaobao.com.sg/news/china/story20261219-10179007)）
+
+14. **巴西计划明年在中国发行更多人民币熊猫债，扩大全球影响力**：巴西政府计划2027年重返中国债券市场发行人民币熊猫债，并提高美元、欧元债发行频率。巴西国库署称目标是每年到中国债市融资，预计2027年国际发债总额约150亿美元。（[联合早报](https://www.zaobao.com.sg/news/china/story20261219-10178878)）
+
+15. **台陆委会报告指澳门国安案引发言论自由担忧，澳门批造谣抹黑**：台湾陆委会发布澳门回归27周年报告，指前立法会议员区锦新因国安案被刑引发担忧，并提到澳门博彩收入走跌。澳门官方回应指相关言论是干预司法、造谣抹黑。（[联合早报](https://www.zaobao.com.sg/news/china/story20261219-10178643)）
+
+16. **台经济部：部分美出口管制清单实体已被地检署起诉**：美国商务部将10家台湾企业及两人列入出口管制清单，台经济部回应称部分实体已因相关案件被起诉，未来将持续与美方合作打击违规转运行为。（[联合早报](https://www.zaobao.com.sg/news/china/story20261219-10179068)）
+
+17. **台民众党秘书长周榆修任新北副市长，蓝白合作成焦点**：新北市长当选人李四川延揽现任台民众党秘书长周榆修出任副市长，体现跨党派用人原则，此举被视为为2028年蓝白合选战铺垫，引发外界对台湾政党结盟前景的关注。（[联合早报](https://www.zaobao.com.sg/news/china/story20261219-10179905)）
+
+18. **王毅呼吁共筑AI安全技术护栏，避免无节制发展**：中国外交部长王毅在上海出席世界人工智能合作组织理事会会议时称，各国应团结合作拥抱AI机遇并应对风险，落实《全球人工智能治理倡议》，以该组织为平台推动全球AI治理共商共建共享。（[联合早报](https://www.zaobao.com.sg/news/china/story20261219-10179522)）
+
+19. **港青北上就业渐升温，陆港生活开销差异成主因**：联合早报调查发现，越来越多香港青年选择在大陆就业，主要原因包括生活开销较低（尤其住房）以及职业发展机会。受访者称在深圳或广州的租金约为港岛或尖沙咀的三分之一，居住环境更宽敞。（[联合早报](https://www.zaobao.com.sg/news/china/story20261220-10171207)）
 
 ---
 
-### 持仓动态与聚焦
+## 二、深度观察专栏
 
-#### 个人持仓行情快照
+### 人工智能冲击全球年轻人就业 马克龙呼吁企业继续招聘年轻人
 
-| 标的 | 代码 | 市场 | 最新价 | 涨跌幅 |
-|------|------|------|--------|--------|
-| 招商银行A | 600036 | A股 | 42.78 元 | **↑1.28%** |
-| 招商银行H | 03968 | 港股 | 51.30 港元 | **↑2.09%** |
-| 长江电力 | 600900 | A股 | 30.44 元 | **↑0.23%** |
-| 红利低波ETF易方达 | 563020 | A股 | 1.202 元 | **↑0.42%** |
-| QQQM | QQQM | 美股 | 279.05 美元 | **↑1.53%** |
-| SPY | SPY | 美股 | 727.39 美元 | **↑1.48%** |
+人工智能（AI）的快速发展正在重塑全球就业市场，法国、中国、美国等多个国家的研究显示，年轻人就业机会呈减少趋势。法国总统马克龙本月在巴黎出席一场人工智能会议时，呼吁企业继续招聘年轻人，以确保未来高级管理人才的培养不受影响。
 
-#### 持仓聚焦（未来催化）
+Passengers navigate holiday travel on final day of Thanksgiving holiday weekend, in Chicago REUTERS - Kamil Krzaczynski
 
-- **半导体/AI芯片｜斯泰兰蒂斯1月将美国车价上调至少2%，AI驱动芯片成本上涨（财联社）**
-- **美股宽基｜特朗普称想解雇美联储理事库克，引发市场对其政策干预担忧（财联社）**
-- **AI算力/光模块｜美股三大指数收涨，Anthropic市值破2万亿，网络安全与AI算力板块普涨（财联社）**
+路透社12月19日报道，随着人工智能逐步取代部分基础性工作，全球多个行业面向年轻人的初级岗位明显减少，而拥有丰富工作经验的专业人员目前受到的冲击相对有限。
 
----
+法国央行今年10月公布的研究结果显示，在容易受到人工智能影响的职业领域，法国21岁至29岁年轻人的招聘人数较2022年11月下降约28%。中国、英国和瑞士的相关研究也发现了类似趋势。
 
-### 估值水位与情绪
+美国斯坦福大学研究人员对2022年11月聊天机器人ChatGPT问世至2026年6月期间的就业市场变化进行了分析。研究发现，会计、软件开发等易受人工智能冲击的职业中，年轻人的实际就业人数比按照建筑、美发等受人工智能影响较小行业的就业增长趋势推算的水平低19%。
 
-| 指数 | PE(TTM) | PE分位 | PB | PB分位 | 股息率 | 估值结论 |
-|------|---------|--------|-----|--------|--------|---------|
-| 红利低波 | 8.97 | 78.88% | 0.86 | 60.72% | 4.65% | 高估 |
-| 中证红利 | 8.98 | 84.32% | 0.88 | 57.28% | 4.28% | 高估 |
-| 中证白酒 | 23.86 | 31.0% | 4.72 | 11.84% | 5.12% | 中性 |
-| 沪深300 | 13.18 | 59.48% | 1.37 | 29.68% | 2.87% | 中性 |
-| 中证500 | 25.77 | 49.2% | 1.9 | 47.24% | 1.84% | 高估 |
-| 创业板指 | 26.97 | 5.6% | 3.87 | 17.56% | 1.32% | 低估 |
-| 科创50 | 44.21 | 28.28% | 7.68 | 90.53% | 0.16% | 中性 |
-| 恒生科技 | 17.11 | 2.9% | 1.99 | 2.9% | 1.33% | 低估 |
-| 中概互联50 | 13.04 | 0.64% | 1.59 | 0.16% | 1.38% | 低估 |
-| 纳斯达克100 | 25.36 | 14.64% | 7.82 | 52.88% | 0.54% | 中性 |
-| 标普500 | 22.16 | 21.28% | 5.0 | 81.0% | 1.13% | 中性 |
+韩国央行的报告也显示，2022年6月至2026年6月，韩国年轻人的就业岗位减少28.5万个，几乎全部集中在容易被人工智能取代的职业领域。
 
----
+在印度，过去数十年一直是大学毕业生跻身中产阶层重要途径的信息技术行业，如今也面临招聘规模大幅缩减的问题。路透社对印度6所大学的调查显示，今年该行业在部分高校的招聘人数减少10%至20%，个别地区降幅高达50%。
 
-### QDII 溢价与申购额度监测
+研究人员指出，尽管现有数据尚不足以证明人工智能是导致年轻人就业机会减少的直接原因，但这一趋势在多个国家同时出现，且就业岗位的减少主要集中在初级职位，表明人工智能可能发挥了重要作用。
 
-**场内ETF溢价率**
+目前，已有多家科技企业因人工智能的应用而调整招聘政策。美国软件巨头赛富时（Salesforce）已暂停招聘新的工程师，电子商务平台Shopify则要求员工在申请增加人手时，必须证明相关工作无法由人工智能完成。
 
-| ETF | 代码 | 溢价率 | 对比昨日溢价 | 评估 |
-|-----|------|-------|------------|------|
-| 纳指ETF国泰 | 513100 | 17.11% | ↓3.07% | △溢价 |
-| 纳指ETF广发 | 159941 | 15.71% | ↓3.94% | △溢价 |
-| 纳斯达克100ETF招商 | 159659 | 15.68% | ↓3.69% | △溢价 |
-| 纳指科技ETF景顺 | 159509 | 33.63% | ↓4.62% | ⚠️高溢价 |
-| 标普500ETF博时 | 513500 | 10.41% | ↓3.47% | △溢价 |
-| 标普500ETF国泰 | 159612 | 10.02% | ↓3.50% | △溢价 |
-| 标普500ETF南方 | 513650 | 8.15% | ↓3.13% | △溢价 |
-| 标普生物科技ETF嘉实 | 159502 | 2.81% | ↓0.64% | — |
-| 标普信息科技LOF | 161128 | 6.91% | ↓3.27% | △溢价 |
-| 道琼斯ETF鹏华 | 513400 | 1.25% | ↓1.15% | — |
+人工智能目前主要取代的是基础编程、会议记录等脑力劳动，而这些工作恰恰是法律、金融和软件开发等专业领域初级岗位的重要组成部分。相比之下，涉及团队管理和客户关系的资深岗位受到的影响较小。
 
-QDII溢价整体收窄，最高溢价33.63%（纳指科技ETF景顺），需警惕回落风险；多数品种溢价较昨日下降3%以上，场内热度边际降温。
+对于人工智能是否会导致长期、大规模失业，经济学界仍存在分歧。部分经济学家认为，技术进步在淘汰部分工作岗位的同时，也将创造新的就业机会。但一些科技界人士警告，人工智能可能从根本上改变人类劳动的必要性。
 
-**场外QDII申购额度（纳指100系+标普500系）**
+美国哈佛大学经济学教授贾森·弗曼指出，如果年轻人的就业机会持续减少，各国政府可能需要考虑通过税收优惠和补贴等措施促进年轻人就业，同时加强职业技能培训。
 
-| 简称 | 代码 | 最新净值 | 申购状态 | 日累计限额 | 对比昨日限额 |
-|------|------|---------|---------|-----------|------------|
-| 大成等权标普500c | 008401 | 2.7316 | 限大额 | 50元 | — |
-| 大成等权标普500a | 096001 | 2.7497 | 限大额 | 50元 | — |
-| 建信纳指100c | 012752 | 3.0885 | 限大额 | 10元 | — |
-| 南方纳指100a | 016452 | 2.1138 | 限大额 | 10元 | — |
-| 南方纳指100c | 016453 | 2.1037 | 限大额 | 10元 | — |
-| 宝盈纳指100a | 019736 | 1.3771 | 限大额 | 10元 | — |
-| 宝盈纳指100c | 019737 | 1.3666 | 限大额 | 10元 | — |
-
-场外QDII额度整体收紧：7只均限大额，最高50元（大成等权标普500），申购偏紧。
-
-**热门全球QDII关注**
-
-| 简称 | 代码 | 最新净值 | 申购状态 | 日累计限额 | 对比昨日限额 |
-|------|------|---------|---------|-----------|------------|
-| 华安法国CAC40 | 021540 | 0.9582 | 限大额 | 100000元 | — |
-| 广发全球精选 | 014002 | 5.1002 | 限大额 | 20000元 | — |
-| 华宝致远 | 008254 | 1.3669 | 限大额 | 5000元 | — |
-| 浦银安盛全球 | 014002 | 2.8831 | 限大额 | 5000元 | — |
-| 建信新兴市场 | 018147 | 1.817 | 限大额 | 3000元 | — |
-| 华安德国DAX | 015016 | 1.7904 | 限大额 | 1000元 | — |
-| 银华海外数字经济 | 016702 | 1.7825 | 限大额 | 500元 | — |
-| 汇添富全球移动互联 | 015202 | 4.5022 | 暂停申购 | 200元 | — |
-| 华夏移动互联 | 002891 | 2.076 | 限大额 | 100元 | — |
-| 建信富时100 | 008706 | 1.3852 | 限大额 | 100元 | — |
-| 国富全球科技互联 | 021842 | 5.6976 | 限大额 | 100元 | — |
-
-热门QDII申购偏紧：1只暂停申购（汇添富全球移动互联）、10只限大额，额度最高10万元（华安法国CAC40）。
+（[法广中文](https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261219-%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%86%B2%E5%87%BB%E5%85%A8%E7%90%83%E5%B9%B4%E8%BD%BB%E4%BA%BA%E5%B0%B1%E4%B8%9A-%E9%A9%AC%E5%85%8B%E9%BE%99%E5%91%BC%E5%90%81%E4%BC%81%E4%B8%9A%E7%BB%A7%E7%BB%AD%E6%8B%9B%E8%81%98%E5%B9%B4%E8%BD%BB%E4%BA%BA)）
