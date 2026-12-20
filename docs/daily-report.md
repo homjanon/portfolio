@@ -1,8 +1,8 @@
-# 2026年12月20日 星期日 全球金融资讯日报
+# 2026年12月21日 星期一 全球金融资讯日报
 
-查询时间（北京时间）：2026年12月20日 06:30
+查询时间（北京时间）：2026年12月21日 06:30
 
-**今日定性导语**：__LEAD__今日全球金融与宏观要点涵盖：AI浪潮持续深化与科技巨头动态，多国面临地缘政治紧张及社会抗议活动，多地经贸与产业政策迎来调整。其中，人工智能企业Anthropic上市一个月市值突破**2万亿**美元跻身全球第七，英伟达董事会批准黄仁勋回归；美欧法等国受AI冲击引发年轻人就业率下降及抗议生活成本示威；中国宣布延长对美韩欧进口合成橡胶反倾销税五年，韩国对华半导体出口持续增长；塞尔维亚与孟加拉等地发生冲突事件，多国加码应对地缘政治风险与经济调控。
+**今日定性导语**：今日全球金融与地缘政治多点并发，多国政府与关键基础设施面临密集挑战。美国国会推进人工智能芯片出口管制立法并确认多名人事提名，乌克兰再度对克里米亚大桥发动空袭致交通完全中断。同时，伊朗因严重能源危机及天然气短缺下令政府与学校停摆，加澳两国政府官方网站与关键系统亦遭网络攻击导致居民信息恐泄露。
 
 ---
 
@@ -10,76 +10,68 @@
 
 **📌 谷歌精选**
 
-1. **塞尔维亚炸药工厂爆炸，美国情报部门指俄罗斯军事情报机构幕后策划**：美国《纽约时报》援引官员消息报道，美国情报部门评估认为俄罗斯军事情报总局（格鲁乌）是上周塞尔维亚爆炸事件的策划者。此次爆炸已致至少16人死亡，巴里奇镇沦为废墟。俄罗斯外交部发言人扎哈罗娃谴责有关猜测，称肆意进行政治炒作“不可接受”。（[The New York Times](https://news.google.com/rss/articles/CBMimAFBVV95cUxQVnZYaVAxR3NJM1prWlQ5Z3BlbXVINDdiNEZ4V3hQZkZCd1pnVHFmQ2Q1bGNkUV9KWVlNMms1dzF2WHBSSm5fNzRHOU92SjFfQlFrWGFQcjJvY0lGSkpHVkJsdlFPVXlHRmZsN3RpRF9NX2F0TldjX25rOGNoSUs1bTZMR0IxdmZ1OVhvM0FldEltOWVwTUJVWg?oc=5)）
+1. **美国参议院通过AI芯片出口管制法案**：在美众议院表决前，参议院已通过多项旨在收紧人工智能芯片出口管制的法案，并将其移交众议院。此举正值“英伟达丑闻”发酵，国会加速立法以堵塞出口漏洞。（[CNBC](https://news.google.com/rss/articles/CBMingFBVV95cUxNSlBMeVdRTERMd1AtVnJTMEFlSHJ3Z0JwOFo2bGhMby11V0xtUWtzSzZ3UGxiT0pBVVlfc045d19sakEtaVZXb2RKNDIwcmFIVVpZZE9XRjFuVXo0QzJzaDZPUzRnMzdQaThyeHAwUFRncUZNNWkycjJXT0x6dkxhQ21QYVU1ZFlPaTR5ckFvRWlWNkkydEt1a01HRmphZ9IBowFBVV95cUxORGNHUkhkZXl1aWZzYW9WNFlIdlF0bGwtMFQwT1Q2OUp5R3RLQjk1WUtxck9fcG85enA1UFpPRUJYM2pSOW9fSzdpbDhYWU5tQ0lQc08xVzEwOEF6eDZLTHQzekJoZXE4a0RhOFZSZWNHTEN1RGFQVXNYUXphQzJxRHFRbmx2eGZHTFhybE84YmhadHlPWGZkSEZJemVPUDFxRjVn?oc=5)）
 
-2. **法国多地爆发抗议生活成本示威，部署7万警力应对骚乱**：法国内政部周六公布，全国共有7.3万人参加抗议生活成本高涨的示威，其中巴黎5500人，662人被捕。尽管适逢圣诞前夕，当局仍因担忧重演10月17日的大规模骚乱，在全国部署7万名警察和宪兵维持秩序。内政部长称安保部署“完全发挥了预期作用”。（[Reuters](https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ01Rd05qV2Z0b2hmd2ZzMUdTX284STJVTzBGRmhkTFhSMmR1ekJELUozS1VhdC1pZzFvQmJxR2JNY2ZiWGczVTE5a2lpM0cxWlJaOTc2LUFrd0YzNnpZUmdydVlmY2Y5b0xHMkNHeHJUUEprSm52SE9WZ1ZYU180TlJjYnVlcEpDN0ZPemZ0U1dGOFBOTnpLOW01azBIVkhxLXhsRjN2R0N4Z0dkSE9rb2RXMEVRSWVSN1lLaGlHYw?oc=5)）
+2. **美国防务拨款法案在参议院停滞**：一份延续数十年的两党合作防务拨款法案未能获得参议院推进，导致立法僵局延续至由民主党控制的新一届国会。该结果可能影响美国军费预算的正常周期。（[Reuters](https://news.google.com/rss/articles/CBMipgFBVV95cUxQUjZyX0xhaDlVaGpVVXJySktPcElnR3p4T09BMXluVEY0cUZsYm1QNkgzMDJlemFDUzFTMTdFVG5XenBGLXN5d1RHSVYyUG1WUDhJcV8tNXVrR1NwSU92dE5MMlFWNnZhNVkwUkRBMUdYSUltTV9uTFl2VnJuLVlaQlV2RjJWeXpEZ2ZfMjQ5RUtIME1KYWdITXZ6cV8tM0VWT0RGSFNB?oc=5)）
 
-3. **AI冲击全球年轻人就业，马克龙呼吁企业继续招聘**：法国、中国、美国等多国研究显示，受人工智能影响，年轻人就业机会明显减少。法国央行数据显示易受AI影响的职业领域年轻人招聘人数下降约28%；斯坦福大学研究发现相关职业年轻人实际就业人数比预期低19%。法国总统马克龙在巴黎AI会议上呼吁企业继续招聘年轻人，以确保未来高级管理人才供应。（法广中文相关报道在深度观察专栏中呈现）
+3. **特朗普宣称选举舞弊与外国干预报告已提交**：美国情报部门完成了2026年中期选举评估，并向特朗普提交了有关选举舞弊及外国干预的机密报告。特朗普随后向公众宣称该报告已经提交。（[The Guardian](https://news.google.com/rss/articles/CBMikgFBVV95cUxNbEZXQmdXTW43R1FrbG9VTlBHejlsZU9maldBS1F3alhRM0ItdVRQSEVWV19TbGYwbUxtY08ycjRheEZKeG5NakdTSkdrNHA3cnVyUTBudldkUFR1bkdJZ0RtMHdVcXZaQ2duTE1xM1FsVXppTlF5MHBRNkFINVJINzd4ZEI2WXlRUUstei0yd2llZw?oc=5)）
 
-3. **以色列前总理内塔尼亚胡号召支持者上街抗争，数千人在特拉维夫示威**：数千名内塔尼亚胡支持者周六在特拉维夫卡普兰大街集会，反对艾森科特领导的新政府，集会人数达7000至8000人。内塔尼亚胡誓言将在街头及“其他一切地方”展开抗争。鉴于近期针对阿拉伯裔少数族群的暴力事件，新政府呼吁各方保持冷静并打击暴力行为。（[CNN](https://news.google.com/rss/articles/CBMikAFBVV95cUxPSk1SbXdHTmZFVXUyeG13TlR4MFlUZ3MzZUJJam0xTVA5eW01QXlDTjNiZk1DUGpubm9SQS1MS1Y5eHl6a1ZzcTNiOXJQWGVRdkI1TUZ0dllhRUdGZUZLNy1VSC1aWTRjWFQySWRyaE5TOEVDTXZnQkE3NV96TXRMb3lxLU5tc3piS2FHMjNQUTY?oc=5)）
+4. **参议院确认逾百名特朗普提名人选**：在共和党失去多数席位前的最后时刻，美国参议院快速推进并确认了超过100名由特朗普提名的官员人选。这一集中行动旨在在国会控制权移交前完成人事布局。（[AP News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX2hfNHo0UmFWeFhBRkI5eEN3aGQta090VXhPa2prQWlHNDl5RWVITHgxRVRaekFhS0xNRTltX2p4S21ZMUF3WldCTVZtbzZ0Smc1TjRvRHJsWkRoeHZnUi1BandKd1ZmRXRPdjI4UXdQb0libjhESEVtREJQYzBGNzEtUzB0RXpWcWI5UjdITTBsSVNVM1lUTEZrNjlJbHRET0ZFTk1JVVBEZU5falk1WUlOTF9qb3BRamQ0?oc=5)）
 
-4. **AI巨头Anthropic上市一个月市值突破2万亿美元，跻身全球第七**：人工智能Claude的开发商Anthropic股价周五大涨12.78%，收于155.07美元，单日市值增加约2000亿美元。该公司11月19日上市时估值约为1.75万亿美元，现仅次于苹果、Alphabet、英伟达、微软、亚马逊和SpaceX。与此同时，谷歌工程师尼尔·南达因担忧AI安全与可解释性问题辞职。（[法广中文](https://www.rfi.fr/cn/%E7%A7%91%E6%8A%80%E4%B8%8E%E6%96%87%E5%8C%96/20261219-%E4%B8%8A%E5%B8%82%E4%B8%80%E4%B8%AA%E6%9C%88%EF%BC%8Canthropic%E5%B8%82%E5%80%BC%E9%A6%96%E6%AC%A1%E7%AA%81%E7%A0%B42%E4%B8%87%E4%BA%BF%E7%BE%8E%E5%85%83)）
+5. **乌克兰再次空袭克里米亚大桥**：乌克兰军方称其对克里米亚大桥发动了新一轮攻击，造成这座连接俄罗斯本土与克里米亚的交通大动脉“完全中断”。基辅方面表示，所有通往被占领克里米亚的交通线路均已瘫痪。（[The New York Times](https://news.google.com/rss/articles/CBMikAFBVV95cUxNeVJ0UEpZSXh2QUxEd0F0N1RFVW1FemJ2UlFxbGw0OFJ4V2FHcnIwQ2NLSEx2LUkxNU5sNDlWaFpEVk5kbmhXeFc2eDQ3U0NwNENJRHhyQmN1SkVMYlFxcVlMckQ0bjhEV0E3R0xIR293amQxS0RwVkdCWmdPTld4Ym5xYUUtZ05FMGNuVW1wN3A?oc=5)）
 
-5. **美国风暴威胁圣诞期间东部交通，多州面临暴雪、洪水与雷暴**：一股大规模风暴正威胁美国东部地区的圣诞假期出行，预计将带来降雪、严重雷暴和洪水。此次恶劣天气正值数百万人进行节日长途旅行的时段，多地交通部门发布警告。（[PBS](https://news.google.com/rss/articles/CBMivAFBVV95cUxORk5mUEVjWHRwNUtoNFhvb3lSY3AxUFNYQ3FRTDRBNm4wdzg4QmRCcXU3V3ltdHJNanU5b0lyckMyUlYzX3VtYnMxeHBQRllhRmJoTFRwMHZRRmpjSDc1bEFyMXR2WmJZVWFPNFhwVi1oN1kxNGJHbUs2LVFnMk43WmxtR2pSNlktcmg5U1Y2YW5VMTY2SzNkRXFGUUViV281SHZaSmg3ekhkbFRlelVjNFdJUGUyTlFnYTBfOA?oc=5)）
+6. **伊朗因能源危机下令政府停摆**：在美国制裁收紧及冬季能源短缺加剧的背景下，伊朗政府下令从周二起停止办公以节约能源。这一举措凸显了该国目前面临严峻的天然气危机，学校亦因此停摆。（[CBS News](https://news.google.com/rss/articles/CBMihgFBVV95cUxNaWQzYlViS2FELUZ4WkpGZ3lkaXI0QndDSXRJVlFYbFRYdjFmVWpCR0x4dXZ1M1hqM2tTLWFXMTBTZDZ6SkVJM0hiOE1IeVY3TmVBUHZTV1Z2M0wwUjVQRHJSeU1IdElDVVZHOWZ3dGVjTkZwMUdUa21ELXdnai1hTlhMTTFLUQ?oc=5)）
 
-6. **波兰指控俄罗斯资助少年破坏纪念碑，涂鸦煽动反俄情绪**：波兰官方称，俄罗斯支付款项给青少年，指示其在战争纪念碑上涂抹煽动性涂鸦。此举被视为俄罗斯对欧盟和北约成员国实施“混合战争”的一部分，旨在通过蓄意破坏和干预行动削弱西方对乌克兰的支持。（[The New York Times](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSTM0TlhmeGxodFk1UTFFY0Ryd0RBTmlETGlndmsyNGw0bWpfV0EwcVlEZUFqZXlQbGxXMElYZkZyOWRLd3JuTlo4VEJTNXRzZFJKRnNrNG1MX2pady1QX0g4YkdGMGR3VUc5Yk1oZFN6NnpXZkdIZWlmbU5ibjhlaHJDS2VOUnBrLVBj?oc=5)）
+7. **巴基斯坦称四名国民在伊朗丧生**：路透社报道，巴基斯坦政府确认有四名巴基斯坦公民在伊朗东南部锡斯坦-俾路支斯坦省遭遇袭击身亡。这一事件可能进一步加剧地区紧张局势。（[Reuters](https://news.google.com/rss/articles/CBMimwFBVV95cUxOejJiM2ZJREVSaUJJN3FPZFlwVW5qLTREMWJTTTZqRlM1Si1kSXNFYmJLLUlkSVlFVG00c2NvQ0JHM19JNGZWTlA3Vk5BWVNLYzM2c0hTdnhHNVNUeVY4QjZGQWY2LTRRTnJrU1llUF9WMjRKclhHbEdMSlFjUjhqdkRaX25HQ2xTZlhiS3VDQUo1UHBEc0VyakRWZw?oc=5)）
 
-7. **孟加拉安全部队与哈西纳支持者发生冲突，5人死亡**：孟加拉国安全部队与前总理谢赫·哈西纳的支持者发生冲突，导致5人死亡、数十人受伤。这一事件加剧了该国政治紧张局势，此前该国因哈西纳下台后的权力真空已多次爆发暴力。（[AP News](https://news.google.com/rss/articles/CBMimwFBVV95cUxQTzl1ODhIVTh1cE9aMW5QbmxseWpKM3pMZE4tcU9rUVhHWnkxbDh2ZkhsaWVrcG1semJyQWNpRmo3MF9MOGEtLWR2dFVNN2NXaGF5dURqLUd3SjRDb0htdUV2Sk5FTDJyZnEtX2UzSGhLQnA5RWUyeXQ3S0xPa2ktWTFMVmFJUUJrVHVodEkzQmswd3J0NUNLNEZnQQ?oc=5)）
+8. **塞尔维亚寻求国际协助调查工厂爆炸**：在美方情报部门指控俄罗斯特工涉嫌幕后策划塞尔维亚巴里奇炸药工厂爆炸案后，塞尔维亚代总统表示将邀请国际专家介入调查，以查明真相。（[CNN](https://news.google.com/rss/articles/CBMijAFBVV95cUxOTHFYc3I3dkl4VlFGVENFZGpkVE1jdnRPd2pJa3FFRFc5NEFRVmg0T0Mtc2dMVmdmbUFTbDVMZHhnX1JENUFuNFVCM3FWOUktR2h6Qkx0dkRLVWNmdW9QR29iSUxxamNrQlhJaDhiVFJCcnJZRnJuN3BJVjdmT08welNua3cwTU9QcldCZQ?oc=5)）
 
-8. **美国国会通过八年来首项农业法案，更新农民补贴**：美国国会通过八年来首项农业法案，更新了农民补贴制度，并包括一项将SNAP（补充营养援助计划）削减推迟至2030年的条款。该法案对农业产业和食品券政策产生重大影响。（[NPR](https://news.google.com/rss/articles/CBMivwFBVV95cUxNeks2WFA0dHNrZ3RDUFRVdmdLSUVOc3JZOGZlek10QU5lSjEtazZkZ3RrOHhOS09ya0J4WUJ6TzlkUHN2ZDNLM0JRRlptX05yVlJsa0E1MThLQW9kVDVmTDNiVHV0bkRDcXlubmNDdTBRb2I2S3NrRmJ3MnlTYW1KVG1vMEtoRGhtX29mRFlQVkFmcGlHeV9sTE92THRueG1fWXJ1UmhKb2NSMGlCZ0F4SlNzcEwybFMxMENibmgwZw?oc=5)）
+9. **华尔街关注“圣诞拉利”能否重返**：分析人士指出，尽管近期人工智能交易出现波动，市场目光开始聚焦于年底前“圣诞拉利”的潜在机会。Ed Yardeni等分析师坚持对标普500指数的看多目标。（[Yahoo Finance](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQOEhtR0ZSNFVla1Y1RlB6Zkk5cXJVMHBzUDNMNUVfUGhDUTdPZm40YjVicXA0OC12a0xiVzlLRk1VVXZGQkNXRXM2bTNlUVkxdjhkcmlWT2hLQ0tlV3dTNzNhS0pCRFdpZkFjRGRQUW9WTVFRNER0Wi1DUDUxckY3TlRnbHI1ZWtkal9rN0J6TmZnZm0tUlVoU1lhbF94Y2ZBU1AxaXpFeUNfSV9fdS1tVjg0aC1RWC1tRVBxczU3VFlTYU9mRDNKTDdvSXhvTG1hTDlhV3NDQjV1QTNtM0NudFdnOFVnWnJycGJv?oc=5)）
 
-9. **英伟达董事会咨询国家安全官员后批准黄仁勋回归**：英伟达董事会表示，在CEO黄仁勋此前因健康原因离岗后，曾咨询美国国家安全官员，随后批准其回归领导公司。英伟达向国会提供了白宫施压的详细情况，称此举出于国家安全考量。（[Reuters](https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ2J2X3lSUzFUUGRYT1d5U1ZuTGx1YjJEMWJvV3VqNThaYzloZ0pEbUVUV2dndDdodUVqQnlRZXJhTzB1TWZuTnU0bTg3ZWlKZVBmTzRlUzE5c1l4dXFLWHJ2cmh4ZDdDSktWR0dFMVFCeHpVN3NHMmM4TVluVzA4QnMtSC1MUjJhUVFJdEo3WWM3bnZGY1NGUDNrTUUwWll3WjF5WWJab0w2bWJDX2VRYzVWQXg5VU84VDdqUFJpNA?oc=5)）
+10. **SpaceX星舰第16次飞行直播更新**：SpaceX正准备进行星舰第16次飞行，并寻求完全火箭回收的机会。此次任务将关注天气状况以及马斯克团队在可重复使用火箭技术上的最新进展。（[Space](https://news.google.com/rss/articles/CBMixAFBVV95cUxQRXl1LTNieGp4Q1NHR1JzZDgyclF4YmJYajcybU1FcVA4bVU5Zkc1S0ZGWVVrdTBLQi1JVXYxMVRIc2F2ckkwZC1kQWdJTl9aaGotQVRiV21LT2ExaWF4ZWRCN2o1MFNUcnZQVmstY1VFajBFbzhOenIzX0QyRDUyNkduRWtIdzR3WFpjTGotVGMzOU1HRkFNdlhsLXk0REFYLVFDNEF2NlNzc3luWGZacDFrd2x6MzQyUEgzVDBrVnVMeXZj?oc=5)）
 
 **📌 联合早报**
 
-10. **中国高校开放合规访问谷歌等网站，需实名登记**：中国正在全国高校快速推广允许师生合规访问谷歌学术、维基百科等此前被封网站的服务，使用需实名登记并下载特定软件，以解决学术界信息获取障碍，官方在开放与管制间寻求平衡。（[联合早报](https://www.zaobao.com.sg/news/china/story20261219-10179655)）
+11. **戴庆成：香港特首年底述职的看点**：香港特首李家超将于12月20日至22日赴京述职。今年的行程安排比通常时间更晚，部分原因在于中国领导人需先行出席G20峰会并与美国总统会面，凸显了当前复杂的外交背景。（[联合早报](https://www.zaobao.com.sg/news/china/story20261221-10182400)）
 
-11. **中国延长对美韩欧进口合成橡胶征收反倾销税五年**：中国商务部裁定，若终止反倾销措施，来自美韩欧的三元乙丙橡胶倾销可能继续发生并损害国内产业，建议继续实施反倾销措施。自12月20日起，对相关进口产品继续征收反倾销税，税率与2020年裁决一致。（[联合早报](https://www.zaobao.com.sg/news/china/story20261219-10179649)）
+12. **中国多地掀干部送外卖风潮**：中国多地官员通过“体验式调研”亲自送外卖，旨在了解行业实况。此举虽有肯定，但也引发外界对是否流于形式的质疑，关键在于能否建立常态化反馈机制。（[联合早报](https://www.zaobao.com.sg/news/china/story20261220-10182603)）
 
-12. **中国12年来首次不派部长级官员参加中日韩环境部长会议**：日本环境部长透露，中国将派司级官员而非部长级官员出席在横滨举行的中日韩环境部长会议，这是2014年以来首次。中方未说明缺席理由，外界猜测或与近期外交关系有关。（[联合早报](https://www.zaobao.com.sg/news/china/story20261219-10178462)）
+13. **中国国家文物局原副局长胡冰被查**：已卸任四年的胡冰因涉嫌严重违纪违法接受调查。国家文物局党组要求深刻汲取教训，进一步规范权力行使，体现了持续反腐的强硬立场。（[联合早报](https://www.zaobao.com.sg/news/china/story20261220-10182748)）
 
-13. **韩国对华半导体出口额近10年激增逾六成，输华结构转向高科技**：韩国官方报告显示，2015年至2025年，韩国对华半导体出口额从626.6亿美元激增至1004.8亿美元，增幅达60.4%，而总出口额仅增长7.7%，显示韩国输华重点正转向高新产业核心零部件。（[联合早报](https://www.zaobao.com.sg/news/china/story20261219-10179007)）
+14. **日媒：日本请求高市G20座位靠近习近平**：在中日关系紧张背景下，日本政府被报曾请求东道国将高市早苗安排在习近平座位旁，意在为两人创造交谈机会。高市曾在峰会期间主动向习近平致意。（[联合早报](https://www.zaobao.com.sg/news/china/story20261220-10182490)）
 
-14. **巴西计划明年在中国发行更多人民币熊猫债，扩大全球影响力**：巴西政府计划2027年重返中国债券市场发行人民币熊猫债，并提高美元、欧元债发行频率。巴西国库署称目标是每年到中国债市融资，预计2027年国际发债总额约150亿美元。（[联合早报](https://www.zaobao.com.sg/news/china/story20261219-10178878)）
+15. **日本关西商界时隔两年抵华访问**：日本关西经济团约80人代表团访华，重申“政经分离”立场，希望推动中日经贸交流。代表团正寻求与中国政府高层会面。（[联合早报](https://www.zaobao.com.sg/news/china/story20261220-10182432)）
 
-15. **台陆委会报告指澳门国安案引发言论自由担忧，澳门批造谣抹黑**：台湾陆委会发布澳门回归27周年报告，指前立法会议员区锦新因国安案被刑引发担忧，并提到澳门博彩收入走跌。澳门官方回应指相关言论是干预司法、造谣抹黑。（[联合早报](https://www.zaobao.com.sg/news/china/story20261219-10178643)）
+16. **蒋万安第二任期台北市府团队出炉**：连任台北市长后，蒋万安敲定第二任期内阁，延揽三名民众党背景人士出任局处首长，以维持跨党派合作的政治生态。（[联合早报](https://www.zaobao.com.sg/news/china/story20261220-10181923)）
 
-16. **台经济部：部分美出口管制清单实体已被地检署起诉**：美国商务部将10家台湾企业及两人列入出口管制清单，台经济部回应称部分实体已因相关案件被起诉，未来将持续与美方合作打击违规转运行为。（[联合早报](https://www.zaobao.com.sg/news/china/story20261219-10179068)）
+17. **中国社科院副院长预计明年经济增速**：李雪松在基准情形下预计中国明年GDP增长4.5%至4.6%；在乐观情形下，若出口与政策落实超预期，增速有望达到4.8%。（[联合早报](https://www.zaobao.com.sg/news/china/story20261220-10182255)）
 
-17. **台民众党秘书长周榆修任新北副市长，蓝白合作成焦点**：新北市长当选人李四川延揽现任台民众党秘书长周榆修出任副市长，体现跨党派用人原则，此举被视为为2028年蓝白合选战铺垫，引发外界对台湾政党结盟前景的关注。（[联合早报](https://www.zaobao.com.sg/news/china/story20261219-10179905)）
+18. **南京甜品店借公祭日营销被罚**：江苏南京一餐饮店在社交媒体发布“1937年的南京没有甜品店”广告，被认定借国家公祭日进行商业营销，最终被处以1万元罚款。（[联合早报](https://www.zaobao.com.sg/news/china/story20261220-10181421)）
 
-18. **王毅呼吁共筑AI安全技术护栏，避免无节制发展**：中国外交部长王毅在上海出席世界人工智能合作组织理事会会议时称，各国应团结合作拥抱AI机遇并应对风险，落实《全球人工智能治理倡议》，以该组织为平台推动全球AI治理共商共建共享。（[联合早报](https://www.zaobao.com.sg/news/china/story20261219-10179522)）
+19. **日本修订安保三文件引发关注**：日本通过新版安保三文件，防卫开支大幅增加，并考虑引入核动力潜艇。中国专家批评此举意在构建具备先发制人打击能力的军事体系。（[联合早报](https://www.zaobao.com.sg/news/china/story20261220-10181281)）
 
-19. **港青北上就业渐升温，陆港生活开销差异成主因**：联合早报调查发现，越来越多香港青年选择在大陆就业，主要原因包括生活开销较低（尤其住房）以及职业发展机会。受访者称在深圳或广州的租金约为港岛或尖沙咀的三分之一，居住环境更宽敞。（[联合早报](https://www.zaobao.com.sg/news/china/story20261220-10171207)）
+20. **BBNJ协定秘书处选址竞争**：厦门正与“智比组合”（智利与比利时）竞争BBNJ协定秘书处选址。中国特使在沙龙上对比利时的做法提出批评，美国则公开支持智比方案，竞争格局趋于复杂。（[联合早报](https://www.zaobao.com.sg/news/china/story20261220-10103200)）
 
 ---
 
 ## 二、深度观察专栏
 
-### 人工智能冲击全球年轻人就业 马克龙呼吁企业继续招聘年轻人
+### 加澳政府网站均遭网络攻击，大量居民个人信息恐泄露
 
-人工智能（AI）的快速发展正在重塑全球就业市场，法国、中国、美国等多个国家的研究显示，年轻人就业机会呈减少趋势。法国总统马克龙本月在巴黎出席一场人工智能会议时，呼吁企业继续招聘年轻人，以确保未来高级管理人才的培养不受影响。
+加拿大艾伯塔省政府周六（12月19日）宣布，该省政府计算机系统遭到网络攻击，约35万名居民的个人信息可能遭到泄露。与此同时，澳大利亚内政部周日（12月20日）也宣布，正在调查一起针对该部门部分服务的网络攻击事件。这是自本月初以来澳大利亚企业和机构接连遭遇网络攻击的最新一起事件。
 
-Passengers navigate holiday travel on final day of Thanksgiving holiday weekend, in Chicago REUTERS - Kamil Krzaczynski
+资料图片 REUTERS - Dado Ruvic
 
-路透社12月19日报道，随着人工智能逐步取代部分基础性工作，全球多个行业面向年轻人的初级岗位明显减少，而拥有丰富工作经验的专业人员目前受到的冲击相对有限。
+加拿大艾伯塔省政府在其官方网站发布声明称：“发生了一起网络安全事件：有人未经授权访问政府系统，并在网上公布了相关信息。”省政府表示，约35万人可能受到此次事件影响，但这一数字仍在核实中。可能泄露的数据包括姓名、出生日期、住址、艾伯塔省医疗保险号码以及社会保险号码。
 
-法国央行今年10月公布的研究结果显示，在容易受到人工智能影响的职业领域，法国21岁至29岁年轻人的招聘人数较2022年11月下降约28%。中国、英国和瑞士的相关研究也发现了类似趋势。
+艾伯塔省周三晚间曾表示，省政府正在调查一起涉及该省计算机系统的安全事件，并采取应对措施。本月早些时候，加拿大总理卡尼呼吁成立一个新的全球性机构，协调应对网络攻击。此前，加拿大外交部负责武器出口许可证管理的登记系统曾遭到重大网络攻击。为防范这起借助人工智能（AI）实施的网络攻击，加拿大联邦政府被迫暂时暂停部分政府在线服务。
 
-美国斯坦福大学研究人员对2022年11月聊天机器人ChatGPT问世至2026年6月期间的就业市场变化进行了分析。研究发现，会计、软件开发等易受人工智能冲击的职业中，年轻人的实际就业人数比按照建筑、美发等受人工智能影响较小行业的就业增长趋势推算的水平低19%。
+据本台驻加拿大特约记者温晓平周四发来的报道，加拿大联邦政府本周已向国民发出警告，点名中国与俄罗斯已具备能力，并准备好在未来冲突中发动网络攻击，官方同步发出应变指引，建议民众储存应急现金与基本物资。
 
-韩国央行的报告也显示，2022年6月至2026年6月，韩国年轻人的就业岗位减少28.5万个，几乎全部集中在容易被人工智能取代的职业领域。
+和加拿大发生的网络攻击事件不同，澳大利亚这起网络攻击是直接针对内政部。事件发生后，澳大利亚内政部表示：“内政部正在应对一起网络安全事件，该事件影响了少数非关键性在线服务。”但该部门并未具体说明哪些面向公众的服务受到影响。内政部在声明中补充说：“作为预防措施，内政部已暂时关闭部分在线接口和门户网站，相关调查仍在进行中。”澳大利亚内政部负责广泛事务，包括边境安全、签证及入籍申请，以及国家网络安全政策等。
 
-在印度，过去数十年一直是大学毕业生跻身中产阶层重要途径的信息技术行业，如今也面临招聘规模大幅缩减的问题。路透社对印度6所大学的调查显示，今年该行业在部分高校的招聘人数减少10%至20%，个别地区降幅高达50%。
+事实上，自11月30日以来，澳大利亚已有超过50家企业和机构遭到网络攻击。其中包括澳大利亚最大连锁超市伍尔沃斯（Woolworths），此次攻击导致该公司在圣诞节前夕陷入严重混乱，并造成了约1.8亿澳元（约合1.08亿欧元）的营业收入损失。这类事件11月初也在欧洲多国频发发生过，造成数百万欧元的经济损失，甚至不仅是超市，法国多家血液储存机构也遭到网络攻击。黑客试图将储存设备的温度调高至极端水平，不过，在造成任何血液制品或样本损失之前，攻击就已被及时阻止。
 
-研究人员指出，尽管现有数据尚不足以证明人工智能是导致年轻人就业机会减少的直接原因，但这一趋势在多个国家同时出现，且就业岗位的减少主要集中在初级职位，表明人工智能可能发挥了重要作用。
+本月早些时候，澳大利亚内政部长托尼·伯克（Tony Burke）曾指出，全球网络攻击事件有所增加，而人工智能（AI）的发展使此类攻击更容易实施。
 
-目前，已有多家科技企业因人工智能的应用而调整招聘政策。美国软件巨头赛富时（Salesforce）已暂停招聘新的工程师，电子商务平台Shopify则要求员工在申请增加人手时，必须证明相关工作无法由人工智能完成。
-
-人工智能目前主要取代的是基础编程、会议记录等脑力劳动，而这些工作恰恰是法律、金融和软件开发等专业领域初级岗位的重要组成部分。相比之下，涉及团队管理和客户关系的资深岗位受到的影响较小。
-
-对于人工智能是否会导致长期、大规模失业，经济学界仍存在分歧。部分经济学家认为，技术进步在淘汰部分工作岗位的同时，也将创造新的就业机会。但一些科技界人士警告，人工智能可能从根本上改变人类劳动的必要性。
-
-美国哈佛大学经济学教授贾森·弗曼指出，如果年轻人的就业机会持续减少，各国政府可能需要考虑通过税收优惠和补贴等措施促进年轻人就业，同时加强职业技能培训。
-
-（[法广中文](https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261219-%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%86%B2%E5%87%BB%E5%85%A8%E7%90%83%E5%B9%B4%E8%BD%BB%E4%BA%BA%E5%B0%B1%E4%B8%9A-%E9%A9%AC%E5%85%8B%E9%BE%99%E5%91%BC%E5%90%81%E4%BC%81%E4%B8%9A%E7%BB%A7%E7%BB%AD%E6%8B%9B%E8%81%98%E5%B9%B4%E8%BD%BB%E4%BA%BA)）
+（[法广中文](https://www.rfi.fr/cn/%E7%A7%91%E6%8A%80%E4%B8%8E%E6%96%87%E5%8C%96/20261220-%E5%8A%A0%E6%BE%B3%E6%94%BF%E5%BA%9C%E7%BD%91%E7%AB%99%E9%81%AD%E7%BD%91%E7%BB%9C%E6%94%BB%E5%87%BB%EF%BC%8C%E5%A4%A7%E9%87%8F%E5%B1%85%E6%B0%91%E4%B8%AA%E4%BA%BA%E4%BF%A1%E6%81%AF%E6%81%90%E6%B3%84%E9%9C%B2)）
