@@ -33,12 +33,15 @@ Cloudflare qdii-dispatch → workflow_dispatch
 |--------|------|----------|---------|
 | ① 主模型 | **Agnes agnes-3.0-flash** (`agnes-3.0-flash`) | `apihub.agnes-ai.com/v1` | `AGNES_API_KEY` |
 | ② 备选 | **Google Gemini 3.5 Flash-Lite** (`gemini-3.5-flash-lite`) | `generativelanguage.googleapis.com/v1beta/openai` | `GEMINI_API_KEY` |
-| ③ 兜底 | **商汤 SenseNova DeepSeek-V4.1-Flash** (`deepseek-flash`) | `token.sensenova.cn/v1` | `SENSENOVA_API_KEY` |
+| ③ 兜底 | **商汤 SenseNova 6.9 Flash** (`sensenova-6.9-flash`) | `token.sensenova.cn/v1` | `SENSENOVA_API_KEY` |
 
 - 三个模型依次尝试，前一个失败（异常或输出 <500 字符判为近空）自动切换到下一个
 - 失败时自动重试（指数退避）；**但 403/404/410 属永久性错误，不重试、立即切换下一模型**
 - 商汤后端带 `reasoning_effort=low` 轻思考（实测 12s→2.6s 且 content 稳定非空）
 
+> **⚠️ 2026-12-25 商汤模型换为 SenseNova 6.9 Flash**：③ 兜底由 `deepseek-flash`（DeepSeek-V4.1-Flash）换为同平台 `sensenova-6.9-flash`（`SENSENOVA_API_KEY` / `token.sensenova.cn/v1` 均不变、`reasoning_effort=low` 兼容；douban-tracker 2026-12-23 已先行切换）。
+> ⚠️ **name 改时必须同步三处**：`call_llm.py::LLM_CONFIGS`、`md_to_script.py::_SCRIPT_ORDER`、`call_llm.py::_REASONING_EFFORT_BACKENDS`。
+>
 > **⚠️ 2026-11-25 Agnes 2.5 → 3.0 + 层级重排（① Agnes ② Gemini ③ 商汤）**：Agnes 官方公告 `agnes-2.5-flash` 于 **2026-11-30 下线**，默认对话模型切为 `agnes-3.0-flash`（512K 上下文 / 最大输出 65,536，当前免费）。
 > 同时把 **Gemini 3.5 Flash-Lite 由 ③ 升为 ②、商汤 V4.1 由 ② 降为 ③**——依据是 74K 字符量级实测中Gemini 3.5 Flash-Lite **6/6 通过（14.5–24.1s）**，而商汤免费档全局限流偏紧（douban-tracker 2026-10-20 实测 **8 次仅 1 次 200**，余为 429 RPM/TPM/rps exhausted），更适合做末位兜底。
 > 同步范围：`call_llm.py`（`LLM_CONFIGS` 顺序 + `_THINKING_OFF_BACKENDS` 启用）、`md_to_script.py`（`_SCRIPT_ORDER`）、本文件。
@@ -50,7 +53,7 @@ Cloudflare qdii-dispatch → workflow_dispatch
 >
 > **⚠️ 架构提示**：三层跨 2 个平台（Agnes/新加坡 → Google/美国 → 商汤/国内）。移除 3.8 后 `GEMINI_API_KEY` **已被 Gemini 3.5 Flash-Lite 独占**，不再有「两层共用同一配额池」的连废风险。
 >
-> **Agnes 3.0 能力规格**：上下文 512K、最大输出 65,536 tokens，当前免费（输入/输出均 $0）。`_call_llm` 响应字段兼容 `content or reasoning_content or reasoning`（商汤 DeepSeek 系——现 `deepseek-flash`——的 content 常为空、答案在 `reasoning_content`，缺兼容时该层会静默失效）。
+> **Agnes 3.0 能力规格**：上下文 512K、最大输出 65,536 tokens，当前免费（输入/输出均 $0）。`_call_llm` 响应字段兼容 `content or reasoning_content or reasoning`（商汤 SenseNova 6.9 Flash——`sensenova-6.9-flash`——的 content 常为空、答案在 `reasoning_content`，缺兼容时该层会静默失效）。
 >
 > **⚠️ 推理模型避坑（2026-11-25 起改为「关思考」而非「换非推理档」）**：`agnes-3.0-flash` 是推理模型，2026-09-19 曾在**未关思考**下实测长日报（74K 字符）单次生成 **90s 超时** → 当时直接回退 `agnes-2.5-flash`。但 2.5 将于 **2026-11-30 下线**，无法再靠回退，故改用官方 chat template 的 `chat_template_kwargs={"enable_thinking": false}` 关闭内部思考（`_THINKING_OFF_BACKENDS` 已启用该后端），把耗时压回非推理档。
 > **若首轮 CI 仍见 90s 超时** → 说明该参数在 `apihub` 端点未生效，应急处理：把 `config` 里的 `model` 临时改回 `agnes-2.5-flash`（11-30 前仍可用），主力交给 ② Gemini 3.5 Flash-Lite，同时向 Agnes 反馈。
@@ -209,7 +212,7 @@ Cloudflare qdii-dispatch → workflow_dispatch
 |--------|------|
 | `AGNES_API_KEY` | Agnes API Key（免费）；日报+广播稿主选 **Agnes agnes-3.0-flash**（`apihub.agnes-ai.com/v1`）；旧 2.5 于 2026-11-30 下线 |
 | `GEMINI_API_KEY` | Google AI Studio API Key（免费层）；**日报+广播稿第 ② 层 Gemini 3.5 Flash-Lite 独占本 key**（`generativelanguage.googleapis.com/v1beta/openai`），在 AI Studio → API Keys 生成。2026-11-15 移除 Gemini 3.8 Flash 后不再与其他层共用配额池 |
-| `SENSENOVA_API_KEY` | 商汤日日新 API Key；日报+广播稿**末位兜底** **DeepSeek-V4.1-Flash**（`deepseek-flash`，`token.sensenova.cn/v1`）；旧 ID `deepseek-v4-flash` 于 2026-11-24 下线 |
+| `SENSENOVA_API_KEY` | 商汤 API Key；日报+广播稿**末位兜底** **SenseNova 6.9 Flash**（`sensenova-6.9-flash`，`token.sensenova.cn/v1`）；2026-12-25 由 `deepseek-flash` 换为同平台新模型 |
 | ~~`NVIDIA_API_KEY`~~ | **已弃用**：本模型链不含 NVIDIA 模型，不再使用该 Secret（可自行删除） |
 
 > **⚠️ 新增 Secret 后必须回 workflow 注入（否则静默失效）**：仅在 Settings → Secrets and variables → Actions 添加 Secret 是**不够的**——Secret 必须在 `.github/workflows/daily-scheduled.yml` 中需要该 Key 的 step（「调用 LLM 生成日报」「转换日报为广播稿」）的 `env:` 段显式注入才会成为容器内环境变量：
@@ -233,12 +236,12 @@ Cloudflare qdii-dispatch → workflow_dispatch
 |--------|------|------|------|
 | ① 主用 | Agnes agnes-3.0-flash | `AGNES_API_KEY` | 默认主模型 |
 | ② 备选 | Google Gemini 3.5 Flash-Lite | `GEMINI_API_KEY` | 主模型异常或近空（<500字符）即切换 |
-| ③ 兜底 | 商汤 SenseNova DeepSeek-V4.1-Flash | `SENSENOVA_API_KEY` | 前序模型连续报错 2 次（`_call_llm` 内部重试）仍未产出有效内容即切换 |
+| ③ 兜底 | 商汤 SenseNova 6.9 Flash | `SENSENOVA_API_KEY` | 前序模型连续报错 2 次（`_call_llm` 内部重试）仍未产出有效内容即切换 |
 | 末路 | 复制原文 | — | 三模型全失败，直接复制 `report.md` 为 `script.txt`，避免 workflow 中断 |
 
 **MP3 完整性防护**（`md_to_mp3.py`）：Edge TTS 合成后用 `ffprobe` 校验时长（预期 ≈ 广播稿字数 ÷ 4.5 秒；阈值 = max(60s, 预期×0.6)），**疑似截断（时长过短）则删除并自动重试 1 次，仍截断则不部署**，杜绝"部分音频上线"。广播稿 `script.txt` 随报告入库为 `docs/daily-script.txt`，便于核对每日实际播报文本。
 
-> 日报与广播稿模型链相互独立、结构一致：均为 **Agnes 3.0 主 → Gemini 3.5 Flash-Lite 备 → 商汤 SenseNova DeepSeek-V4.1-Flash 兜**（2026-11-25 起；2026-11-15 起为三层）（见 `scripts/call_llm.py` 的 `LLM_CONFIGS` 与 `scripts/md_to_script.py` 的 `_SCRIPT_ORDER`）。
+> 日报与广播稿模型链相互独立、结构一致：均为 **Agnes 3.0 主 → Gemini 3.5 Flash-Lite 备 → 商汤 SenseNova 6.9 Flash 兜**（2026-11-25 起；2026-11-15 起为三层；2026-12-25 商汤换 6.9 Flash）（见 `scripts/call_llm.py` 的 `LLM_CONFIGS` 与 `scripts/md_to_script.py` 的 `_SCRIPT_ORDER`）。
 
 ## 文件结构
 
