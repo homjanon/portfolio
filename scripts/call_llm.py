@@ -1,13 +1,16 @@
 #!/usr/bin/env python3
 """
-调用 LLM 生成日报（三层冗余链，2026-11-15 起）：
-  ① 主模型: Agnes agnes-2.5-flash (AGNES_API_KEY)
-  ② 备选: 商汤 SenseNova DeepSeek-V4.1-Flash (SENSENOVA_API_KEY)
-  ③ 兜底: Google Gemini 3.5 Flash-Lite (GEMINI_API_KEY)
+调用 LLM 生成日报（三层冗余链，2026-11-25 起）：
+  ① 主模型: Agnes agnes-3.0-flash (AGNES_API_KEY)
+  ② 备选: Google Gemini 3.5 Flash-Lite (GEMINI_API_KEY)
+  ③ 兜底: 商汤 SenseNova 6.9 Flash (SENSENOVA_API_KEY)
+
+（2026-12-25：③ 商汤模型由 DeepSeek-V4.1-Flash / deepseek-flash 换为同平台
+  SenseNova 6.9 Flash / sensenova-6.9-flash；douban-tracker 12-23 同款。）
 
 ⚠️ 2026-11-15 移除原第 ② 层 Gemini 3.8 Flash（polo 决定）：最近 6 次 CI 实测调用 5 次、
    成功 0 次（Timeout / HTTP 503），且每次白耗 2 次重试、把导语生成拖后到商汤 —— 直接删层，
-   链路变 3 层。GEMINI_API_KEY 保留（第 ③ 层仍用）。
+   链路变 3 层。GEMINI_API_KEY 保留（现第 ② 层仍用）。
 
 用法: python3 scripts/call_llm.py
   读取 prompt/daily_report_prompt.txt (system) + data_*.json (user)
@@ -51,24 +54,23 @@ LLM_CONFIGS = [
         "model": "gemini-3.5-flash-lite",
     },
     {
-        # ③ 兜底：商汤日日新 DeepSeek-V4.1-Flash（2026-11-25 由 ② 降为 ③）
-        #   2026-11-15 由 deepseek-v4-flash 升级：商汤公告 DeepSeek V4 Flash 于 2026-11-24 下线，
-        #   要求在此之前把 Model ID 换成 `deepseek-flash`（= DeepSeek V4.1 Flash，官方当前仅
-        #   deepseek-flash / deepseek-v4-pro 两个 ID）。
-        # reasoning_effort=low 轻思考：参考 douban-tracker 实测 12s→2.6s 且 content 稳定非空。
-        #   降为兜底的原因：免费档全局限流池偏紧（douban-tracker 2026-10-20 实测 8 次仅 1 次 200，
-        #   余为 429 RPM/TPM/rps exhausted），不适合承接每一轮的主力请求；作末位兜底仍可用。
+        # ③ 兜底：商汤 SenseNova 6.9 Flash（2026-12-25 由 DeepSeek-V4.1-Flash 换为同平台新模型）
+        #   2026-12-25：`deepseek-flash` → `sensenova-6.9-flash`（同平台 / 同 SENSENOVA_API_KEY /
+        #   同端点，reasoning_effort=low 兼容；douban-tracker 2026-12-23 已先行切换）。
+        #   沿革：2026-11-15 deepseek-v4-flash → deepseek-flash；2026-11-25 由 ② 降为 ③。
+        # reasoning_effort=low 轻思考：实测 content 稳定非空。
+        #   降为兜底的原因不变：免费档限流偏紧，不适合承接每一轮主力请求；作末位兜底仍可用。
         # ⚠️ name 变更必须同步 md_to_script.py 的 _SCRIPT_ORDER 与 _REASONING_EFFORT_BACKENDS
-        "name": "SenseNova DeepSeek-V4.1-Flash",
+        "name": "SenseNova 6.9 Flash",
         "api_url": "https://token.sensenova.cn/v1/chat/completions",
         "api_key_env": "SENSENOVA_API_KEY",
-        "model": "deepseek-flash",
+        "model": "sensenova-6.9-flash",
     },
 ]
 
 # 已知支持 reasoning_effort 的后端（轻思考：大幅降延迟，且避免长思考导致 content 为空）
 # 用白名单而非写死在函数里：将来增删模型只改此处，函数体不动
-_REASONING_EFFORT_BACKENDS = {"SenseNova DeepSeek-V4.1-Flash"}
+_REASONING_EFFORT_BACKENDS = {"SenseNova 6.9 Flash"}
 # 推理模型白名单：这些模型需关闭内部思考（chat_template_kwargs.enable_thinking=false），
 # 否则先消费 output tokens 挤空可见输出、且长输入下耗时不可控。
 # 2026-11-25 起启用：Agnes 3.0 Flash 是推理模型（2.5 于 11-30 下线必须升级），
@@ -162,7 +164,7 @@ def _call_llm(api_url, api_key, model, system, user, timeout=90, extra_headers=N
         else:
             # ---- 请求已返回，以下分支互斥且不使用任何「可能被异常捕获顺序影响」的控制流 ----
             if resp.status_code == 200:
-                # 字段兼容（2026-09-12）：部分平台（如商汤 DeepSeek 系，现 model=deepseek-flash）
+                # 字段兼容（2026-09-12）：部分平台（如商汤 SenseNova 6.9 Flash，现 model=sensenova-6.9-flash）
                 # 把答案放在 reasoning_content / reasoning，content 可能为空字符串 → 依次回退，
                 # 避免「HTTP 200 但内容为空」被上层误判为「输出过短」而白丢一层兜底
                 _msg = resp.json()["choices"][0].get("message") or {}
