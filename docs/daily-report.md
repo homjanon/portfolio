@@ -1,204 +1,97 @@
-# 2026年12月26日 星期六 全球金融资讯日报
+# 2026年12月27日 星期日 全球金融资讯日报
 
-查询时间（北京时间）：2026年12月26日 06:30
+查询时间（北京时间）：2026年12月27日 06:30
 
-**今日定性导语**：A股市场12月25日震荡收跌，其中上证指数收报3557.74点（**↓0.72%**）、科创50收报1234.62点（**↓2.25%**）、创业板指收报2189.33点（**↓2.18%**），呈现全面调整态势。与此同时，大宗商品涨跌互现，COMEX黄金收报3653.849（**↑0.97%**），WTI原油收报80.599（**↓0.85%**）。中美利差倒挂明显，美国10Y国债收益率高达**5.04%**，中国10Y仅**1.5497%**，美元兑离岸人民币维持在**6.68**附近。跨境投资方面，场内QDII溢价普遍偏高，纳指科技ETF景顺溢价率高达**40.56%**，且场外申购额度整体收紧。政策与宏观层面，浙江宣传指出完善稳市机制并非为投资者收益兜底，同时相关企业在AI算力与模型训练领域取得进展。
-
----
-
-## 一、市场全景
-
-### A股收盘（12月25日）
-
-| 指数 | 最新价 | 涨跌幅 |
-|------|--------|--------|
-| 上证指数 | 3557.74 | **↓0.72%** |
-| 深证成指 | 10310.05 | **↓1.60%** |
-| 沪深300 | 3902.84 | **↓0.68%** |
-| 科创50 | 1234.62 | **↓2.25%** |
-| 创业板指 | 2189.33 | **↓2.18%** |
-
-A股12月25日震荡收跌，科创50和创业板指跌幅居前。富时A50期指夜盘收涨0.06%，报12691点，显示市场情绪略有企稳。京冀首条跨省域地铁22号线正式通车，苏州前11个月进出口增速远超全国平均，宏观基本面保持韧性。
-
-### 港台市场（12月24日）
-
-| 指数 | 最新价 | 涨跌幅 |
-|------|--------|--------|
-| 恒生指数 | 数据暂不可得 | 数据暂不可得 |
-| 恒生国企指数 | 数据暂不可得 | 数据暂不可得 |
-| 恒生科技指数 | 数据暂不可得 | 数据暂不可得 |
-| 台湾加权指数 | 数据暂不可得 | 数据暂不可得 |
-
-`data_market_hk.json` 文件缺失，港台市场结构化数据暂不可得。
-
-### 全球其他市场（12月25日）
-
-| 指数 | 代码 | 最新价 | 涨跌幅 |
-|------|------|--------|--------|
-| 日经225 | N225 | 数据暂不可得 | 数据暂不可得 |
-| 韩国KOSPI | KOSPI | 数据暂不可得 | 数据暂不可得 |
-| 新加坡STI | STI | 数据暂不可得 | 数据暂不可得 |
-| 欧洲STOXX 50 | SX5E | 数据暂不可得 | 数据暂不可得 |
-| 德国DAX | GDAXI | 数据暂不可得 | 数据暂不可得 |
-| 英国富时100 | FTSE | 数据暂不可得 | 数据暂不可得 |
-| 法国CAC40 | FCHI | 数据暂不可得 | 数据暂不可得 |
-
-`data_market_global.json` 文件缺失，全球市场结构化数据暂不可得。
-
-### 大宗商品与汇率
-
-| 品种 | 最新价/值 | 涨跌幅 |
-|------|-----------|--------|
-| WTI原油 | 80.599 | **↓0.85%** |
-| COMEX黄金 | 3653.849 | **↑0.97%** |
-| 布伦特原油 | 87.908 | **↓0.61%** |
-| COMEX白银 | 42.830 | **↑2.45%** |
-| 美元/离岸人民币 | 6.6845 | — |
-| 中国10Y国债收益率 | 1.5497 | — |
-| 美国10Y国债收益率 | 5.04 | — |
-
-夜盘主力合约显示沪金涨0.45%报788元/克，沪银涨1.42%报10281元/千克，SC原油涨1.06%报573元/桶。中美利差倒挂明显，美国10Y收益率高达5.04%，而中国10Y仅1.5497%，汇率端美元兑离岸人民币维持在6.68附近。
+**今日定性导语**：俄罗斯在圣诞节停火结束后对乌克兰基辅等地发射导弹造成大面积断水断电，同时俄军机涉嫌侵犯芬兰领空并遭芬兰空军击落疑似俄制巡航导弹引发北约盟友强烈谴责。美国参众两院通过出口管制法案且特朗普表示将签署限制先进AI芯片出口，中国对此发出反制警告称将导致供应链和经济陷入混乱。中东地区局势持续紧张，胡塞武装拦截导弹残骸致利雅得两名女性死亡，伊拉克部署安保部队防范美使馆遭袭。国内方面，中央纪委部署元旦春节正风肃纪严查违规违纪，北京地铁22号线正式开通试运营。
 
 ---
 
-## 二、行业洞察
-
-### 全球 Top20
+## 一、全球 Top20
 
 **📌 谷歌精选**
 
-1. **芬兰击落疑似俄罗斯巡航导弹**：芬兰国防部称击落的物体很可能是一枚侵犯其领空的俄罗斯巡航导弹，此前通报有俄军机涉嫌在波罗的海侵犯芬领空，事件引发北约东翼安全关注。（[Reuters](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5)）
+1. **美国军舰现身古巴附近海域 特朗普最新威胁引发关注**：在美国总统特朗普最新发出威胁后，一艘美国军舰被发现在古巴附近海域活动，引发外界对潜在军事行动的高度关注。多家媒体跟进报道此事，并讨论特朗普是否可能采取行动。（[Al Jazeera](https://news.google.com/rss/articles/CBMitAFBVV95cUxPcUNiUkE4NVRVZXpHaXlHM204bGZ3SlFydlZ4Uld3eTF4elIwVUNMQnh4aW9QUVVZWXpZLWpTcmNjNXZnN0JFOXFNNzVSbTNZREI5V2ZSbFlCS2t0WEZUaVl4aVZpdTF0bTJaOVB2dTBhekVJajk3Yno0NW94Nnh4S2RhR1ZaeXBvSlE4Y1FxMndWakVNSEVIUExsZTk0dGN3THM0eURfMmhkaHdMaTBkbVM5dy3SAboBQVVfeXFMTl9TaHNHU0tBZjNOSXdRSEt6RFZrMDBISlF0dTBOXzJqb1lkazdFM1lGaFY2SjRFOVBIVEF5TVZnUWFZUG5nQ1ZVdTNwdEtwOTdMSmlEWTNkaDExUTNSTDN6ZkxnYzdfcHRfckJ1R0N5U05pRkVUNC15SzkyUXVJRTNFZzJ5QmloSWJPelhJT0EzdVJWdEgya3R6dXhfT0gtQUJCM0dQb1lkS203SHE3TE5Uejc1Q21sdzR3?oc=5)）
+2. **俄军圣诞节停火刚结束即发射导弹打击基辅**：在美国斡旋下达成的圣诞节短期停火刚结束，俄罗斯便对乌克兰首都基辅和文尼察等地发射导弹，造成基辅大面积断水断电。泽连斯基警告，俄军可能在新年前发动大规模空袭。（[Reuters](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5)）
+3. **特朗普不否决AI芯片法案 中国警告经济将陷入“混乱”**：美国参众两院通过《2026年出口管制现代化法案》后，特朗普表示将签署该限制先进AI芯片出口法案，并拒绝行使否决权。中国方面对此发出反制警告，称若法案落地将导致供应链和经济陷入混乱。（[24/7 Wall St.](https://news.google.com/rss/articles/CBMivgFBVV95cUxPQWRHSmstS045TDR1SU5jSHNDX0NMVE1kLWpia0lmV19yZ0QyMDBTU3pqOURCazBKT3kxZ1VOX19OVHdoZkwzUmdjZzlHNnE4dmJMX2hieGx2UlRuNnlCLXAyeEhpelQ0UVQwamhMYTc0VnlXTXRoZEp5NERWNExtd25jdEwwZmQ0Qk9sNnJDcGFVeTdyZF96ZEROSjJMQld0Z3ZsemJGUEJXZEhXTzJOTVItOGJOd1hfUFh2SHZn?oc=5)）
+4. **沙特阿拉伯称胡塞武装拦截导弹残骸致利雅得两名女性死亡**：沙特阿拉伯证实，一枚被拦截的也门胡塞武装导弹残骸落在利雅得地区，导致两名女性死亡。此次袭击进一步加剧了中东地区紧张局势。（[Reuters](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXJwSWxxSFVQNFc0SjVCa3k4WFNaWlFidGtreXdDYzNyQTlOTS11a1lOUkNESy10T1YySG1PRVNPUXZQa2dPZFFLM0RKdXFIWnhFc0JoR2loMDg5c1RFbkJYeU0xUjZQYkd5bWtrN2NmRUZlSUdTUC1zbU41TDVrd1FQeHp3cHFSNGdSVWkwcHhxeXc4OFFmU2FoZks2RV81RlcxclJrNnJPV2VuVmNLRmpiaGp4bFJueGRxdjdXLURha21lUjJuZA?oc=5)）
+5. **尼日利亚圣诞食品分发活动发生两起踩踏事件 至少41人遇难**：尼日利亚北部地区在圣诞期间连续发生两起严重踩踏事故，其中第二次踩踏发生在圣诞食品分发现场，至少20名妇女在混乱中丧生。两起事件共导致至少41人死亡。（[CBS News](https://news.google.com/rss/articles/CBMimgFBVV95cUxPeUhrUGRaS0tZX19oQ3JuMUdpamNLNEwyWXoyWENRaWYwYjdnUWFabXBvejJFeks0LVNRR0RtT1J5eHBFa0lTUXhONG13QXFtM3E2R0haRVlzU0Mtc214X3c3cTV1RDFyeGtGc2VfVGNNdXVBQ21vX0pwLW45c2x3R3dGbkdRYTJlaDNJaEM5cXIwNF9RckozYkV3?oc=5)）
+6. **以色列袭击加沙地带致至少11名巴勒斯坦人死亡**：以色列军队对加沙地带的袭击造成至少11名巴勒斯坦人死亡，其中包括一名儿童。加沙人道主义局势依然严峻，国际社会持续呼吁停火。（[Al Jazeera](https://news.google.com/rss/articles/CBMirAFBVV95cUxQMjFkVkwzNGRrdW5RaEc2NG9IbEpEcjdBTzhRVE11dkpoRGZ0ZlpsdTdWRnRFZmtiR01TM1FkTHVubTRfWGlfQ1IzNUVxRnFCUWowSlc0MldzaEt2Zmszd2NBSC16WloxMW9GLXpUYWxWTm1uLVpPekRJdFJDb3lCSUNvSVd4eVlzbVhJUS03OEJ1LURHSkR3TWJJNzZYV092aFNGVVluNzlJOEJr0gGyAUFVX3lxTE1ELURpRGJQZjFRLVNwQTF6NVE2LTluNGxrWXNZQVFPXzRFa1Z5Y3VyQndpU0drNlhhdHRaVENhZ25sX1lwY0c2ZUZpVmhNUGstaElneUhiYW03WmM0ZnpmRUFWQWR5ZmpGWXkyOGc5ZjlTSlF5TnJ0UUk3OFBFRkFIXzYwTl9BNTJBWmpNc1hVN3dRR0IzTFBkVHdmUmY3YmhXN1BMZEZpMEZZTTFLd3A3alE?oc=5)）
+7. **数千名以色列民众响应内塔尼亚胡号召举行反政府集会**：数以千计的以色列民众响应总理内塔尼亚胡的号召，在特拉维夫等地举行大规模反政府集会。集会现场出现部分暴力冲突，新领导人警告反对煽动。（[The New York Times](https://news.google.com/rss/articles/CBMilgFBVV95cUxPaTgxWHhjbXBMWHlYM1ZUd21fT3RBZWVoeFdrWXB0Vm82cHVreXluT0puODJkMUdZTFVBMUIwbTVsc1dPTGNCSHNOZTJFWlZPQV9FRVhRVTNsTHlwUE5oY1ZRV2hDLWpOQ0tlZXZZU2Qwc1FhVDBTWUhUaUc0bmpMd3JvUHBkcE5NQkpKNWZkZzM1R3ZIa1E?oc=5)）
 
-2. **冬季风暴致340航班取消**：美国东北部遭遇持续冬季风暴，340个航班取消，数千户家庭断电，恶劣天气影响圣诞假期出行计划，缅因州数万人停电。（[NBC News](https://news.google.com/rss/articles/CBMiowFBVV95cUxQaGRJYUc0dVJFMFJYaWtQV1lGRVU1ckV6a2k4ZThoWVIzQ0hTT3YxMFFrY19CbG44aXpzQjFGbEpYWDRib2tGMzFsYi1FX1NPa25MN1FPVWl3MWR4elJqOUJiUk9pRG55aEkwZDUtQVBOdGE1OEdpaldBUU5ISVpZZUp6R096bkJMNVZ2djhTX2hiLVo4czJ6dEJEUTM0U1UtdGFR?oc=5)）
-
-3. **特朗普未排除对古巴动武**：特朗普拒绝排除对美国军事行动针对古巴的可能性，古巴加强防空演习，局势紧张升级。（[DW.com](https://news.google.com/rss/articles/CBMijwFBVV95cUxOV3kyNEp4SlJ1RHVaaVJEM0JaeWxsMU80VGp1TTBSejhnWm93cEtmakVmTWFBVEV3LTlHbElTNmF1VmNqakp3SWFGRGctOE1senZsOWU5ZnMzTlc1TGZCQ0pVR0QzVWJHSWM0QnVna0VZSjNPdDl0eVB0S1JOUGVDejd1N1NWejQ4QWsxc1lIQdIBjwFBVV95cUxOSkozQ3gteV81eVlYVy1WampMLTNKVS10aWdXQTVJVjdYMS1iM0pDbU5WaFhoZzRwQ0tqczlINHJOM1BZQ19NRlVlbTZ4YjVaT0ZfR291My1zU3hJbTFWLUhkdE9fSHJKalpCY0wxNmNOSlZ5LTY2cloyT2JlTzBKTlZVUjFnSDhCbjFwM3FIZw?oc=5)）
-
-4. **特朗普圣诞声明聚焦犯罪与中期选举**：特朗普发布圣诞信息，强调打击犯罪、移民和中期选举胜利，称“美国再次伟大”。（[The Hill](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM1RnNl9DQkRZeDlCTm9yUkRVWm9ZaDJNUXROeUMxbU8tSEY5NDItdC11Um16ZDBYVFc4TmVQd3ZWTENoQXozMmYyY2RYM1Q2Q2ZsZnhpblN4VzV0RGVLV3p0SDd4SkNKa05Gc0tsX3djVzhOaUNPTi1sa2JuOHNjNXB6MzNQTjJwb0dZ0gGQAUFVX3lxTFB0ZldicEs4XzJndmR3SE5GTkZuSnd6aC10WmVvNnRsYzU3WTFuNkxEc2tXb05PVGhJc2duZ09Mc0dRSm1UWG1xSGZ3cUd1SVFYSjB4OEh5Q0VJeEdpcFZOdTBJRmhiWjRwSHhRTDhfSVVuMWVEY3U5ckNTXzgtdTNKRXpkUnhCUWxEdW9qbURnbA?oc=5)）
-
-5. **教皇呼吁世界在战争与AI时代“唤醒”人性**：新教皇利奥在圣诞致辞中警告人工智能崛起带来的挑战，呼吁重视人类尊严。（[CBS News](https://news.google.com/rss/articles/CBMid0FVX3lxTE5LTUNIMWhHYzMzWlRkcjlsRFJwWENYMkxMbGdrT3hWVS0yZUpfQkZnYUM3bm82QVU2aDBUVG03REJUd2hKdmFRUmoxRWQ1ZEVMSXRJVDJ6dHVtS2I0TFFSTEI1OExtZ0k2UlJtOFpEWjRUSzJvLXY4?oc=5)）
-
-6. **尼日利亚圣诞慈善活动踩踏致19死**：尼日利亚南部一圣诞慈善活动现场发生拥挤踩踏，至少19人死亡。（[AP News](https://news.google.com/rss/articles/CBMimgFBVV95cUxQR1R6WVBpN1Z2a3RUYTdNZEFkZjVMY1BkdHZIdlRKRDJrUk9Ua3JyY1JxSk1UU3h5aklVaFdiR2o5cllJakEwbzA0b2pkUDBKT3IyY3Bib2xqbzl5VlpFc3F0OHdQYzYxc2ZXZ0l6X0pfaHoxUkcybEhvZW1YVEJmMFNCbVZOMUNzbGdwTGlqaVZudW1LaDdmdklB?oc=5)）
-
-7. **查理三世首次从家中发表圣诞致辞**：英王查理三世首次从家中发表圣诞全国讲话，呼吁科技不应凌驾于人性之上。（[NBC News](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNUVlZlVHUVhKaEUyWnJsY09KNl9nMzAtUkl0bmd3RWRRcXlIVFVVc3YzQ21VcWZON1NnZGUxeWgwNEV3Vm1xQ21oakRjLU1udkZkblJFdkV5S0x6X0s5VmdOcHNMZkhLU21DMzFTZlVOdUgyWFo3VXlXMWxoM252RWRScFliamFicU43MF9wVDNCUkYtWXNiMnYyanZDNEJCR1RoVVFSM21GYUFlcmc?oc=5)）
-
-8. **俄乌圣诞停火协议遭违反**：俄乌双方互相指责对方在圣诞停火期间发动无人机袭击，美国军方称未报告重大远程攻击。（[Fox News](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeG1Oa0VFZjZxVElaNmhXa0wxWnZfMHR6Q1FZNzQwWEgxM0VaVjlUMmt1ODVGY2owLWd5NjlsN1d4czdBUC1sWE1RM3JFN01tNmVpSm1RY1ZmakpZSFVoQzFKY28zLWxTcWxYMHZHUHlBNmhwWDRYNTEyeVhMbmJDVmkyd25mZ0dER2pSZG9MSUR3S3B3cENYYjdxZktMMFdJWjhFdmJIaGvSAa4BQVVfeXFMTUFBWmpUZUlRTFNQX2FNUVFHbTNrU0d2U19ubk9CVHBTNkxYVnkzR2NzdG9KOE95VEcxZ2RzM21pa0FoR21vRXJTdzNDekFQdlZxUS1Ka1duQV93aHNvZmdta1hGNC1xdXVSZWczcFZ6QUU4bjNhS0Uzalp0X2d2ZGpFLVJRT043QWFvRzVXQ3hJQXFlOTFVRDg4c0ZCQlV5US14MUNMRlc4aTN4UTRB?oc=5)）
-
-9. **特朗普拟签限制中国AI芯片法案**：特朗普将签署限制中国获取AI芯片的法案，北京威胁报复，称若签署将引发“混乱”。（[Reuters](https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5)）
-
-10. **美股圣诞行情启动**：美股在“圣诞行情”窗口期走高，节日氛围提振市场情绪，投资者对年底上涨保持乐观。（[WSJ](https://news.google.com/rss/articles/CBMikgFBVV95cUxOV2QyUHlIaTRfdUYzNWFSWXEzRXFHZXdaM0I3eXZVMm9wNTFydVhMdWdKb3dKYU9VQjRfLWhzM2dQb3pWUGs0OC1FTGF2S2NxZTl3dFh0OGZuMlJiUzN3aldsVGtreHd5VU1aYWxMeW1vMWROZlMwQmNTSUtvblg5d0RmMWtOTXNJMVdTXzZhQURPUQ?oc=5)）
+8. **伊朗支持民兵威胁袭击美国驻巴格使馆 伊拉克部署安保部队**：在伊朗支持的民兵组织发出威胁，可能袭击美国驻巴格达大使馆后，伊拉克当局迅速部署安全部队加强使馆及周边地区安保。此事引发外界对美伊关系进一步恶化的担忧。（[The Hill](https://news.google.com/rss/articles/CBMijwFBVV95cUxOZVlnbW8tQTE3SjFuTXh3akRsSkZ4eFFDcXhBZnNRcURKMGd2ODdPeWZVd20xRWZRQldqWmg0V3MtMk5HT19sMHlHQ0drYWdVbWgyamoyNDFudno0UVEyR3FYLTlaYlloVEFFS2I2aW4yNjFzVU0ydDIzSjZvWHB5TGJ6UXpOclVtX0lsdEJ2RdIBlAFBVV95cUxPX0Y0Z21SVHh6Yms5cjBJMmd0Y1FhYjdXX2pJV1dja0ZxelNoWGRsWC1rMVNfV05kanJDS1VEQjlKSXFKRUVQZG5TbjFpb3JNVVVlX0tXVjMtQWcwcEhxMVAxMWF2c0V3YUR2UVVLTUdRMDFDVkZpenJ6MWJUbU13UnBsWVhING9Tc0VIZW5pbXF6bjNK?oc=5)）
+9. **AI对编程的冲击：程序员寻找“AI免疫”职业新出路**：随着AI技术对软件开发行业的冲击加深，许多软件工程师开始寻找不受AI替代的新职业方向，甚至转向编程以外的领域。业界对“代码写手”这一职业的未来充满不确定。（[Business Insider](https://news.google.com/rss/articles/CBMijwFBVV95cUxQQUhKSjIwZ19fQnFrWTRPVjd2RzlNV0R1WFMxQVNSQzN6VXV4S2ZFd0lUYmFRRkMtdHhkMU1zYnZaZG85ejd1SkxWYnRoM2s4SXhWR0NndFEtSTFBLW44TXpGVEVVdWhNNTF1TjctQlBsV2RqeVhYMV9EZDlnNk1wU2p3MnJEZFJ3TlE3OC1zbw?oc=5)）
 
 **📌 联合早报**
 
-11. **基隆市两议员退党后当选正副议长**：国民党籍基隆市长谢国樑就职之际，国民党提名的市议会正副议长人选落败，两名退党资深议员在民进党及蓝营议员支持下当选，国民党在基隆市议会席次减至11席与民进党持平。（[联合早报](https://www.zaobao.com.sg/news/china/story20261225-10205093)）
-
-12. **中国办展纪念收复南海诸岛80周年**：中国在海南举办“纪念收复南海诸岛80周年展览”，主展区设在永兴岛，通过历史档案、珍贵影像等形式重申对南海诸岛及海域的主权和管辖权。（[联合早报](https://www.zaobao.com.sg/news/china/story20261225-10204866)）
-
-13. **浙江宣传：完善稳市机制并非为投资者收益兜底**：中共浙江省委宣传部发文指出，股市投资者总数突破2.5亿，完善稳市机制旨在保护民生但并非消除波动或为收益兜底，居民财产性收入占比仅约8%。（[联合早报](https://www.zaobao.com.sg/news/china/story20261225-10204737)）
-
-14. **韩国三养食品首座海外工厂在嘉兴建成**：韩国三养食品投资2072亿韩元在浙江嘉兴建设的首座海外工厂竣工，下月正式投产，预计创造300个以上就业岗位，产品全部供应中国市场。（[联合早报](https://www.zaobao.com.sg/news/china/story20261225-10204760)）
-
-15. **印度放宽中国等邻国赴印投资申报要求**：印度工商部修订指引，无须事先政府批准的投资可免于披露最终所有人和管理控制权归属，并为电子零部件、先进电池等关键领域设定60天审查时限。（[联合早报](https://www.zaobao.com.sg/news/china/story20261225-10205230)）
-
-16. **卢秀燕证实获AIT处长谷立言邀请访美**：刚卸任台中市长的卢秀燕证实收到访美邀请，称卸任后行程待规划，是否访美视情况而定，引发外界对2028年台湾选举的关注。（[联合早报](https://www.zaobao.com.sg/news/china/story20261225-10205267)）
-
-17. **贵州纳雍公安介入调查死猪丢弃路旁事件**：贵州纳雍县通报当地道路下方存在丢弃数头死猪，公安、农业农村、卫生健康等部门联合处置，对丢弃人员依法调查处理。（[联合早报](https://www.zaobao.com.sg/news/china/story20261225-10205042)）
-
-18. **中国多地明确不组织跨年庆祝活动**：广州北京路、福建泉州等地官方通报跨年夜不组织大型群众性活动，公安将视情采取治安管控及临时交通管控措施。（[联合早报](https://www.zaobao.com.sg/news/china/story20261225-10205011)）
-
-19. **下午察：中国槟榔产业监管收紧**：槟榔作为千亿级成瘾性咀嚼品产业，近月面临多地销售限制和龙头企业暂停收购鲜果的监管收紧，行业前景蒙上阴影。（[联合早报](https://www.zaobao.com.sg/news/china/story20261225-10205175)）
-
-20. **梁杰财家属将返华告知其母死讯**：广东厨师梁杰财在新加坡遇害身亡，家属将返回祖籍地恩平市当面告知其75岁母亲，并计划设立“我们都是梁杰财基金会”推动改变。（[联合早报](https://www.zaobao.com.sg/news/china/story20261225-10205277)）
+10. **中国特稿：灰色暗流涌动 看得见与看不见的围台**：过去一年，台方通报大陆军机活动架次同比减少43.3%，但公务船活动增加，反映北京对台施压策略正由军事向“灰色地带”非军事手段转变，持续在两岸之间施加压力。（[联合早报](https://www.zaobao.com.sg/news/china/story20261227-10195320)）
+11. **西安今年两任新市委书记均履新即赴秦岭 提习近平批示和违建风波**：西安今年两度换任市委书记，新书记李九红履新后首次调研即前往秦岭，并提及牢记总书记关于秦岭生态环境保护的指示。（[联合早报](https://www.zaobao.com.sg/news/china/story20261226-10208246)）
+12. **仓颉输入法发明人朱邦复去世 享年89岁**：被誉为“中文电脑之父”的仓颉输入法发明人朱邦复12月25日凌晨去世，享年89岁。（[联合早报](https://www.zaobao.com.sg/news/china/story20261226-10208314)）
+13. **美加码对华AI晶片管制 学者：第三方恐陷两难**：面对美国通过加强出口管制法案，中国官方警告反制，学者分析指出中美博弈升级将令第三方国家与盟友供应链陷入两难，不确定性大增。（[联合早报](https://www.zaobao.com.sg/news/china/story20261226-10208074)）
+14. **燕郊地铁需录人脸实名乘车 官方：将分流进京检查站人流**：北京地铁22号线（红庙—平谷）于12月26日正式开通试运营，河北段燕郊等五站进京需人脸核验，官方称该线路将有效分流进京检查站人流。（[联合早报](https://www.zaobao.com.sg/news/china/story20261226-10208112)）
+15. **北京一官员不收现金收比特币 因受贿洗钱获刑11年**：中国最高法院发布典型案例，北京一名金融官员郝某利用职务便利受贿，将比特币等虚拟货币通过他人账户套现，最终因受贿、洗钱罪被判处11年有期徒刑。（[联合早报](https://www.zaobao.com.sg/news/china/story20261226-10207807)）
+16. **中纪委：严查以拜年名义搞串联 深挖党员干部赌博酒驾**：中央纪委发布通知，要求在2027年元旦春节期间正风肃纪，严查以拜年、走访等名义搞串联、跑官要官，深挖赌博、酒驾醉驾背后的不正之风。（[联合早报](https://www.zaobao.com.sg/news/china/story20261226-10207569)）
+17. **中国多地圣诞元旦活动缩减或取消 有商场提前撤下圣诞树**：圣诞和元旦期间，上海、深圳、石家庄、重庆等地多个商场临时取消或缩减圣诞活动，部分商场在节前撤下圣诞树，跨年庆祝活动亦被取消。（[联合早报](https://www.zaobao.com.sg/news/china/story20261226-10207270)）
+18. **毛泽东诞辰133周年 李敏毛新宇等后人赴纪念堂**：12月26日是毛泽东诞辰133周年纪念日，其长女李敏、嫡孙毛新宇等后人前往北京毛主席纪念堂祭奠缅怀。（[联合早报](https://www.zaobao.com.sg/news/china/story20261226-10207375)）
+19. **河南官方：一小学教师被举报“吃空饷”问题属实**：河南南阳市新野县官方通报，当地一名小学在编教师“吃空饷”问题属实，联合调查组正依规依纪依法处置涉事人员及责任人。（[联合早报](https://www.zaobao.com.sg/news/china/story20261226-10207641)）
 
 ---
 
-### 持仓动态与聚焦
+## 二、深度观察专栏
 
-#### 个人持仓行情快照
+### 俄罗斯军机涉嫌在芬兰湾上空侵犯芬兰领空，芬兰空军击落疑似俄罗斯导弹
 
-| 标的 | 代码 | 市场 | 最新价 | 涨跌幅 |
-|------|------|------|--------|--------|
-| 招商银行A | 600036 | A股 | 44.09 元 | **↑0.66%** |
-| 招商银行H | 03968 | 港股 | 54.00 港元 | **↑0.93%** |
-| 长江电力 | 600900 | A股 | 30.91 元 | **↓0.03%** |
-| 红利低波ETF易方达 | 563020 | A股 | 1.214 元 | **↑0.50%** |
-| QQQM | QQQM | 美股 | 280.38 美元 | **↑0.53%** |
-| SPY | SPY | 美股 | 740.23 美元 | **↑0.79%** |
+芬兰与俄罗斯关系紧张。芬兰国防部在一份声明中表示，周五傍晚，一架俄罗斯军机涉嫌在芬兰湾上空侵犯芬兰领空。另外， 芬兰总统亚历山大·斯图布（Alexander Stubb）周五表示，芬兰空军本周击落的一个物体很可能是一枚携带爆炸物的俄罗斯导弹。
 
-#### 持仓聚焦（未来催化）
+要闻分析 RFI
 
-**半导体/AI芯片｜SpaceX AI训练效率仍有较大提升空间**（格隆汇）
+芬兰总统在新闻发布会上表示，在芬兰中部被击落的那个物体“极有可能是俄罗斯的Kh-101巡航导弹，且内部装有爆炸物”。
 
-**AI算力/光模块｜马斯克：SpaceX仅20天训练3.6万亿参数模型，星链通信优化成关键支撑**（格隆汇）
+他形容此次事件“非常严重且罕见”，但补充道：“我们没有理由认为这是一起针对芬兰的蓄意行为。”
 
-**券商/金融｜上期能源调整国债保证金折扣比率至90%**（财联社）
+法新社报道，芬兰空军司令蒂莫·赫拉宁（Timo Herranen）少将在新闻发布会上透露，在相关物体进入芬兰领空之前，圣彼得堡地区的空中交通管制部门曾向芬兰发出过警告。
 
----
+据芬兰边防警卫队称，此次侵犯领空事件持续了约35分钟。芬兰F/A-18“大黄蜂”战斗机紧急升空进行追踪，并在芬兰中部皮赫蒂普达斯（Pihtipudas）市附近的乡村上空将其击落。
 
-### 估值水位与情绪
+芬兰外交部长埃琳娜·瓦尔托宁（Elina Valtonen）在社交媒体上宣布，她已召见俄罗斯大使，要求“俄罗斯当局就12月23日发生的严重且罕见的侵犯芬兰领空事件作出解释”。
 
-| 指数 | PE(TTM) | PE分位 | PB | PB分位 | 股息率 | 估值结论 |
-|------|---------|--------|-----|--------|--------|---------|
-| 红利低波 | 9.17 | 79.44% | 0.88 | 64.56% | 4.54% | 高估 |
-| 中证红利 | 9.19 | 87.32% | 0.90 | 61.00% | 4.19% | 高估 |
-| 中证白酒 | 24.06 | 31.76% | 4.76 | 12.40% | 3.64% | 中性 |
-| 沪深300 | 13.10 | 56.84% | 1.36 | 27.08% | 2.83% | 中性 |
-| 中证500 | 25.22 | 45.12% | 1.86 | 43.36% | 1.86% | 高估 |
-| 创业板指 | 25.43 | 2.64% | 3.65 | 12.04% | 1.40% | 低估 |
-| 科创50 | 40.52 | 8.79% | 7.04 | 80.12% | 0.18% | 中性 |
-| 恒生科技 | 17.33 | 3.66% | 2.01 | 4.04% | 1.30% | 低估 |
-| 中概互联50 | 13.61 | 1.00% | 1.66 | 0.92% | 1.32% | 低估 |
-| 纳斯达克100 | 28.65 | 38.36% | 8.36 | 61.76% | 0.51% | 高估 |
-| 标普500 | 22.55 | 23.44% | 5.17 | 85.36% | 1.10% | 中性 |
+芬兰总理佩特里·奥尔波（Petteri Orpo）表示：“俄罗斯在乌克兰发动的侵略战争已波及我们的邻近地区，并导致了此类鲁莽而危险的局面。”
 
----
+作为乌克兰的坚定支持者，芬兰与俄罗斯拥有长达1340公里的边界。此前，芬兰曾多次抱怨俄罗斯无人机侵犯其领空，但此前尚未涉及导弹。
 
-### QDII 溢价与申购额度监测
+斯图布表示，他已与其他国家政府取得联系，芬兰边防部门也已与俄罗斯相关部门进行了沟通。
 
-**场内ETF溢价率**
+芬兰的盟友纷纷谴责这一侵犯行为。北约秘书长马克·吕特（Mark Rutte）称这是由俄罗斯对乌克兰发动的战争所引发的“又一起危险事件”。
 
-| ETF | 代码 | 溢价率 | 对比昨日溢价 | 评估 |
-|-----|------|-------|------------|------|
-| 纳指ETF国泰 | 513100 | 20.33% | **↑1.02%** | ⚠️高溢价 |
-| 纳指ETF广发 | 159941 | 20.01% | **↑1.65%** | ⚠️高溢价 |
-| 纳斯达克100ETF招商 | 159659 | 18.22% | **↑0.84%** | △溢价 |
-| 纳指科技ETF景顺 | 159509 | 40.56% | **↑1.32%** | ⚠️高溢价 |
-| 标普500ETF博时 | 513500 | 10.94% | **↑0.51%** | △溢价 |
-| 标普500ETF国泰 | 159612 | 11.62% | **↑1.62%** | △溢价 |
-| 标普500ETF南方 | 513650 | 9.15% | **↑0.45%** | △溢价 |
-| 标普生物科技ETF嘉实 | 159502 | 3.47% | **↓0.19%** | △溢价 |
-| 标普信息科技LOF | 161128 | 8.65% | **↓0.08%** | △溢价 |
-| 道琼斯ETF鹏华 | 513400 | 1.62% | **↑0.16%** | — |
+欧盟外交与安全政策高级代表卡娅·卡拉斯（Kaja Kallas）则谴责了莫斯科的“鲁莽挑衅”。
 
-QDII溢价整体显著偏高，纳指科技ETF景顺溢价率40.56%为最高，多只纳指系ETF溢价超20%，需关注回落风险。
+当法新社（AFP）就此事询问克里姆林宫发言人德米特里·佩斯科夫（Dmitry Peskov）时，他在周四表示，在“进行适当调查”之前，他不会发表评论。
 
-**场外QDII申购额度（纳指100系+标普500系）**
+芬兰的盟友谴责了俄罗斯，指出其针对乌克兰的战争正导致安全事件频发。
 
-| 简称 | 代码 | 最新净值 | 申购状态 | 日累计限额 | 对比昨日限额 |
-|------|------|---------|---------|-----------|------------|
-| 大成等权标普500c | 008401 | 2.7999 | 限大额 | 50元 | — |
-| 大成等权标普500a | 096001 | 2.8186 | 限大额 | 50元 | — |
-| 建信纳指100c | 012752 | 3.1462 | 限大额 | 10元 | — |
-| 南方纳指100a | 016452 | 2.1559 | 限大额 | 10元 | — |
-| 南方纳指100c | 016453 | 2.1456 | 限大额 | 10元 | — |
-| 宝盈纳指100a | 019736 | 1.4074 | 限大额 | 10元 | — |
-| 宝盈纳指100c | 019737 | 1.3965 | 限大额 | 10元 | — |
+法国外交部发言人谴责了俄罗斯的“不负责任行为”，并补充称，法国“决心加大施压，以削弱其战争能力并制止其敌对行动”。
 
-场外QDII额度整体收紧：7只均限大额，最高50元，无不限购。
+欧盟外交与安全政策高级代表卡拉斯（Kallas）表示：“这是莫斯科一系列日益频繁的鲁莽挑衅行为中的最新一起。”
 
-**热门全球QDII关注**
+她称赞了芬兰“迅速而果断的反应”，英国、法国和德国也表达了同样的看法。
 
-| 简称 | 代码 | 最新净值 | 申购状态 | 日累计限额 | 对比昨日限额 |
-|------|------|---------|---------|-----------|------------|
-| 华安法国CAC40 | 021540 | 0.9910 | 限大额 | 100000元 | — |
-| 广发全球精选 | 012277 | 5.1180 | 限大额 | 20000元 | — |
-| 华宝致远 | 008254 | 1.3922 | 限大额 | 5000元 | — |
-| 浦银安盛全球 | 014002 | 2.9383 | 限大额 | 5000元 | — |
-| 建信新兴市场 | 018147 | 1.7430 | 限大额 | 3000元 | — |
-| 华安德国DAX | 015016 | 1.8629 | 限大额 | 1000元 | — |
-| 银华海外数字经济 | 016702 | 1.8114 | 限大额 | 500元 | — |
-| 华夏移动互联 | 002891 | 2.0770 | 限大额 | 100元 | — |
-| 建信富时100 | 008706 | 1.4236 | 暂停申购 | 100元 | — |
-| 国富全球科技互联 | 021842 | 5.6318 | 限大额 | 100元 | — |
-| 汇添富全球移动互联 | 015202 | 4.5560 | 限大额 | 30元 | — |
+英国外交大臣埃德·米利班德（Ed Miliband）在社交平台X上写道：“俄罗斯的鲁莽行径必须停止。我们对芬兰、乌克兰以及所有北约盟友的支持绝不会动摇。”
 
-热门QDII申购偏紧：1只暂停申购（建信富时100）、10只限大额，额度最高10万元（华安法国CAC40）。
+德国外交政策专家约翰·瓦德普尔（Johann Wadephul）在社交媒体上写道，芬兰和北约正保持“高度警惕，随时准备做出回应”。
+
+在俄罗斯入侵乌克兰后，芬兰于2023年加入了北约。今年，已有数架与这场战争有关的无人机误入芬兰领土。
+
+乌克兰外交部长安德里·西比哈（Andriy Sybiha）表示，乌克兰愿分享其“独特的战场经验”，以帮助芬兰加强防空能力。
+
+芬兰本月已宣布将采购一套新的反无人机系统。
+
+芬兰政府本周还宣布，芬兰的防空系统将于2027年初整合至北约的通用作战系统中，这将有助于北约加强对外部威胁的追踪能力。
+
+今年，芬兰已多次经历与这场战争相关的安全警报，其中包括无人机侵犯领空事件。
+
+本月，芬兰情报机构（SUPO）指责俄罗斯特工部门试图“劫持”芬兰负责外交与安全政策的政府官员所使用的Signal即时通讯账号。
+
+11月，一架乌克兰无人机在芬兰湾击中了一艘俄罗斯军舰。芬兰湾是波罗的海最东端的海湾，也是俄罗斯的一条重要海上航道。
+
+同一月份，一艘名为“斯巴达2号”（Sparta II）的俄罗斯货船在海湾地区遭到了乌克兰无人机的袭击；该船当时正处于乌克兰和美国的制裁之下，据信载有军事装备。
+
+（[法广中文](https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90/20261225-%E4%BF%84%E7%BD%97%E6%96%AF%E5%86%9B%E6%9C%BA%E6%B6%89%E5%AB%8C%E5%9C%A8%E8%8A%AC%E5%85%B0%E6%B9%BE%E4%B8%8A%E7%A9%BA%E4%BE%B5%E7%8A%AF%E8%8A%AC%E5%85%B0%E9%A2%86%E7%A9%BA%EF%BC%8C%E8%8A%AC%E5%85%B0%E7%A9%BA%E5%86%9B%E5%87%BB%E8%90%BD%E7%96%91%E4%BC%BC%E4%BF%84%E7%BD%97%E6%96%AF%E5%AF%BC%E5%BC%B9)）
