@@ -826,6 +826,10 @@ def _verify_skeleton(md_file):
     h1 = next((l for l in heads if l.startswith('# ')), '')
     if h1 and '全球金融资讯日报' not in h1:
         drift.append(f'H1 应为「…全球金融资讯日报」，实际「{h1[:42]}」')
+    elif not h1:
+        drift.append('缺少 H1 标题（# …全球金融资讯日报）')
+    if '定性导语' not in text:
+        drift.append('导语行缺失（**今日定性导语**：…）')
     # 联合早报块条数检查：9/24 报告仅 5 条、9/25 仅 2 条（应为 10）。
     #   数据侧日志三天均 OK(24条)→截取 10 条，源正常；系 LLM 借「严格去重」删减，
     #   prompt 已加跨块去重豁免，此处做**输出侧告警**，漂移当天可从 Actions 日志发现。
