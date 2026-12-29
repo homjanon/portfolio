@@ -1,16 +1,24 @@
+# 2026年12月29日 星期二 全球金融资讯日报
+
+查询时间（北京时间）：2026年12月29日 19:18
+
+**今日定性导语**：A股三大指数集体收红（上证指数 **↑0.25%**，深证成指 **↑0.42%**），港股震荡走强，亚股全线走高而美股集体收跌，显示出跨市场的分化行情。政策面上，发改委与财政部发布2027年大规模设备更新和消费品以旧换新政策，配合贷款贴息政策延期至2027年底，持续为国内市场提供资金支持。海外方面，美国对古巴实施军事打击引发地缘政治担忧，压制美股表现，但亚太市场受半导体与AI产业链需求预期提振走强。此外，中国买家大举采购超过**70万吨**美国大豆，中美贸易关系及科技芯片管制等动态持续考验市场。大宗商品方面，国际油价与白银震荡上行，人民币保持强势，场内QDII整体延续偏高溢价。
+
+---
+
 ## 一、市场全景
 
-### A股收盘（12月28日）
+### A股收盘（12月29日）
 
 | 指数 | 最新价 | 涨跌幅 |
 |------|--------|--------|
-| 上证指数 | 3553.67 | **↓0.11%** |
-| 深证成指 | 10274.88 | **↓0.34%** |
-| 沪深300 | 3899.96 | **↓0.07%** |
-| 科创50 | 1212.07 | **↓1.83%** |
-| 创业板指 | 2194.40 | **↑0.23%** |
+| 上证指数 | 3562.50 | **↑0.25%** |
+| 深证成指 | 10317.81 | **↑0.42%** |
+| 沪深300 | 3912.01 | **↑0.31%** |
+| 科创50 | 1216.62 | **↑0.38%** |
+| 创业板指 | 2199.48 | **↑0.23%** |
 
-A股呈现结构性分化，上证指数微跌 **0.11%**，科创50下跌 **1.83%**，创业板指逆势上涨 **0.23%**。稳市机制持续发力，借道股票型ETF入市资金已逾万亿元，资金从尾盘放量拉升逐步转向盘中大单承接，近期更多关注科创成长方向，为后续行情积蓄动能。
+A股三大指数集体收红，沪深两市成交额维持温和水平。政策面密集发力，国家发改委与财政部发布2027年大规模设备更新和消费品以旧换新政策，资金由超长期特别国债支持，重点支持新能源车辆、家庭适老化改造及清洁机器人购置等。
 
 ### 美股收盘（12月29日凌晨）
 
@@ -20,48 +28,46 @@ A股呈现结构性分化，上证指数微跌 **0.11%**，科创50下跌 **1.83
 | 标普500 | 7418.97 | **↓0.16%** |
 | 纳斯达克综合 | 25090.63 | **↓0.38%** |
 
-美股三大指数集体收跌，对古巴军事行动冲击风险偏好。大型科技股普遍走低，特斯拉跌近 **2%**，谷歌、Meta跌超 **1%**；稀土概念、半导体设备与材料涨幅居前，阿斯麦涨超 **4%**。加密货币概念、存储概念、旅游服务走低，Circle、Coinbase跌超 **3%**。
+美股三大指数在2026年最后一个交易周首日集体收跌，投资者对美国对古巴动武及更广泛的全球地缘政治风险持谨慎态度。Evercore研报指出，十家科技企业2027年资本开支料达**1.51万亿美元**，同比增长近六成，显示AI算力投入仍在加速。
 
-### 港台市场（12月28日）
+### 港台市场（12月29日）
 
 | 指数 | 最新价 | 涨跌幅 |
 |------|--------|--------|
-| 恒生指数 | 22383.55 | **↓1.38%** |
-| 恒生中国企业指数 | 7609.85 | **↓1.79%** |
-| 恒生科技指数 | 3495.72 | **↓3.48%** |
-| 台湾加权指数 | 37870.34 | **↓0.45%** |
+| 恒生指数 | 22496.09 | **↑0.50%** |
+| 恒生国企指数 | 7646.54 | **↑0.48%** |
+| 恒生科技指数 | 3512.56 | **↑0.48%** |
+| 台湾加权指数 | 38774.44 | **↑2.39%** |
 
-港股恒生科技指数大跌 **3.48%**，拖累恒指跌 **1.38%**。港股IPO创五年新高，年内135家公司成功登陆港交所，同比增长超两成，“A+H”股与硬科技双轮驱动，优艾智合、曦华科技等将于年末冲刺上市。
+港股三大指数震荡走强，恒生指数收复22500点关口。台股表现尤为亮眼，台湾加权指数大涨**↑2.39%**，主要受半导体与AI相关产业链需求预期提振。港铁据报考虑首发熊猫债，拟筹资约**150亿元人民币**，用于北部都会区基建扩展。
 
-### 全球其他市场（12月28日）
-
-⚠️ 全球数据可能滞后（多源均暂不可得），以最新可得为准
+### 全球其他市场（12月29日）
 
 | 指数 | 代码 | 最新价 | 涨跌幅 |
 |------|------|--------|--------|
-| 日经225 | N225 | 59947.05 | **↓0.49%** |
-| 韩国KOSPI | KOSPI | 5139.09 | **↓2.05%** |
-| 新加坡STI | STI | 4827.82 | **↑0.04%** |
-| 欧洲STOXX 50 | SX5E | 6284.83 | **↑0.44%** |
-| 德国DAX | GDAXI | 26443.11 | **↑0.52%** |
-| 英国富时100 | FTSE | 10938.00 | **↑0.28%** |
-| 法国CAC40 | FCHI | 8394.88 | **↑0.15%** |
+| 日经225 | N225 | 60755.74 | **↑1.35%** |
+| 韩国KOSPI | KOSPI | 5238.44 | **↑1.93%** |
+| 新加坡STI | STI | 4889.54 | **↑1.28%** |
+| 欧洲STOXX 50 | SX5E | 6292.04 | **↑0.02%** |
+| 德国DAX | GDAXI | 26457.11 | **↑0.01%** |
+| 英国富时100 | FTSE | 10942.85 | **↑0.04%** |
+| 法国CAC40 | FCHI | 8399.66 | **↓0.02%** |
 
-全球市场表现分化，韩国KOSPI大跌 **2.05%**，日经225下跌 **0.49%**；欧洲市场集体上涨，德国DAX涨 **0.52%**，法国CAC40涨 **0.15%**；新加坡STI基本持平。美国11月国际贸易逆差环比扩大 **8.7%** 至1627亿美元，创历史新高。
+亚股全线走强，日经225涨破60000点大关，韩国KOSPI涨幅居前，新加坡STI同步上行。欧股表现平淡，欧洲STOXX 50及主要指数几乎平盘，市场聚焦于美国古巴局势对全球供应链的潜在影响及美联储政策走向。
 
 ### 大宗商品与汇率
 
 | 品种 | 最新价/值 | 涨跌幅 |
 |------|-----------|--------|
-| WTI原油 | 80.058 | **↓1.08%** |
-| COMEX黄金 | 3605.71 | **↓1.12%** |
-| 布伦特原油 | 87.921 | **↓0.34%** |
-| COMEX白银 | 42.053 | **↓1.64%** |
-| 美元/离岸人民币 | 6.6825 | — |
-| 中国10Y国债收益率 | 1.5456 | — |
-| 美国10Y国债收益率 | 5.04 | — |
+| WTI原油 | 80.296 | **↑0.51%** |
+| COMEX黄金 | 3603.65 | **↑0.02%** |
+| 布伦特原油 | 88.416 | **↑0.48%** |
+| COMEX白银 | 42.52 | **↑1.49%** |
+| 美元/离岸人民币 | 6.6752 | — |
+| 中国10Y国债收益率 | 1.5313% | — |
+| 美国10Y国债收益率 | 5.04% | — |
 
-COMEX黄金下跌 **1.12%** 报3607美元/盎司，白银下跌 **1.53%** 报42.1美元/盎司。美元指数28日上涨 **0.32%** 收于106.399，美元兑日元升至162.63；1欧元兑换1.0671美元，低于前一交易日的1.0698美元。
+国际油价小幅上行，白银涨幅领先，现货金价基本持平。美元/离岸人民币报**6.6752**，人民币保持强势。中国10年期国债收益率下行至**1.5313%**，而美国10年期国债收益率仍维持在**5.04%** 高位，中美利差倒挂幅度较大。
 
 ---
 
@@ -71,47 +77,67 @@ COMEX黄金下跌 **1.12%** 报3607美元/盎司，白银下跌 **1.53%** 报42.
 
 **📌 谷歌精选**
 
-1. **特朗普援引门罗主义为古巴军事行动辩护**：特朗普政府援引1823年门罗主义——即美国反对欧洲在美洲扩张干涉的政策——为对古巴的军事打击提供历史与法理依据。该 doctrine 在冷战时期常被用于干涉拉美事务，此次重新启用引发国际法学者与外交界对其合法性及地缘后果的广泛争议。（[NPR](https://news.google.com/rss/articles/CBMie0FVX3lxTE92T3lkZWV1Qm8wTGdUQkNENHJfSDJvd01IdTg2dTg2OV9WQWZvLWhkWm5USDJWSUJPNDhvWVZjMHRsTlFWUVAtVXB5T09RRTRZZzctb2ZFTDN1eXVMVUtkV3JMS0xkem1Cd05aSWstOUdxVWE1dTl4NW9OMA?oc=5)）
+1. **美对古巴动武，多国谴责**：美国总统特朗普宣布对古巴实施军事打击，澳大利亚总理阿尔巴尼斯公开表示不支持美国对古巴的行动，英国亦称“无法支持”此次袭击。美国军方随后暂停了部分涉及古巴的航班，FAA发布了航行禁令。
+（[Reuters](https://news.google.com/rss/articles/CBMirwFBVV95cUxObnFRUUVCMjI1RHJVV3hIMnZOOXg0UUhSWUVocjdDVzd0cGNQVy1HTVI5MGRKWFhaVnp3dWIzam1tVHREdVZRVjloV0lCT2llRkZINnpnUWNXU3p0VC1Nbmctd21oOUVtMkpGOHVoem44eFFzZ0JDQXo5dENXRE1yeDlIWGRJa2RvdWpkMFV6TmlHQVJyczR4b1dVWUZxRzAwRnZjMl92MWhPUmNUMENF?oc=5)）
 
-2. **加州锡克教寺庙遇袭6人中弹**：美国加利福尼亚州一座锡克教寺庙遭蓄意枪击，6人中弹受伤。执法部门称袭击为针对性攻击，其中一名伤者情况危重，当地社区陷入恐慌，警方已立案调查。锡克教社群在北美拥有庞大信徒群体，此类针对少数族裔宗教场所的暴力事件再次引发公共安全担忧。（[NBC News](https://news.google.com/rss/articles/CBMimgFBVV95cUxOc0ZTOGRvcVpYNXlna1VJQlRIYlNwQkUzd2thVUwtejcxdF9MNDVZSTFqZzhqcjB0YU15Y05RSVh6Q010WjBhQkgxQzd3OHFvWXdWUWRraFdzb1JibXVWR0NIYlJySnMxTWR5eUFGWUFqSmFmc2docENWc2pGcGJTX1VvYzhOakJXbllVdHg0NERpamJiM013a2l3?oc=5)）
+2. **美国东海岸遭遇强风暴**：一场强大的风暴袭击美国东海岸，带来降雨和降雪，已造成数人死亡。缅因州仍有数千居民停电，恶劣天气对基础设施和交通造成显著影响。
+（[NPR](https://news.google.com/rss/articles/CBMiekFVX3lxTE1pSmVmd1Z5YUpnMkNhN2psdXhCbndsNDR6VEJjM3p1M29TY0xPdlZGeTc5MEpJXzRnMnphdTVheUcyTW84dXMtam5SSlVId0FzRzRiMllXS1pYcVRNNldaV1B6RmoxdEtMZmdjb0FOUUJTeEV4U2QyYWdn?oc=5)）
 
-3. **炸弹气旋袭击美东海岸致多人死亡**：一股剧烈的气旋（bomb cyclone）猛烈打击美国东海岸，带来狂风、洪水和强降雪，已导致多人死亡。这场风暴是近年来袭击东海岸最猛烈的冬季天气系统之一，数百个航班取消，数千户居民断电，多地进入紧急状态。（[CNN](https://news.google.com/rss/articles/CBMingFBVV95cUxQU2g1MWtYQi1wdlk4WFhuZ3phZ3JjS3JRSF9Ja2tZRGkxdDB6NlVhd0JuV1NOX0FOMk90TGNybHZkbGVWN1dSM3BsS1NobFk4RXRFam5WVzh2ZTZ5WU1fcmc1TWNvNEkwQUdKRFAyQmkwRk9VaVVoZHhjS2tKSF84T2VIRjV4RGxzMllIM05qeU5tWDZyZmFjSVVUU3I5dw?oc=5)）
+3. **俄罗斯“致歉”芬兰导弹越界**：普京就俄罗斯导弹误入芬兰领空一事向芬兰“道歉”，称系故障所致，但分析人士对此表示怀疑。芬兰随后宣布采购价值**8500万美元**的反无人机雷达系统，以加强边境防御。
+（[DW.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxPckFZM25qN3N3LTZmcXlTZl9lZGRFZm1SbXVaX0lRS2hTSTR5UXZlQWNRUk4tQlpvR3lscXdRZVhrcEd0czBZWW1YYVhkTl9TVk85NTEyTnFqSnVXWWhYQ3Y3LVlMUkZVRDd3Q2RIQ3NyLUNUcXRqc0pkbnc1LTM1bk1BY21NZk5uZFdsWTBiS2xzclBK0gGUAUFVX3lxTFAzYkZvTXBIbWUtc2dFd0tZMDkxQmVsQVVIa3h0bVJfcGJzeUZGdWNoWDl4alJ2ZUExTGlmWjk5ZUhZakdWNUJTNHRrNEVwYkJuQW5icHBSc2FVVXVfdWtzYXZKcFpZZUszSjl4MlF5Z0c1eXNkVDVHZmdqUmRaNnpIbEMtbExkY1cwS1l3WFFUamxxRFo?oc=5)）
 
-4. **美国打击古巴致美洲航班大面积中断**：在美国对古巴实施军事打击后，联邦航空局禁止美国商业航班进入古巴空域，导致跨美洲航班大面积改道和中断。邮轮与航空公司股价应声下跌，市场担心地区航空与旅游业的连锁损失。美国航空公司被迫重新规划航线，成本飙升。（[PBS](https://news.google.com/rss/articles/CBMiowFBVV95cUxPZEJYRFp6VS15YVVJTG9jUGFibGZhX0lFV3ZwMXkwNzkwS0xSUTFrM2ktY1VrdC1pZjN5QnBaOUxPVHItQWMweS1hRkI0aE96b1hXUUUwZDJwaXd1ZUVnRDYzQnMwYVZWc2RlRmlwM0RzWHVWRkJDZnhFQ1VZU0U0QXNBWVZyTldraUJ0MG5ON2ctOWl1ZzlOR2NqZDJmcEdpLTdV?oc=5)）
+4. **更严芯片管制考验中美贸易休战**：美国加强对芯片的出口管制，此举可能考验华盛顿与北京的贸易休战协议。特朗普关于台湾的言论暗示重大政策变化，台湾对此提出反驳，称其反复暗示的立场不符合事实。
+（[CNBC](https://news.google.com/rss/articles/CBMib0FVX3lxTE54TnFtNXc2MFhSUG4waFh4QTl3MGJ2SEJTYl9tV0tXX1NDX3NKdnM2emhmOEdLNUpsTTRXNlVwSkt4NlBpNFZlclBjemtJWmp3VVc3NGtCcmlQdzVubTZDY3Z2OEMxWGFFREZvMFZ3Y9IBdEFVX3lxTE5SUUZ3M3hFTXB5czhaaTRuVnlSVVdEXzh6WER4OGdpQTNIOU9GdHhWbEZ6OGJLREY1Slc0Zl9keDJPcGhmUXZEN3FaanRXYzE4NG9sZWtzSGhpUXJDYTNpZjhDbGJKOU1JOXhSS2M1Ymh6Y1I1?oc=5)）
 
-5. **美国新芯片出口管制或将冲击全球半导体供应链**：美国酝酿的新芯片出口管制法规不仅影响中国，还将对全球科技供应链产生深远影响。新规可能限制先进芯片向多个国家的出口，迫使跨国企业重新布局生产与研发。国会内部对管制范围与节奏存在分歧，企业界担忧投资不确定性上升。（[AP News](https://news.google.com/rss/articles/CBMikwFBVV95cUxNcTQwa0FVWFBuR2tyZWNGYjlxSWNiaW8zTFJmbUprVkN3T3V0SFFZalhVNzBiMkt5c280U1BMdU1FZG1EUUNFLVNLYUR1ZWJVX21xc193MVBnTUN0UEhDZFE5WTRjT1FmUXEtVTlXekZWa3NYTU0tcjZsVzZhdWwwWTNiLWpKbVhfWUI3NmpoNHo4S0k?oc=5)）
+5. **加沙死亡人数达7.5万**：加沙卫生部称，以色列-哈马斯战争中的巴勒斯坦死亡人数已达到**75,000人**。联合国及国际社会呼吁立即停火，人道主义危机持续恶化。
+（[AP News](https://news.google.com/rss/articles/CBMiogFBVV95cUxOUnZoTmlIUEtDMkVkT3RsZ0sxMFJ3WDloRTV6cXl1Qlh2VEp1LWtSNWk3bkxBZkJqQ2JzdUtmWDZuQUdrSzY2YU95UU5CWlF3TXR2OUJzSDh5T3VvOWNyN1hnVFZHUG1idlBsTXk5ZVpuT3l0WXAzT0xQd3g3U3g2WU9ob1pXSXhhX0Rjb3NtX2VaZ1ZoT3N1cExlNmpZN2JMNGc?oc=5)）
 
-6. **三股大气河连续袭击加州**：三股大气河将在数天内连续打击加利福尼亚州，带来持续暴雨、数英尺积雪和危险出行条件。气象部门警告山火风险、洪水与山体滑坡可能加剧，加州多地已发布紧急预警。（[FOX Weather](https://news.google.com/rss/articles/CBMirgFBVV95cUxQNXFiTkFzZk9iSGhiVTBlZUJIV05TZWlGNmVvWlJjZEFaVlJ3MkhYRmdYREVXN08wdEFPbnk0M1FLRjVKTU5icE4ycDlXcmBORjJPUzVBYW4zVS1lUWlxWW03TlRzdFduM21kMEI1TmM5TExRVktMb0FBaEJOMW1Idnp2UFNCQXB3Mmx5em5jX0ZzY1VyWnhCc0t6S1h6R3czVlg3R2hLQ0xVT1B2TVHSAbMBQVVfeXFMTjFDczktNjJsdkdnaW03RUVxZG1wNndnd0N1VGQyNGVRR3RQN1NrcmNBU0Z6eGxaUDhIYVQ2UmdnUXZvVndKQlMydU80UGN1cXVyb1B3NVVoOUx4NzhodFdZd3VETEpKTXZhaDk0aWtxUVVCdWlWcU5XTHlIY091UWM4MVBpZ1d1S2U3cG1GRFdsU3VtNWFWNndFaEpHTVFiVGY5ZW52N1M0RFNVV1duSkoyV0E?oc=5)）
+6. **基辅警告俄48小时内大规模打击**：基辅称俄罗斯正准备在48小时内对乌克兰发动大规模打击。俄罗斯近期对乌克兰的袭击已造成**4人死亡**，并导致新的停电，正值计划中的停火协议前夕。
+（[POLITICO.eu](https://news.google.com/rss/articles/CBMihwFBVV95cUxNVUV4Y2ZpTmRuUGFXR0VYMUVJNk9lbm1NWFVQWFhycGZWTGJndnRTYnJqdi1XZjd6WDRPeTk5VE1JVVJmQU9WRE5KbFRUVmh6QWJxakdrT2NPXzZOTFFfQno0eW9qMWlhY2VpXzZrNldKTVdISVE2UlA2eE9CMW9wT3F1WGJSeG8?oc=5)）
 
-7. **纽约家庭驾车接错案儿子回家途中车祸身亡**：一个纽约家庭在驾车将被错误指控强奸的21岁儿子从监狱接回家途中遭遇车祸，父母与多名家人丧生。检方称嫌疑人冒充兄弟涉案，此案凸显刑事司法系统误判风险及家属心理创伤。（[CBS News](https://news.google.com/rss/articles/CBMijwFBVV95cUxOV0o4Ym5BbEJHLWtnbzhGanZsMHZMMXA1SHN1UHlGMm1takl5MHlMNXRWMTV5REhYTHplOXVTdS1HZTBfcHRGVE1GTTJ0bDJkajZhTTRQZzhXWHN6VV9jRUpkeXdWSTBTTWRyMzBFZjVuTE13RWR3VjlrTmNZYkhJRFZSblo0MnBWRXd1cEh0bw?oc=5)）
+7. **特朗普称美联储为“最大危险敌人”**：特朗普表示，美联储是美国的“最大和最具危险性的敌人”，并称其对美国构成的威胁超过中国和俄罗斯。这一言论加剧了市场对美联储独立性及利率路径的担忧。
+（[ABC News](https://news.google.com/rss/articles/CBMinAFBVV95cUxPSW9VWDRaVjBWaTlZeVZTd0tEaFJvaXVmdkI4X2hDenlaQzYzTHR2Z2IyYU5RaFN4N1RxanZmRUtUMkpGSzlVVXp1V2ZYV2syVXZJTEtZSFZVT0NYd3BWN2VlUGRLN2xqb3VyVGZ0ekhhR0Vha2tBTkNONUFYQnBfZHI4T2U2NzhWTkNkeW5rcW1wNFI2QVNhVmpUODHSAaIBQVVfeXFMTXprS1FCQUxHV0w4c2hjUkpvN2pDb0Q0UG93eVVSTEVPdDVMMG50OWQ1VC1GRVZWYk1mMlQyeUdKS0dVYm9kS3JZZVdoT20wVGpRUTZoUnJneFJYVV9yQ2hHUGFoQnJRek9fSHN0SlhZY3NWM1VoNEVRY0dNMmxiNE9OcFFjcndZWm82Y3dXbDVlOTJlUjh3N193THRRZzFtcTV3?oc=5)）
 
-8. **德州参议院共和党人内部辩论未来路线**：随着2027年德州政治格局变化，德州参议院共和党人内部就“ bipartisanship 或 blockade ”展开辩论。新州法将重塑德州政治生态，围绕移民、选举与财政政策的路线分歧成为焦点。（[The New York Times](https://news.google.com/rss/articles/CBMiigFBVV95cUxNOVdObWNPVENRQTdQcEdscEY1dldnd1J3cURBNDc3ZkZzUHJETXBzbmpJdjFVbF93NDhQUnlodFZTNFVKUDBTTXpmREdzTVI1dGQ5WmpYVGtscXpZS1JvTjJCZUVmRmw5QUJLT013djZ2LTdpRGdnbE9oU040WGN3anVNR3JVdExuZlE?oc=5)）
+8. **亚洲股市上涨，预期美对古巴攻击不升级**：亚洲股市因市场预期美国对古巴的袭击不会进一步升级而全线上涨。日经225、韩国KOSPI及新加坡STI均录得显著涨幅，市场风险偏好有所回升。
+（[WSJ](https://news.google.com/rss/articles/CBMisAFBVV95cUxPS1p2ZDlSM3dIUGljWTNob3FFNFlhcC12STRhWVFOUW84LTNSTWk0SmtQTkhiODQ4bHhoSllmMEx2ZEdBdDNSVUoxVVhaVjJuRUdHRERnWlpoM1hJV19UaUZmeUtNOXVuRndyeXEwZVJKWDk1YUZETndGTVhMaTFtaVItblBXNmE1alc4UDY0akNGaWZQemZzZ3dsd1ZRSElMejBMQlZ6WEZVNjRLUkNlbQ?oc=5)）
 
-9. **古巴军事打击或迫使新国会重掌战争权**：美国对古巴的军事打击引发国会辩论，民主党誓言在特朗普军事行动后重新确立国会对外交与战争的决定权。新国会可能推动限制总统军事权力的立法，重新划定行政部门与立法部门在战争事务上的边界。（[NPR](https://news.google.com/rss/articles/CBMivwFBVV95cUxPeHhBSnhxb0ZQdWxCdDFSd3c3ZUY0T2dPaDNESWRfQ3B5UkVUYm1UOGNkSjAyN01PSmU1bnVzcFVwWTg4WXN6SjZVRlVMWmI0aXNNSkhRTDVvTVdPbERXRjNRMUZkM010czFkWUxxVjFQOV9VN0laZzl3aVBZcHcxWXdkMkFycWFqS2ZOTG9GNXhrRnZVT0g3Y3FoU1JpVVplWUpFTGlRc3VQY2JRQTdndzRwWXgzYmd4NWxKcUgxUQ?oc=5)）
+9. **沙特王子Alwaleed旗下公司抛售20亿美元全球股票**：沙特阿拉伯王子Alwaleed旗下投资机构出售了价值**20亿美元**的全球股票，引发市场对大型主权财富基金调仓的关注。
+（[Bloomberg](https://news.google.com/rss/articles/CBMisgFBVV95cUxNY0YzZDFfQ0lJUjNNQVQ5YmFhRVdydl9nN2NrUm1aTi1ONk8yT0UxQldrS3ZoTWNmNi13em5vS1BIX2FGQXdBWmJhVmRaRTl4ay1Xd2ZrUWdIUU1qc0dRRlA3YmFDRl9QVzZzekdJT0t4bVhKZlRhUzdaa1A1ZzdNcXczYzdFbGtUaGRJXzZQR3NfN3RlbDY4aG9FbHMwclNHaGpHcVJXSVEtLWRmOTkxaW9n?oc=5)）
 
-10. **普京承认芬兰导弹事件为技术故障**：俄罗斯总统普京在与芬兰总统通话中承认，上周射入芬兰领空并被击落的导弹为“无意”越境，归因于技术故障。斯图布表示此类事件不应重演，芬兰将在国家与欧盟、北约协作层面决定后续行动。（[Reuters](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc09QNjA0eG9LaGZTbVUyRkhtZ3NIMF9UZ090Ny1MS2xPTnY5ZUNJVFc1RGplM19DU0NQS2hRbjNZREZuWThxUmhBeWdxSU5IOE9JZGh1QnNyN0ZkeGhuVzRxQlpRdjhFRGM2MzViOFJ6Ny1UMzVEMnFDc01TbzBiR054UTZ1cy1xR2F0cElYY1RoYjVpRHVLMFpPWEFmWHlIVjFUVHdWelNqa3lXZFhMdkFjOEVBOXdoNlg5ZEN6LUU2MC0tS3Zfbw?oc=5)）
+10. **标普500期货走低，2026年最后交易周开局不利**：主要股指在2026年最后一个交易周首日收跌，标普500期货走低，市场情绪谨慎，投资者观望年底资金流向及政策明朗化。
+（[CNBC](https://news.google.com/rss/articles/CBMid0FVX3lxTE14X050a0ZkQWtzQWtvTGQxaVdpRE9JcEFtYkZ3dk81Y2xVc3h5Z3Mxb3MyWEpYTWtsekF4YW5RX3NKMlJuMWY0TmF6NWk2N0lwMFlHWnIxa3ljelZvYkdUTk9WTzZXdUJtVl9RR29lVl94S1U0anZz0gF8QVVfeXFMTmRkQ1VKcG5vYkZ6Q2h4aVZuY01tdllNalBfa2FyWE1YNXVod1pSOGgtN29VWm5kYzVNYzA4NjlLXzVUX01ZeWh6ZERZeXJDWjY2c093UGF1S3BzVmdMa3ViMERfODRrR05OSkVoRGIzX2FqOWk3dXdYMFJ6eg?oc=5)）
 
 **📌 联合早报**
 
-11. **缪宗翰：当特朗普说出“台湾是中国的一部分”**：特朗普在圣诞假期期间向国会议员发简讯抨击晶片出口管制法案，并重申“台湾是中国的一部分”。这句话若出自中国大陆外交部不会令人意外，但出自美国总统之口则引发学界对两岸定位与中美战略博弈的再解读。（[联合早报](https://www.zaobao.com.sg/news/china/story20261229-10214647)）
+11. **肺癌连续四年位居台湾十大癌症之首**：台湾卫福部公布数据显示，2024年新发生癌症人数为**13.9万人**，肺癌连续四年位居十大癌症之首。全癌症标准化发生率下降**1.2%**，为近三年首度出现下降。
+（[联合早报](https://www.zaobao.com.sg/news/china/story20261229-10219430)）
 
-12. **美国加强AI环保监管与出口管制 学者：恐冲击台湾出口**：美国明年初将对AI数据中心高碳排加强环境监管，并进一步加强对东南亚的科技出口管制。台湾中央大学学者吴大任指出，这两项变数将对台湾出口造成很大冲击，而今年受惠于AI发展，台湾经济成长亮眼。（[联合早报](https://www.zaobao.com.sg/news/china/story20261228-10216220)）
+12. **受贿近2亿人民币 倪强判死缓**：中国官方通报，海南省委原常委、秘书长倪强受贿近**2亿人民币**（3800万新元），一审被判死刑缓期执行。法院判决没收其个人全部财产。
+（[联合早报](https://www.zaobao.com.sg/news/china/story20261229-10220524)）
 
-13. **特朗普再称台湾属于中国 学者：或为晶片案安抚北京**：特朗普在社媒发文称“台湾是中国一部分”，学者分析此举可能为晶片出口管制案安抚北京。台外交部回应称该言论“无助于台美共同确保超智能民主供应链的全球领先地位”，中国大陆外交部重申一个中国原则。（[联合早报](https://www.zaobao.com.sg/news/china/story20261228-10216279)）
+13. **中国一夜采购逾70万吨美国大豆**：贸易商透露，中国买家一夜之间采购超过**70万吨**美国大豆。这是中美领导人会谈后首次大规模采购，使北京进一步接近履行每年采购**2500万吨**美国大豆的承诺。
+（[联合早报](https://www.zaobao.com.sg/news/china/story20261229-10220458)）
 
-14. **中国学者：明年南中国海局势有三处暗礁 但总体稳定可控**：中国华阳海洋研究中心发布《南海安全形势报告（2025-2026）》，研判2027年南中国海有三处暗礁：中菲仁爱礁对峙、中菲黄岩岛碰撞风险，以及美日菲澳四国机制。学者吴士存认为，总体形势仍稳定可控。（[联合早报](https://www.zaobao.com.sg/news/china/story20261228-10216256)）
+14. **北京市发改委主任杨秀玲升任副市长**：北京市十六届人大常委会决定任命杨秀玲为北京市副市长。杨秀玲现年**58岁**，长期在北京工作，具有丰富经济管理背景。
+（[联合早报](https://www.zaobao.com.sg/news/china/story20261229-10220429)）
 
-15. **下午察：中国多地取消圣诞和跨年活动**：岁末年终本是商家旺季，中国多个城市的圣诞和元旦庆祝活动出现降温迹象。上海万象城、K11和虹桥天街等商场在12月23日前后陆续宣布调整圣诞活动安排，提前撤除装饰或取消节庆活动。（[联合早报](https://www.zaobao.com.sg/news/china/story20261228-10214707)）
+15. **中国延长四类贷款贴息政策至2027年底**：中国六部门联合发布通知，将中小微企业贷款、设备更新贷款、服务业经营主体贷款及个人消费贷款贴息政策延续至**2027年12月31日**，以促进民间投资和居民消费。
+（[联合早报](https://www.zaobao.com.sg/news/china/story20261229-10220314)）
 
-16. **比亚迪将斥资7.8亿港元增持地平线股权 携手深化智驾合作**：比亚迪与中国智驾科技公司地平线签署五年全方位战略合作协议，并拟以每股3.439港元认购地平线约1.134亿股B类普通股，另获非上市认股权证。若认股权证悉数行使，潜在投资总金额约7.8亿港元。（[联合早报](https://www.zaobao.com.sg/news/china/story20261228-10215439)）
+16. **港铁据报考虑首发熊猫债**：港铁考虑发行**150亿元人民币**的熊猫债，这将是其首次发行此类债券，用于支持北部都会区的基建扩展。港铁自2025年初以来已通过债券和贷款筹资超**1300亿港元**。
+（[联合早报](https://www.zaobao.com.sg/news/china/story20261229-10219918)）
 
-17. **大陆学历不受台官方承认 金门卫生局长如期上任**：台湾陆委会表明依《两岸关系人民条例》不承认金门卫生局长张阳扬在中国大陆获得的学历，但张阳扬仍如期上任。他先后取得厦门大学医学院中医学士与硕士、广州中医药大学针灸推拿博士班结业。（[联合早报](https://www.zaobao.com.sg/news/china/story20261228-10214956)）
+17. **大陆官媒称2026年是“台独”遭遇全方位挫败的一年**：央视旗下公众号发文盘点2026年台海局势，指民进党政府的“反中抗中牌”失灵，“以武谋独”受阻，“倚外谋独”叙事全面崩塌。
+（[联合早报](https://www.zaobao.com.sg/news/china/story20261229-10220162)）
 
-18. **习特“一年四会”：2026年中美元首外交盘点**：特朗普在第二个总统任期内已与中国国家主席习近平会晤五次，其中四次在2026年进行。这种频密的元首会晤在中美外交史上罕见，牵动全球对美中经济脱钩与选边站的担忧。（[联合早报](https://www.zaobao.com.sg/news/china/story20261228-10197960)）
+18. **曾因发文质疑鸿茅药酒被跨省抓捕 谭秦东去世**：谭秦东因心力衰竭引发全身多器官衰竭，于12月28日离世，终年**47岁**。其妻发布讣告，家属决定不举行追悼会，丧事从简。
+（[联合早报](https://www.zaobao.com.sg/news/china/story20261229-10220019)）
 
-19. **中国外交部促美国停止将经贸和科技问题政治化**：特朗普上周表明将签署收紧对华AI晶片出口法案，几天后改口称不会这么做。中国外交部发言人毛宁敦促美方停止将经贸和科技问题政治化、武器化，并警告若法案落地实施，中方必将坚决反制。（[联合早报](https://www.zaobao.com.sg/news/china/story20261228-10214625)）
+19. **中国促美国立即停止对古巴动武**：中国外交部敦促美国立即停止对古巴的军事行动和一切形式的胁迫施压，避免将局势推向更加危险的境地，损害拉美和加勒比地区稳定。
+（[联合早报](https://www.zaobao.com.sg/news/china/story20261229-10219849)）
 
-20. **新央企中国特种化工集团上月注册成立**：今年组建的第二家中国央企——中国特种化工集团有限公司，已于11月在北京注册成立，注册资本100亿元人民币。公司经营范围涉及军用火炸药、固体推进剂、军用防护器材及新材料等领域的研发、生产与销售。（[联合早报](https://www.zaobao.com.sg/news/china/story20261228-10214608)）
+20. **王毅：中国大国强国外交进入更有作为新阶段**：中国外长王毅在2026年国际形势与中国外交研讨会上发表主旨演讲，称中国“大国强国外交”越来越展现鲜明中国特色，进入可以更有作为的新阶段。
+（[联合早报](https://www.zaobao.com.sg/news/china/story20261229-10219737)）
 
 ---
 
@@ -121,18 +147,18 @@ COMEX黄金下跌 **1.12%** 报3607美元/盎司，白银下跌 **1.53%** 报42.
 
 | 标的 | 代码 | 市场 | 最新价 | 涨跌幅 |
 |------|------|------|--------|--------|
-| 招商银行A | 600036 | A股 | 44.22 元 | **↑0.29%** |
-| 招商银行H | 03968 | 港股 | 54.00 港元 | **0.00%** |
-| 长江电力 | 600900 | A股 | 31.12 元 | **↑0.68%** |
-| 红利低波ETF易方达 | 563020 | A股 | 1.219 元 | **↑0.41%** |
+| 招商银行A | 600036 | A股 | 44.75 元 | **↑1.20%** |
+| 招商银行H | 03968 | 港股 | 54.40 港元 | **↑0.74%** |
+| 长江电力 | 600900 | A股 | 31.02 元 | **↓0.32%** |
+| 红利低波ETF易方达 | 563020 | A股 | 1.223 元 | **↑0.33%** |
 | QQQM | QQQM | 美股 | 279.49 美元 | **↓0.32%** |
 | SPY | SPY | 美股 | 738.58 美元 | **↓0.22%** |
 
 #### 持仓聚焦（未来催化）
 
-**半导体/AI芯片｜台积电加紧构建CoPoS面板级封装供应链，2027年有望加大设备投资**（格隆汇）
-**有色/资源/煤炭｜COMEX黄金跌1.09%、白银跌1.53%，避险需求阶段性降温**（财联社）
-**美股宽基｜美联储明年1月加息25基点概率82.7%，利率路径预期明确**（财联社）
+**红利/高股息｜光大同创拟7500万元—1.5亿元回购公司股份（格隆汇）**
+**汽车/新能源车｜2027消费品以旧换新支持换购新能源乘用车（财联社）**
+**有色/资源/煤炭｜黄金与南非兰特走势相关性创历史新高（格隆汇）**
 
 ---
 
@@ -140,17 +166,17 @@ COMEX黄金下跌 **1.12%** 报3607美元/盎司，白银下跌 **1.53%** 报42.
 
 | 指数 | PE(TTM) | PE分位 | PB | PB分位 | 股息率 | 估值结论 |
 |------|---------|--------|-----|--------|--------|---------|
-| 红利低波 | 9.21 | 79.52% | 0.89 | 65.08% | 4.45% | 高估 |
-| 中证红利 | 9.21 | 87.52% | 0.9 | 61.44% | 4.14% | 高估 |
-| 中证白酒 | 23.98 | 31.24% | 4.74 | 12.28% | 3.67% | 中性 |
-| 沪深300 | 13.1 | 56.80% | 1.36 | 27.04% | 2.81% | 中性 |
-| 中证500 | 25.21 | 45.08% | 1.86 | 43.28% | 1.86% | 高估 |
-| 创业板指 | 25.47 | 2.72% | 3.65 | 12.32% | 1.40% | 低估 |
-| 科创50 | 39.68 | 5.96% | 6.89 | 78.01% | 0.18% | 中性 |
-| 恒生科技 | 16.78 | 2.24% | 1.95 | 2.18% | 1.34% | 低估 |
-| 中概互联50 | 13.32 | 0.84% | 1.62 | 0.56% | 1.35% | 低估 |
-| 纳斯达克100 | 28.65 | 38.32% | 8.36 | 61.72% | 0.51% | 高估 |
-| 标普500 | 22.55 | 23.44% | 5.17 | 85.32% | 1.10% | 中性 |
+| 红利低波 | 9.22 | 79.52% | 0.89 | 65.24% | 4.44% | 高估 |
+| 中证红利 | 9.23 | 87.64% | 0.9 | 62.24% | 4.12% | 高估 |
+| 中证白酒 | 24.08 | 31.8% | 4.76 | 12.48% | 3.66% | 中性 |
+| 沪深300 | 13.12 | 57.28% | 1.36 | 27.8% | 2.8% | 中性 |
+| 中证500 | 25.22 | 45.16% | 1.86 | 43.4% | 1.86% | 高估 |
+| 创业板指 | 25.54 | 2.88% | 3.66 | 12.64% | 1.39% | 低估 |
+| 科创50 | 39.77 | 6.19% | 6.91 | 78.49% | 0.18% | 中性 |
+| 恒生科技 | 16.86 | 2.37% | 1.96 | 2.31% | 1.35% | 低估 |
+| 中概互联50 | 13.22 | 0.84% | 1.61 | 0.36% | 1.37% | 低估 |
+| 纳斯达克100 | 28.53 | 37.76% | 8.32 | 61.28% | 0.51% | 高估 |
+| 标普500 | 22.5 | 23.0% | 5.16 | 84.8% | 1.09% | 中性 |
 
 ---
 
@@ -160,47 +186,47 @@ COMEX黄金下跌 **1.12%** 报3607美元/盎司，白银下跌 **1.53%** 报42.
 
 | ETF | 代码 | 溢价率 | 对比昨日溢价 | 评估 |
 |-----|------|-------|------------|------|
-| 纳指ETF国泰 | 513100 | 18.20% | — | △溢价 |
-| 纳指ETF广发 | 159941 | 17.57% | — | △溢价 |
-| 纳斯达克100ETF招商 | 159659 | 16.65% | — | △溢价 |
-| 纳指科技ETF景顺 | 159509 | 38.66% | — | ⚠️高溢价 |
-| 标普500ETF博时 | 513500 | 9.50% | — | △溢价 |
-| 标普500ETF国泰 | 159612 | 10.14% | — | △溢价 |
-| 标普500ETF南方 | 513650 | 7.50% | — | △溢价 |
-| 标普生物科技ETF嘉实 | 159502 | 2.44% | — | — |
-| 标普信息科技LOF | 161128 | 7.50% | — | △溢价 |
-| 道琼斯ETF鹏华 | 513400 | 0.97% | — | ✓ |
+| 纳指ETF国泰 | 513100 | 19.42% | **↑1.22%** | △溢价 |
+| 纳指ETF广发 | 159941 | 18.66% | **↑1.09%** | △溢价 |
+| 纳斯达克100ETF招商 | 159659 | 17.55% | **↑0.90%** | △溢价 |
+| 纳指科技ETF景顺 | 159509 | 41.47% | **↑2.81%** | ⚠️高溢价 |
+| 标普500ETF博时 | 513500 | 10.59% | **↑1.09%** | △溢价 |
+| 标普500ETF国泰 | 159612 | 10.35% | **↑0.21%** | △溢价 |
+| 标普500ETF南方 | 513650 | 8.47% | **↑0.97%** | △溢价 |
+| 标普生物科技ETF嘉实 | 159502 | 2.88% | **↑0.44%** | — |
+| 标普信息科技LOF | 161128 | 8.62% | **↑1.12%** | △溢价 |
+| 道琼斯ETF鹏华 | 513400 | 0.98% | **↑0.01%** | ✓ |
 
-QDII溢价整体偏高，纳指科技ETF景顺溢价38.66%达高溢价，回落风险显著；道琼斯ETF溢价0.97%基本正常。
+QDII溢价整体偏高，最高溢价**41.47%**（纳指科技ETF景顺），需警惕回落风险；多数纳指及标普ETF溢价在**8%~20%** 区间。
 
 **场外QDII申购额度（纳指100系+标普500系）**
 
 | 简称 | 代码 | 最新净值 | 申购状态 | 日累计限额 | 对比昨日限额 |
 |------|------|---------|---------|-----------|------------|
-| 大成等权标普500c | 008401 | 2.7984 | 限大额 | 50 元 | — |
-| 大成等权标普500a | 096001 | 2.8171 | 限大额 | 50 元 | — |
-| 建信纳指100c | 012752 | 3.1462 | 限大额 | 10 元 | — |
-| 南方纳指100a | 016452 | 2.1547 | 限大额 | 10 元 | — |
-| 南方纳指100c | 016453 | 2.1444 | 限大额 | 10 元 | — |
-| 宝盈纳指100a | 019736 | 1.4067 | 限大额 | 10 元 | — |
-| 宝盈纳指100c | 019737 | 1.3958 | 限大额 | 10 元 | — |
+| 大成等权标普500c | 008401 | 2.7975 | 限大额 | 50.0 | — |
+| 大成等权标普500a | 096001 | 2.8162 | 限大额 | 50.0 | — |
+| 建信纳指100c | 012752 | 3.1462 | 限大额 | 10.0 | — |
+| 南方纳指100a | 016452 | 2.1493 | 限大额 | 10.0 | — |
+| 南方纳指100c | 016453 | 2.139 | 限大额 | 10.0 | — |
+| 宝盈纳指100a | 019736 | 1.4067 | 限大额 | 10.0 | — |
+| 宝盈纳指100c | 019737 | 1.3958 | 限大额 | 10.0 | — |
 
-均限大额，最高50元（大成等权标普500c），申购偏紧。
+均限大额，最高**50元**，申购偏紧。
 
 **热门全球QDII关注**
 
 | 简称 | 代码 | 最新净值 | 申购状态 | 日累计限额 | 对比昨日限额 |
 |------|------|---------|---------|-----------|------------|
-| 华安法国CAC40 | 021540 | 0.9914 | 限大额 | 100000 元 | — |
-| 广发全球精选 | 021277 | 5.1051 | 限大额 | 20000 元 | — |
-| 华宝致远 | 008254 | 1.3914 | 限大额 | 5000 元 | — |
-| 浦银安盛全球 | 014002 | 2.9368 | 限大额 | 5000 元 | — |
-| 建信新兴市场 | 018147 | 1.743 | 限大额 | 3000 元 | — |
-| 华安德国DAX | 015016 | 1.8637 | 限大额 | 1000 元 | — |
-| 银华海外数字经济 | 016702 | 1.8114 | 限大额 | 500 元 | — |
-| 华夏移动互联 | 002891 | 2.075 | 限大额 | 100 元 | — |
-| 建信富时100 | 008706 | 1.4236 | 限大额 | 100 元 | — |
-| 国富全球科技互联 | 021842 | 5.6275 | 限大额 | 100 元 | — |
-| 汇添富全球移动互联 | 015202 | 4.5533 | 限大额 | 30 元 | — |
+| 华安法国CAC40 | 021540 | 0.9936 | 限大额 | 100000.0 | — |
+| 广发全球精选 | 021277 | 5.0982 | 限大额 | 20000.0 | — |
+| 华宝致远 | 008254 | 1.3878 | 限大额 | 5000.0 | — |
+| 浦银安盛全球 | 014002 | 2.9289 | 限大额 | 5000.0 | — |
+| 建信新兴市场 | 018147 | 1.743 | 限大额 | 3000.0 | — |
+| 华安德国DAX | 015016 | 1.8734 | 限大额 | 1000.0 | — |
+| 银华海外数字经济 | 016702 | 1.8038 | 限大额 | 500.0 | — |
+| 华夏移动互联 | 002891 | 2.065 | 限大额 | 100.0 | — |
+| 建信富时100 | 008706 | 1.4236 | 限大额 | 100.0 | — |
+| 国富全球科技互联 | 021842 | 5.6275 | 限大额 | 100.0 | — |
+| 汇添富全球移动互联 | 015202 | 4.5431 | 限大额 | 30.0 | — |
 
-11只均限大额，额度最高10万元（华安法国CAC40），无不限购品种。
+均限大额，额度最高**10万元**（华安法国CAC40），申购整体偏紧。
