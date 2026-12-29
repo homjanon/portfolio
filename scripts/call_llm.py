@@ -393,6 +393,13 @@ def main():
             print(f"❌ {llm['name']} 输出过短 ({len(c)} 字符 < {MIN_CHARS})，视为失败，切换下一模型")
             content = None
             continue
+        # 骨架合规闸门（2026-12-29）：正常日报骨架必有 `## ` 二级标题（完整/精简模式皆然）。
+        # 无二级标题 = 模型跑偏出的"简报体"（12-29 06:30 Agnes 3.0 只回了 647 字符
+        # `### 1. 港股市场…` 摘要，字数过了 MIN_CHARS 却被当成功）→ 判失败，自动切下一模型
+        if not re.search(r"(?m)^##\s", c):
+            print(f"❌ {llm['name']} 未按报告骨架输出（无 ## 二级标题，{len(c)} 字符），视为失败，切换下一模型")
+            content = None
+            continue
         content = c
         # Top20 同链接去重（防 LLM 幻觉复制同一条新闻；对 HTML/广播稿链路无副作用）
         content = _dedup_top20_links(content)
@@ -409,11 +416,24 @@ def main():
     if "__LEAD__" in content:
         content = content.replace("__LEAD__", lead)
     else:
-        # LLM 未按骨架输出占位符 → 兜底插入到查询时间行之后
-        content = re.sub(r"(?m)^(查询时间（北京时间）：[^\n]*\n)",
-                         lambda m: m.group(1) + "\n**今日定性导语**：" + lead + "\n",
-                         content, count=1)
-        print("  ⚠️ 正文未含 __LEAD__ 占位符，已在查询时间行后插入导语")
+        # LLM 未按骨架输出占位符 → 三级兜底插入（2026-12-29）
+        #   ① 查询时间行之后 ② 找不到该行 → 插到正文最前（第一个 ## 之前）
+        #   ⚠️ 必须确认真的插进去了再打日志：旧版 re.sub 不匹配时也会打印「已插入」，
+        #      2026-12-29 两次正文缺头部（无查询时间行）→ 正则静默不匹配 → 导语凭空消失却报成功
+        _lead_line = "**今日定性导语**：" + lead
+        _m = re.search(r"(?m)^[>*\s]*查询时间[^\n]*(?:\n|\Z)", content)
+        if _m:
+            content = content[:_m.end()] + "\n" + _lead_line + "\n" + content[_m.end():]
+            _how = "查询时间行后"
+        else:
+            _m2 = re.search(r"(?m)^##\s", content)
+            _pos = _m2.start() if _m2 else 0
+            content = content[:_pos] + _lead_line + "\n\n" + content[_pos:]
+            _how = "正文最前（正文缺查询时间行）"
+        if _lead_line not in content:
+            print("  ❌ 导语兜底插入失败（未能在正文中定位插入点）—— 导语将丢失")
+        else:
+            print(f"  ⚠️ 正文未含 __LEAD__ 占位符 → 导语兜底插入（{_how}）")
 
     # 4. 写入 report.md
     out_path = "report.md"
